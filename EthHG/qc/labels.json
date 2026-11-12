@@ -1,0 +1,58 @@
+{
+  "scamsniffer_commit": "9b076e5074cffb0331af4531f7116dd1006f15af",
+  "sources": {
+    "muldi": {
+      "lines": 1165,
+      "unique_valid": 1165,
+      "zero_address_removed": false,
+      "invalid_lines": 0,
+      "duplicate_lines": 0,
+      "file": "phisher_account_muldi.txt",
+      "label_type": "phish",
+      "sha256": "6d8284f2b1da9fddb770336a6a65724b8573eed31f43eea21efd270caa1df089"
+    },
+    "b4e": {
+      "lines": 7067,
+      "unique_valid": 5651,
+      "zero_address_removed": false,
+      "invalid_lines": 10,
+      "duplicate_lines": 1406,
+      "file": "phisher_account_b4e.txt",
+      "label_type": "phish",
+      "sha256": "3b7b2ba02f8bc1df774b3bc442879bab51621fc5f9cf41434fdd5cbf7aa4411b"
+    },
+    "scamsniffer": {
+      "lines": 4607,
+      "unique_valid": 4599,
+      "zero_address_removed": false,
+      "invalid_lines": 8,
+      "duplicate_lines": 0,
+      "file": "all_9b076e5074cffb0331af4531f7116dd1006f15af.json",
+      "label_type": "phish",
+      "sha256": "540f5ee41a7a08dbe728d5aade44a16669efe60b55664e488d4aa87c78283fb4"
+    },
+    "poisoning": {
+      "lines": 6492215,
+      "unique_valid": 6492214,
+      "zero_address_removed": true,
+      "invalid_lines": 0,
+      "duplicate_lines": 0,
+      "file": "lookalike_addresses.txt",
+      "label_type": "poisoning",
+      "sha256": "bc994f4f9638b86f5e7f0e7b05b53fe99c2b0ac53fdd614a9f5f6f48ddfbdf93"
+    }
+  },
+  "merged_by_label_type": {
+    "phish": 10262,
+    "poisoning": 6492214
+  },
+  "overlap": {
+    "muldi&b4e": 1146,
+    "muldi&scamsniffer": 0,
+    "muldi&poisoning": 0,
+    "b4e&scamsniffer": 7,
+    "b4e&poisoning": 0,
+    "scamsniffer&poisoning": 0
+  },
+  "sha256": "eeaa7b3ee7dcd1539657b7139f37ca05c294d6e6aa079e2afb2a1349fbcd094a"
+}

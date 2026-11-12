@@ -1,0 +1,56 @@
+[
+ {
+  "is_eoa": true,
+  "top_k": 100,
+  "addresses": 100,
+  "labeled": 40,
+  "exchange": 37,
+  "activity": 7426248,
+  "labeled_activity": 3928425
+ },
+ {
+  "is_eoa": true,
+  "top_k": 1000,
+  "addresses": 1000,
+  "labeled": 105,
+  "exchange": 95,
+  "activity": 10820163,
+  "labeled_activity": 4309006
+ },
+ {
+  "is_eoa": true,
+  "top_k": 5000,
+  "addresses": 5000,
+  "labeled": 137,
+  "exchange": 115,
+  "activity": 13409019,
+  "labeled_activity": 4335813
+ },
+ {
+  "is_eoa": false,
+  "top_k": 100,
+  "addresses": 100,
+  "labeled": 21,
+  "exchange": 2,
+  "activity": 13224540,
+  "labeled_activity": 5659254
+ },
+ {
+  "is_eoa": false,
+  "top_k": 1000,
+  "addresses": 1000,
+  "labeled": 56,
+  "exchange": 6,
+  "activity": 17195354,
+  "labeled_activity": 5874632
+ },
+ {
+  "is_eoa": false,
+  "top_k": 5000,
+  "addresses": 5000,
+  "labeled": 105,
+  "exchange": 8,
+  "activity": 19352874,
+  "labeled_activity": 5905865
+ }
+]

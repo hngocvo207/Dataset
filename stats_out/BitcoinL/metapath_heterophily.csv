@@ -1,0 +1,2 @@
+metapath,mode,n_paths,n_induced_edges,h_edge,h_adj
+node -[edge]-> node -[edge]-> node,paths,234582223,234498094,0.1359,0.6761

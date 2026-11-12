@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "muldi": {
+      "file": "phisher_account_muldi.txt",
+      "sha256": "6d8284f2b1da9fddb770336a6a65724b8573eed31f43eea21efd270caa1df089",
+      "lines": 1165,
+      "unique_valid": 1165,
+      "invalid_lines": 0,
+      "invalid_examples": [],
+      "duplicate_lines_after_lowercase": 0
+    },
+    "b4e": {
+      "file": "phisher_account_b4e.txt",
+      "sha256": "3b7b2ba02f8bc1df774b3bc442879bab51621fc5f9cf41434fdd5cbf7aa4411b",
+      "lines": 7067,
+      "unique_valid": 5651,
+      "invalid_lines": 10,
+      "invalid_examples": [
+        "bnb10whzywcrge79hmuyutg43rwhyfq0sp4cewnxh9",
+        "bnb12vfz64rxhtmjp85nwuq09fx6976g7smvzwdm9x",
+        "bnb160943aa8wjfwzq52snqe3dpzq3mgcxlfjm2d7y",
+        "qpdjfyy89utdz5ky34exk3s98c9h4ahtwyjgdr9dze",
+        "qqxq4kkxzn0stkzxvc8zs7quur285amlgy6mhp4qvp",
+        "qr6dpf69djfghu9t6h0kzklzy2jkaqrn6q497z4yag",
+        "qz837q4cnugsu8qas96q7ak8dfd7n72p6gywe898fh",
+        "qzh7l8neh3v868uzu74qpyat4gjz2rdv0yhjktqcp2",
+        "qzkmwk9hfjra3gwecc8l5cp4xgteqe8x55zhjzw4fy",
+        "qzuqzn8y2726k2pwx3767zmja9m9wdh5wyukklr6kf"
+      ],
+      "duplicate_lines_after_lowercase": 1406
+    }
+  },
+  "merged_unique": 5670,
+  "by_source_set": {
+    "b4e|muldi": 1146,
+    "muldi": 19,
+    "b4e": 4505
+  },
+  "sha256": "b7719f1b983575f8431f96b5f4a6d374261c4e55f3264914502d84e414873f7a"
+}

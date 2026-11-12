@@ -1,0 +1,9 @@
+metapath,mode,n_paths,n_induced_edges,h_edge,h_adj
+type_0 -[type_0-type_0]-> type_0 -[type_0-type_0]-> type_0,paths,931036525,930937575,0.0027,0.9990
+type_0 -[type_0-type_2]-> type_2 -[type_2-type_0]-> type_0,paths,368587042,368580379,0.0073,0.9997
+type_0 -[type_0-type_1]-> type_1 -[type_1-type_0]-> type_0,paths,11381602,11379831,0.0017,1.0003
+type_0 -[type_0-type_6]-> type_6 -[type_6-type_0]-> type_0,paths,7382189,7382125,0.0133,0.9932
+type_0 -[type_0-type_5]-> type_5 -[type_5-type_0]-> type_0,paths,1755209,1754931,0.0010,1.0005
+type_0 -[type_0-type_3]-> type_3 -[type_3-type_0]-> type_0,paths,1313611,1313238,0.0052,1.0026
+type_0 -[type_0-type_7]-> type_7 -[type_7-type_0]-> type_0,paths,11086,11086,0.0014,1.0007
+type_0 -[type_0-type_4]-> type_4 -[type_4-type_0]-> type_0,paths,1882,1880,0.0000,–

@@ -1,0 +1,4 @@
+split,t_from,t_to,n_nodes,n_labeled,n_positive,pct_positive_of_labeled,usable,edges_available_at_end
+train,2015-05-31,2015-06-09,1771928,176060,34939,19.8449,yes,13219460
+val,2015-06-09,2015-06-10,250660,44353,3558,8.0220,yes,14952189
+test,2015-06-10,2015-06-13,505061,39543,8433,21.3262,yes,19187400

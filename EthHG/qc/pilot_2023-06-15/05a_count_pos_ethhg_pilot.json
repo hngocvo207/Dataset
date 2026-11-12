@@ -1,0 +1,14 @@
+[
+ {
+  "label_type": "phish",
+  "eoa_usable": 160,
+  "contract_dropped": 18,
+  "excluded": 0
+ },
+ {
+  "label_type": "poisoning",
+  "eoa_usable": 1977,
+  "contract_dropped": 0,
+  "excluded": 0
+ }
+]

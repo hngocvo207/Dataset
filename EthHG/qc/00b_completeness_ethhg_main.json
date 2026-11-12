@@ -1,0 +1,338 @@
+[
+ {
+  "month": "2021-01-01",
+  "blocks": 201920,
+  "blocks_expected": 201920,
+  "tx_blocks": 37490761,
+  "tx_rows": 37490761
+ },
+ {
+  "month": "2021-02-01",
+  "blocks": 182021,
+  "blocks_expected": 182021,
+  "tx_blocks": 35578516,
+  "tx_rows": 35578516
+ },
+ {
+  "month": "2021-03-01",
+  "blocks": 201285,
+  "blocks_expected": 201285,
+  "tx_blocks": 39236425,
+  "tx_rows": 39236425
+ },
+ {
+  "month": "2021-04-01",
+  "blocks": 194700,
+  "blocks_expected": 194700,
+  "tx_blocks": 41756227,
+  "tx_rows": 41756227
+ },
+ {
+  "month": "2021-05-01",
+  "blocks": 200274,
+  "blocks_expected": 200274,
+  "tx_blocks": 45055042,
+  "tx_rows": 45055042
+ },
+ {
+  "month": "2021-06-01",
+  "blocks": 193290,
+  "blocks_expected": 193290,
+  "tx_blocks": 36198196,
+  "tx_rows": 36198196
+ },
+ {
+  "month": "2021-07-01",
+  "blocks": 197831,
+  "blocks_expected": 197831,
+  "tx_blocks": 37469828,
+  "tx_rows": 37469828
+ },
+ {
+  "month": "2021-08-01",
+  "blocks": 200087,
+  "blocks_expected": 200087,
+  "tx_blocks": 37250450,
+  "tx_rows": 37250450
+ },
+ {
+  "month": "2021-09-01",
+  "blocks": 193663,
+  "blocks_expected": 193663,
+  "tx_blocks": 35609993,
+  "tx_rows": 35609993
+ },
+ {
+  "month": "2021-10-01",
+  "blocks": 197769,
+  "blocks_expected": 197769,
+  "tx_blocks": 38939449,
+  "tx_rows": 38939449
+ },
+ {
+  "month": "2021-11-01",
+  "blocks": 189988,
+  "blocks_expected": 189988,
+  "tx_blocks": 38922026,
+  "tx_rows": 38922026
+ },
+ {
+  "month": "2021-12-01",
+  "blocks": 198319,
+  "blocks_expected": 198319,
+  "tx_blocks": 38300450,
+  "tx_rows": 38300450
+ },
+ {
+  "month": "2022-01-01",
+  "blocks": 200595,
+  "blocks_expected": 200595,
+  "tx_blocks": 36851128,
+  "tx_rows": 36851128
+ },
+ {
+  "month": "2022-02-01",
+  "blocks": 180998,
+  "blocks_expected": 180998,
+  "tx_blocks": 32739456,
+  "tx_rows": 32739456
+ },
+ {
+  "month": "2022-03-01",
+  "blocks": 199275,
+  "blocks_expected": 199275,
+  "tx_blocks": 35990387,
+  "tx_rows": 35990387
+ },
+ {
+  "month": "2022-04-01",
+  "blocks": 191596,
+  "blocks_expected": 191596,
+  "tx_blocks": 33599569,
+  "tx_rows": 33599569
+ },
+ {
+  "month": "2022-05-01",
+  "blocks": 193047,
+  "blocks_expected": 193047,
+  "tx_blocks": 34955914,
+  "tx_rows": 34955914
+ },
+ {
+  "month": "2022-06-01",
+  "blocks": 171549,
+  "blocks_expected": 171549,
+  "tx_blocks": 31083501,
+  "tx_rows": 31083501
+ },
+ {
+  "month": "2022-07-01",
+  "blocks": 200080,
+  "blocks_expected": 200080,
+  "tx_blocks": 37174242,
+  "tx_rows": 37174242
+ },
+ {
+  "month": "2022-08-01",
+  "blocks": 196312,
+  "blocks_expected": 196312,
+  "tx_blocks": 34901614,
+  "tx_rows": 34901614
+ },
+ {
+  "month": "2022-09-01",
+  "blocks": 199977,
+  "blocks_expected": 199977,
+  "tx_blocks": 33739408,
+  "tx_rows": 33739408
+ },
+ {
+  "month": "2022-10-01",
+  "blocks": 221885,
+  "blocks_expected": 221885,
+  "tx_blocks": 34122529,
+  "tx_rows": 34122529
+ },
+ {
+  "month": "2022-11-01",
+  "blocks": 214754,
+  "blocks_expected": 214754,
+  "tx_blocks": 31271090,
+  "tx_rows": 31271090
+ },
+ {
+  "month": "2022-12-01",
+  "blocks": 221956,
+  "blocks_expected": 221956,
+  "tx_blocks": 32114430,
+  "tx_rows": 32114430
+ },
+ {
+  "month": "2023-01-01",
+  "blocks": 222058,
+  "blocks_expected": 222058,
+  "tx_blocks": 31861364,
+  "tx_rows": 31861364
+ },
+ {
+  "month": "2023-02-01",
+  "blocks": 199824,
+  "blocks_expected": 199824,
+  "tx_blocks": 29793399,
+  "tx_rows": 29793399
+ },
+ {
+  "month": "2023-03-01",
+  "blocks": 220531,
+  "blocks_expected": 220531,
+  "tx_blocks": 33108538,
+  "tx_rows": 33108538
+ },
+ {
+  "month": "2023-04-01",
+  "blocks": 211684,
+  "blocks_expected": 211684,
+  "tx_blocks": 30166979,
+  "tx_rows": 30166979
+ },
+ {
+  "month": "2023-05-01",
+  "blocks": 219979,
+  "blocks_expected": 219979,
+  "tx_blocks": 33518547,
+  "tx_rows": 33518547
+ },
+ {
+  "month": "2023-06-01",
+  "blocks": 213244,
+  "blocks_expected": 213244,
+  "tx_blocks": 31628242,
+  "tx_rows": 31628242
+ },
+ {
+  "month": "2023-07-01",
+  "blocks": 220924,
+  "blocks_expected": 220924,
+  "tx_blocks": 31474016,
+  "tx_rows": 31474016
+ },
+ {
+  "month": "2023-08-01",
+  "blocks": 221554,
+  "blocks_expected": 221554,
+  "tx_blocks": 31954474,
+  "tx_rows": 31954474
+ },
+ {
+  "month": "2023-09-01",
+  "blocks": 213977,
+  "blocks_expected": 213977,
+  "tx_blocks": 30490755,
+  "tx_rows": 30490755
+ },
+ {
+  "month": "2023-10-01",
+  "blocks": 221578,
+  "blocks_expected": 221578,
+  "tx_blocks": 31344189,
+  "tx_rows": 31344189
+ },
+ {
+  "month": "2023-11-01",
+  "blocks": 214308,
+  "blocks_expected": 214308,
+  "tx_blocks": 32567910,
+  "tx_rows": 32567910
+ },
+ {
+  "month": "2023-12-01",
+  "blocks": 221044,
+  "blocks_expected": 221044,
+  "tx_blocks": 35192238,
+  "tx_rows": 35192238
+ },
+ {
+  "month": "2024-01-01",
+  "blocks": 220994,
+  "blocks_expected": 220994,
+  "tx_blocks": 36015517,
+  "tx_rows": 36015517
+ },
+ {
+  "month": "2024-02-01",
+  "blocks": 206718,
+  "blocks_expected": 206718,
+  "tx_blocks": 32284937,
+  "tx_rows": 32284937
+ },
+ {
+  "month": "2024-03-01",
+  "blocks": 220682,
+  "blocks_expected": 220682,
+  "tx_blocks": 39151780,
+  "tx_rows": 39151780
+ },
+ {
+  "month": "2024-04-01",
+  "blocks": 214271,
+  "blocks_expected": 214271,
+  "tx_blocks": 36001242,
+  "tx_rows": 36001242
+ },
+ {
+  "month": "2024-05-01",
+  "blocks": 221690,
+  "blocks_expected": 221690,
+  "tx_blocks": 35834969,
+  "tx_rows": 35834969
+ },
+ {
+  "month": "2024-06-01",
+  "blocks": 214699,
+  "blocks_expected": 214699,
+  "tx_blocks": 35046833,
+  "tx_rows": 35046833
+ },
+ {
+  "month": "2024-07-01",
+  "blocks": 222024,
+  "blocks_expected": 222024,
+  "tx_blocks": 35491830,
+  "tx_rows": 35491830
+ },
+ {
+  "month": "2024-08-01",
+  "blocks": 222021,
+  "blocks_expected": 222021,
+  "tx_blocks": 33964686,
+  "tx_rows": 33964686
+ },
+ {
+  "month": "2024-09-01",
+  "blocks": 214925,
+  "blocks_expected": 214925,
+  "tx_blocks": 33858493,
+  "tx_rows": 33858493
+ },
+ {
+  "month": "2024-10-01",
+  "blocks": 222150,
+  "blocks_expected": 222150,
+  "tx_blocks": 35799578,
+  "tx_rows": 35799578
+ },
+ {
+  "month": "2024-11-01",
+  "blocks": 214865,
+  "blocks_expected": 214865,
+  "tx_blocks": 36691046,
+  "tx_rows": 36691046
+ },
+ {
+  "month": "2024-12-01",
+  "blocks": 221957,
+  "blocks_expected": 221957,
+  "tx_blocks": 39605073,
+  "tx_rows": 39605073
+ }
+]

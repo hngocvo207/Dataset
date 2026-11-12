@@ -1,0 +1,7 @@
+[
+ {
+  "poisoning_labels": 6492214,
+  "poisoning_in_node_set": 86,
+  "poison_edges_in_graph": 88
+ }
+]

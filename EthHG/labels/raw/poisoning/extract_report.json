@@ -1,0 +1,28 @@
+{
+  "rows": 34905969,
+  "attack_rows": 17365954,
+  "malformed_rows": 0,
+  "lookalike_addresses": 6492215,
+  "victim_addresses": 1330948,
+  "both_lookalike_and_victim": 561,
+  "columns": [
+    "block_number",
+    "tx_hash",
+    "addr",
+    "topics_from_addr",
+    "topics_to_addr",
+    "is_sender_victim",
+    "value",
+    "value_usd",
+    "intended_transfer",
+    "zero_value_transfer",
+    "tiny_transfer",
+    "counterfeit_token_transfer",
+    "payoff_transfer",
+    "payoff_transfer_unconfirmed",
+    "is_not_categorized",
+    "intended_addr",
+    "num_first_matched_digits",
+    "num_last_matched_digits"
+  ]
+}

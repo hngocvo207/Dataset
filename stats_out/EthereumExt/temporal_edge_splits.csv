@@ -1,0 +1,4 @@
+split,n_edges,t_from,t_to,active_nodes,active_labeled,active_positive,pct_positive,pct_nodes_seen_in_train,pct_positive_seen_in_train
+train,9485924,2015-08-07,2018-04-25,2054726,2054726,607,0.030,,
+val,1355119,2018-04-25,2018-06-03,443068,443068,366,0.083,30.26,32.79
+test,2710260,2018-06-03,2019-01-19,811704,811704,529,0.065,17.36,17.20

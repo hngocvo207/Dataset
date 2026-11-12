@@ -1,0 +1,28 @@
+project: project-f616f6ea-ee60-4853-ab8
+bucket: project-f616f6ea-ee60-4853-ab8-ethhg
+dataset: ethhg_main
+shared: ethhg_shared
+version: v1
+params:
+  SRC: bigquery-public-data.crypto_ethereum
+  # Mentor đã chốt 04/11/2026: 01-12/2023.
+  T0: "2023-01-01 00:00:00"
+  T1: "2024-01-01 00:00:00"
+  EXCLUDE_TABLE: project-f616f6ea-ee60-4853-ab8.ethhg_shared.exclude_empty
+  COHORT_START: "2022-01-01 00:00:00"   # = T0 - 12 tháng; chốt sau 02e (mentor)
+  SEED_NEG_RATIO: 100
+  N_NEG: ""                      # điền ở Bước 5
+  MIN_DEG: 1
+  K_HOP: 2
+  HUB_DEG: 5000
+  HOP2_PERMILLE: 100
+  NODE_MAX: 3000000
+  INTERNAL_ZERO_VALUE: "FALSE"
+  METHOD_COVERAGE: 0.90
+  DUST_ETH: "0.00001"
+  AIRDROP_FANOUT: 50
+  POISON_LOOKBACK_H: 24
+  SPAM_TOKEN_SHARE: 0.9
+  FAKE_MAX_INITIATORS: 100
+  FAKE_MAX_SELF_SHARE: 0.01
+  SALT: ethhg-v1

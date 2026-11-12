@@ -1,0 +1,42 @@
+[
+ {
+  "src": "internal",
+  "class": "clean",
+  "edges": 169561042
+ },
+ {
+  "src": "token",
+  "class": "clean",
+  "edges": 392307506
+ },
+ {
+  "src": "token",
+  "class": "mass_airdrop",
+  "edges": 20938452
+ },
+ {
+  "src": "token",
+  "class": "zero_token",
+  "edges": 17335711
+ },
+ {
+  "src": "token",
+  "class": "fake_token",
+  "edges": 5441565
+ },
+ {
+  "src": "tx",
+  "class": "clean",
+  "edges": 381353362
+ },
+ {
+  "src": "tx",
+  "class": "zero_eth",
+  "edges": 1430678
+ },
+ {
+  "src": "tx",
+  "class": "dust_eth",
+  "edges": 316611
+ }
+]

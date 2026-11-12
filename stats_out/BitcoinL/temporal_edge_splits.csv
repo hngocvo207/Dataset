@@ -1,0 +1,4 @@
+split,n_edges,t_from,t_to,active_nodes,active_labeled,active_positive,pct_positive,pct_nodes_seen_in_train,pct_positive_seen_in_train
+train,142394812,2015-06-01,2015-08-26,14356990,1282171,272717,21.270,,
+val,20349631,2015-08-26,2015-09-07,2443113,248403,42834,17.244,23.94,24.57
+test,40675322,2015-09-07,2015-09-30,4519155,359425,69184,19.249,11.14,10.89

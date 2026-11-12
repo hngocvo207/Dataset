@@ -1,0 +1,10 @@
+[
+ {
+  "seeds": 16160,
+  "pos_seeds": 160,
+  "hub_seeds_not_expanded": 1,
+  "nodes_hop1": 33499,
+  "nodes_total": 67023,
+  "node_max": 3000000
+ }
+]

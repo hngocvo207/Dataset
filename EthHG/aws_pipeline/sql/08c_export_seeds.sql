@@ -1,0 +1,1 @@
+COPY (SELECT * FROM seeds) TO '{WORK}/work/seeds.parquet' (FORMAT PARQUET, COMPRESSION ZSTD);

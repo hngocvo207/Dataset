@@ -1,0 +1,20 @@
+# Tham số EthHG (SOP v0.3). Không viết cứng tham số trong SQL.
+workdir: .                # gốc của raw/, work/, graph/, runs.jsonl; tương đối theo file này
+threads: 16               # số luồng DuckDB
+jobs: 4                   # số ngày tải song song
+
+params:
+  S3: s3://aws-public-blockchain/v1.0/eth
+  S3_REGION: us-east-2
+  # Đề xuất từ scripts/02_label_density.py. CHƯA được mentor duyệt (cổng Bước 2).
+  T0: "2018-01-01"
+  T1: "2019-01-01"
+  HISTORY_START: "2015-07-30"   # ngày đầu chuỗi; dùng cho first_seen và contracts
+  SEED_NEG_RATIO: 100
+  MIN_DEG: 1
+  HUB_DEG: 5000
+  HOP2_PERMILLE: 100
+  NODE_MAX: 3000000
+  INTERNAL_ZERO_VALUE: "FALSE"
+  METHOD_COVERAGE: 0.90
+  SALT: ethhg-v1

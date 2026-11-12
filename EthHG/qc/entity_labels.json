@@ -1,0 +1,15 @@
+{
+  "input_pairs": 138053,
+  "entities": 10518,
+  "manual_extra": 17,
+  "by_type": {
+    "dex": 9287,
+    "exchange": 826,
+    "bridge": 336,
+    "mixer": 54,
+    "infra": 10,
+    "service": 5
+  },
+  "multi_type_addresses": 7,
+  "phish_conflicts_removed": []
+}

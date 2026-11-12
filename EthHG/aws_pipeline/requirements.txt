@@ -1,0 +1,7 @@
+duckdb==2.0.0
+eth-hash==0.8.0
+numpy==2.5.4
+polars==2.1.0
+pyarrow==26.0.0
+pycryptodome==4.3.0
+PyYAML==6.0.3

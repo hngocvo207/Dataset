@@ -1,0 +1,2 @@
+type_id,node_type,n_nodes,pct,mean_in_deg,mean_out_deg,max_deg,n_labeled,n_positive,pct_positive_of_labeled,frac_incident_edges_to_positive,lift_pos_neighbor
+0,node,1329729,100.00,5.11,5.11,267964,3360,1660,49.40,0.0094,1.000

@@ -1,0 +1,22 @@
+[
+ {
+  "std": "erc20",
+  "events": 368889474
+ },
+ {
+  "std": "erc721",
+  "events": 53425705
+ },
+ {
+  "std": "erc1155",
+  "events": 13573224
+ },
+ {
+  "std": "transfer_unindexed",
+  "events": 134831
+ },
+ {
+  "std": "unparsed",
+  "events": 1
+ }
+]

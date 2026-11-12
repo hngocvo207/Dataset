@@ -1,0 +1,4 @@
+split,t_from,t_to,n_nodes,n_labeled,n_positive,pct_positive_of_labeled,usable,edges_available_at_end
+train,2017-06-23,2020-12-24,1925203,1925203,3499,0.1817,yes,7510098
+val,2020-12-24,2021-04-10,275030,275030,137,0.0498,yes,8496854
+test,2021-04-10,2022-02-28,550057,550057,410,0.0745,yes,11596779

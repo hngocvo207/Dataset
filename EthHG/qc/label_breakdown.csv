@@ -1,0 +1,5 @@
+source_group,cohort,active_in_window,with_value_tx,eoa_active_in_window,eoa_with_value_tx
+muldi_b4e,fresh,47,33,33,33
+muldi_b4e,legacy,95,88,89,88
+scamsniffer,fresh,2686,2614,2472,2466
+scamsniffer,legacy,26,26,26,26
