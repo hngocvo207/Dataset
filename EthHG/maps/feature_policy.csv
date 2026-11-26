@@ -1,0 +1,49 @@
+file,column,policy,reason
+nodes,node_id,id,
+nodes,address,id,Không dùng giá trị địa chỉ làm đặc trưng (định danh)
+nodes,ntype,feature_caveat,Loại node tĩnh; nhãn thực thể lấy từ snapshot dawsbot 09/2026 và quy tắc blob 2024 (thông tin sau cửa sổ); báo ablation không ntype
+nodes,ntype_rule,metadata,Nguồn của ntype; không dùng làm đặc trưng
+nodes,is_contract,feature,Tĩnh trong cửa sổ (contract tạo trước T1)
+nodes,created_at,feature_at_tstar,Chỉ dùng dạng tuổi contract tại t* khi created_at <= t*
+nodes,first_seen_global,feature_at_tstar,Chỉ dùng dạng tuổi tại t* = t* − first_seen_global; QC #23 + baseline chỉ-tuổi (Mục 10)
+nodes,first_active,feature_at_tstar,Như first_seen_global
+nodes,fa_tx_out,feature_at_tstar,Chỉ khi <= t*
+nodes,first_seen_window,feature_at_tstar,Chỉ khi <= t*
+nodes,last_seen_window,forbidden,Tính trên toàn cửa sổ: chứa thông tin sau t*
+nodes,deg_window,forbidden,Tính trên toàn cửa sổ; tính lại bậc từ edges_clean có ts <= t*
+nodes,deg_junk,ablation_only,Tính trên toàn cửa sổ kể cả cạnh ngoài node_set (SOP Mục 10.1)
+nodes,is_seed,forbidden,Hiện vật của cách lấy mẫu (chỉ seed mới có nhãn được đánh giá)
+nodes,is_hub,forbidden,Ngưỡng trên bậc toàn cửa sổ
+nodes,is_hub_seed,forbidden,Hiện vật của cách dựng đồ thị (D2)
+nodes,via_hub_sample_only,forbidden,Hiện vật của cách dựng đồ thị (D2)
+edges,edge_id,id,
+edges,src_table,metadata,
+edges,src,id,
+edges,dst,id,
+edges,etype,feature,
+edges,ts,filter,Mọi đặc trưng và message passing chỉ dùng cạnh có ts <= t* (không chỉ 26 đặc trưng)
+edges,block_number,filter,Như ts
+edges,tx_hash,id,
+edges,sub_id,id,
+edges,value_eth,feature,
+edges,amount_raw,feature,
+edges,amount_hex,feature,Token: giải mã trong Python nếu cần số chính xác
+edges,token_address,feature,Định danh token: chỉ dùng qua đặc trưng của node token
+edges,gas,feature,
+edges,gas_used,feature,
+edges,gas_price,feature,
+edges,is_error,feature,
+edges,method_id,feature,
+edges,junk_reason,ablation_only,Quy tắc rác dùng thống kê cả cửa sổ (SOP 3a): chỉ dùng trong ablation
+edges,junk_reasons,ablation_only,
+edges,is_clean,filter,Chỉ có trong BigQuery; Parquet tách thành edges_clean (is_clean) và edges_junk
+labels,label,label,1 = phish; NULL = không nhãn (PU)
+labels,label_type,label,
+labels,is_drainer_contract,label,
+labels,sources,metadata,Báo cáo theo source_group
+labels,source_group,metadata,Báo cáo theo nguồn nhãn (Mục 10.7)
+labels,cohort,metadata,
+labels,first_listed,forbidden,Thời điểm gắn nhãn: chỉ dùng để tách tập con listed_before_t0
+labels,listed_before_t0,metadata,Báo cáo tập con riêng (D3)
+labels,in_seed,metadata,
+labels,first_seen_global,metadata,Dùng để chia tập theo thời gian

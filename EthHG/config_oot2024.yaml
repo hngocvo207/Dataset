@@ -15,6 +15,7 @@ params:
   MIN_DEG: 1
   K_HOP: 2
   HUB_DEG: 5000
+  HUB_SEED_CAP: 1000          # v0.5 D2: seed là hub được mở rộng tất định tối đa 1.000 láng giềng (không vào frontier hop 2)
   HOP2_PERMILLE: 100
   NODE_MAX: 3000000
   INTERNAL_ZERO_VALUE: "FALSE"
@@ -29,4 +30,5 @@ params:
   FAKE_MAX_SELF_SHARE: 0.01
   IMPERSONATION_CATALOG: uniswap   # 3a, mentor 12/11: token mạo danh = trùng symbol/name list Uniswap ("all" = cả CoinGecko)
   IMPERSONATION_MATCH: symbol_and_name   # 3a, 7f vòng 1 (12/11): symbol VÀ name của cùng token, token gốc có trước T1 ("symbol_or_name" = vòng 1)
+  CLEAN_KEEP_REASONS: "''"   # v0.5 D5: lý do rác giữ lại trong edges_clean nếu 7f vòng 3 không đạt, ví dụ "'mass_airdrop'"
   SALT: ethhg-v1
