@@ -1,0 +1,12 @@
+{
+ "commit": "9b076e5074cffb0331af4531f7116dd1006f15af",
+ "archive_files": 1592,
+ "archive_days_with_addresses": 168,
+ "first_day_with_addresses": "2022-05-31",
+ "last_day_with_addresses": "2023-01-09",
+ "unique_addresses": 808,
+ "in_all_json": 718,
+ "all_json_addresses": 4599,
+ "csv": "archive_first_listed_9b076e5074cffb0331af4531f7116dd1006f15af.csv",
+ "csv_sha256": "2a71f7a56bc4ff3f29560784e162192e0a3b5efc7ab9521bf4907b52e666003a"
+}

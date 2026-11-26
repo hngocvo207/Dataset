@@ -1,0 +1,24 @@
+method_id,signature,method_group,always_include,note
+0x095ea7b3,"approve(address,uint256)",approve_permit,true,ERC-20/721 approve
+0x39509351,"increaseAllowance(address,uint256)",approve_permit,true,OpenZeppelin ERC-20
+0xa457c2d7,"decreaseAllowance(address,uint256)",approve_permit,true,OpenZeppelin ERC-20
+0xa22cb465,"setApprovalForAll(address,bool)",approve_permit,true,ERC-721/1155
+0xd505accf,"permit(address,address,uint256,uint256,uint8,bytes32,bytes32)",approve_permit,true,EIP-2612
+0x8fcbaf0c,"permit(address,address,uint256,uint256,bool,uint8,bytes32,bytes32)",approve_permit,true,DAI permit
+0x2b67b570,"permit(address,((address,uint160,uint48,uint48),address,uint256),bytes)",approve_permit,true,Permit2 single
+0x2a2d80d1,"permit(address,((address,uint160,uint48,uint48)[],address,uint256),bytes)",approve_permit,true,Permit2 batch
+0x30f28b7a,"permitTransferFrom(((address,uint256),uint256,uint256),(address,uint256),address,bytes)",approve_permit,true,Permit2 SignatureTransfer
+0xa9059cbb,"transfer(address,uint256)",transfer,false,ERC-20
+0x23b872dd,"transferFrom(address,address,uint256)",transfer,false,ERC-20/721 (chung selector)
+0x42842e0e,"safeTransferFrom(address,address,uint256)",nft_ops,false,ERC-721
+0xb88d4fde,"safeTransferFrom(address,address,uint256,bytes)",nft_ops,false,ERC-721
+0xf242432a,"safeTransferFrom(address,address,uint256,uint256,bytes)",nft_ops,false,ERC-1155
+0x2eb2c2d6,"safeBatchTransferFrom(address,address,uint256[],uint256[],bytes)",nft_ops,false,ERC-1155
+0xd0e30db0,deposit(),deposit_withdraw,false,WETH
+0x2e1a7d4d,withdraw(uint256),deposit_withdraw,false,WETH
+0x7ff36ab5,"swapExactETHForTokens(uint256,address[],address,uint256)",swap,false,Uniswap V2 router
+0x18cbafe5,"swapExactTokensForETH(uint256,uint256,address[],address,uint256)",swap,false,Uniswap V2 router
+0x38ed1739,"swapExactTokensForTokens(uint256,uint256,address[],address,uint256)",swap,false,Uniswap V2 router
+0x3593564c,"execute(bytes,bytes[],uint256)",swap,false,Uniswap Universal Router
+0x5ae401dc,"multicall(uint256,bytes[])",swap,false,Uniswap V3 SwapRouter02 (phần lớn là swap)
+0xfb0f3ee1,"fulfillBasicOrder((address,uint256,uint256,address,address,address,uint256,uint256,uint8,uint256,uint256,bytes32,uint256,bytes32,bytes32,uint256,(uint256,address)[],bytes))",nft_ops,false,Seaport

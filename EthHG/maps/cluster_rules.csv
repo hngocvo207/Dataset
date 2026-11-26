@@ -1,0 +1,6 @@
+cluster_name,all_of,any_of,needs_review,note
+smart_wallet,0x6a761202;0xa0e67e2b,,false,Safe (Gnosis Safe): execTransaction + getOwners
+smart_wallet,,0x3a871cdd;0x19822f7c,false,ERC-4337 account: validateUserOp v0.6 hoặc v0.7
+dex,0x5e0d443f;0x3df02124,,false,Curve pool: get_dy + exchange
+dex,0x38fff2d0;0x8d928af8,,false,Balancer pool: getPoolId + getVault
+smart_wallet,0xa619486e,,true,Ứng viên Safe proxy cũ (masterCopy); soát trước khi dùng

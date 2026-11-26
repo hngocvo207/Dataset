@@ -2,8 +2,9 @@
 """Bước 1: chuẩn hoá và hợp nhãn thành labels/labels.csv.
 
 Cột: address, label_type, sources, first_listed.
-first_listed để trống cho mọi nguồn hiện có. Toàn bộ địa chỉ ScamSniffer đã có từ commit đầu tiên
-(02/12/2023), nên lịch sử git chỉ cho biết chúng lên danh sách trước ngày đó.
+first_listed (v0.5, D3): chỉ có cho địa chỉ ScamSniffer nằm trong blacklist/archive/ (2022-05-31 .. 2023-01-09),
+lấy từ labels/raw/scamsniffer/archive_first_listed_<commit>.csv do 01c_scamsniffer_first_listed.py tạo. Các địa chỉ
+khác để trống: lịch sử git chỉ cho biết chúng lên danh sách trước 02/12/2023. MulDiGraph, B4E, poisoning: để trống.
 """
 import csv
 import hashlib
@@ -56,6 +57,14 @@ def main():
                      sha256=hashlib.sha256(path.read_bytes()).hexdigest())
         qc["sources"][name] = stats
 
+    listed_csv = RAW / "scamsniffer" / f"archive_first_listed_{commit}.csv"
+    if not listed_csv.exists():
+        raise SystemExit(f"Thiếu {listed_csv.name}: chạy scripts/01c_scamsniffer_first_listed.py trước")
+    with listed_csv.open() as fh:
+        first_listed = {r["address"]: r["first_listed"] for r in csv.DictReader(fh)}
+    qc["first_listed"] = {"file": listed_csv.name,
+                          "sha256": hashlib.sha256(listed_csv.read_bytes()).hexdigest()}
+
     out = ROOT / "labels" / "labels.csv"
     counts = {}
     with out.open("w", newline="") as f:
@@ -64,8 +73,11 @@ def main():
         for address in sorted(set().union(*members.values())):
             names = [n for n in sources if address in members[n]]
             label_type = "phish" if any(sources[n][0] == "phish" for n in names) else "poisoning"
-            writer.writerow([address, label_type, "|".join(names), ""])
+            listed = first_listed.get(address, "") if "scamsniffer" in names else ""
+            writer.writerow([address, label_type, "|".join(names), listed])
             counts[label_type] = counts.get(label_type, 0) + 1
+            if listed:
+                counts["scamsniffer_with_first_listed"] = counts.get("scamsniffer_with_first_listed", 0) + 1
 
     qc["merged_by_label_type"] = counts
     qc["overlap"] = {f"{a}&{b}": len(members[a] & members[b]) for a, b in itertools.combinations(sources, 2)}
