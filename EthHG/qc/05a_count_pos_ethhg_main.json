@@ -20,8 +20,8 @@
  {
   "label_type": "poisoning",
   "source_group": "poisoning",
-  "eoa_usable": 1267887,
-  "eoa_usable_cohort": 1267885,
+  "eoa_usable": 365043,
+  "eoa_usable_cohort": 365041,
   "eoa_legacy_dropped": 2,
   "contract_dropped": 9538,
   "excluded": 0

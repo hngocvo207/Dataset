@@ -1,0 +1,218 @@
+[
+ {
+  "first_month": "2022-01-01",
+  "eoa": 472554,
+  "pos": 13,
+  "pos_scamsniffer": 3,
+  "pos_muldi_b4e": 10,
+  "pos_per_100k": 2.75,
+  "pos_still_active_dec": 3
+ },
+ {
+  "first_month": "2022-02-01",
+  "eoa": 379775,
+  "pos": 13,
+  "pos_scamsniffer": 5,
+  "pos_muldi_b4e": 8,
+  "pos_per_100k": 3.42,
+  "pos_still_active_dec": 0
+ },
+ {
+  "first_month": "2022-03-01",
+  "eoa": 412718,
+  "pos": 24,
+  "pos_scamsniffer": 12,
+  "pos_muldi_b4e": 12,
+  "pos_per_100k": 5.82,
+  "pos_still_active_dec": 3
+ },
+ {
+  "first_month": "2022-04-01",
+  "eoa": 391034,
+  "pos": 17,
+  "pos_scamsniffer": 15,
+  "pos_muldi_b4e": 2,
+  "pos_per_100k": 4.35,
+  "pos_still_active_dec": 3
+ },
+ {
+  "first_month": "2022-05-01",
+  "eoa": 418265,
+  "pos": 18,
+  "pos_scamsniffer": 18,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 4.3,
+  "pos_still_active_dec": 1
+ },
+ {
+  "first_month": "2022-06-01",
+  "eoa": 400677,
+  "pos": 28,
+  "pos_scamsniffer": 28,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 6.99,
+  "pos_still_active_dec": 3
+ },
+ {
+  "first_month": "2022-07-01",
+  "eoa": 429100,
+  "pos": 34,
+  "pos_scamsniffer": 33,
+  "pos_muldi_b4e": 1,
+  "pos_per_100k": 7.92,
+  "pos_still_active_dec": 5
+ },
+ {
+  "first_month": "2022-08-01",
+  "eoa": 420983,
+  "pos": 37,
+  "pos_scamsniffer": 37,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 8.79,
+  "pos_still_active_dec": 5
+ },
+ {
+  "first_month": "2022-09-01",
+  "eoa": 460455,
+  "pos": 51,
+  "pos_scamsniffer": 51,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 11.08,
+  "pos_still_active_dec": 4
+ },
+ {
+  "first_month": "2022-10-01",
+  "eoa": 983223,
+  "pos": 69,
+  "pos_scamsniffer": 69,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 7.02,
+  "pos_still_active_dec": 5
+ },
+ {
+  "first_month": "2022-11-01",
+  "eoa": 1054520,
+  "pos": 78,
+  "pos_scamsniffer": 78,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 7.4,
+  "pos_still_active_dec": 10
+ },
+ {
+  "first_month": "2022-12-01",
+  "eoa": 921064,
+  "pos": 118,
+  "pos_scamsniffer": 118,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 12.81,
+  "pos_still_active_dec": 9
+ },
+ {
+  "first_month": "2023-01-01",
+  "eoa": 1910570,
+  "pos": 271,
+  "pos_scamsniffer": 271,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 14.18,
+  "pos_still_active_dec": 13
+ },
+ {
+  "first_month": "2023-02-01",
+  "eoa": 1973782,
+  "pos": 278,
+  "pos_scamsniffer": 278,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 14.08,
+  "pos_still_active_dec": 16
+ },
+ {
+  "first_month": "2023-03-01",
+  "eoa": 2292190,
+  "pos": 262,
+  "pos_scamsniffer": 262,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 11.43,
+  "pos_still_active_dec": 23
+ },
+ {
+  "first_month": "2023-04-01",
+  "eoa": 2287147,
+  "pos": 258,
+  "pos_scamsniffer": 258,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 11.28,
+  "pos_still_active_dec": 29
+ },
+ {
+  "first_month": "2023-05-01",
+  "eoa": 2351314,
+  "pos": 247,
+  "pos_scamsniffer": 247,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 10.5,
+  "pos_still_active_dec": 38
+ },
+ {
+  "first_month": "2023-06-01",
+  "eoa": 2378294,
+  "pos": 155,
+  "pos_scamsniffer": 155,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 6.52,
+  "pos_still_active_dec": 32
+ },
+ {
+  "first_month": "2023-07-01",
+  "eoa": 2618391,
+  "pos": 146,
+  "pos_scamsniffer": 146,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 5.58,
+  "pos_still_active_dec": 34
+ },
+ {
+  "first_month": "2023-08-01",
+  "eoa": 2291050,
+  "pos": 212,
+  "pos_scamsniffer": 212,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 9.25,
+  "pos_still_active_dec": 34
+ },
+ {
+  "first_month": "2023-09-01",
+  "eoa": 2236076,
+  "pos": 109,
+  "pos_scamsniffer": 108,
+  "pos_muldi_b4e": 1,
+  "pos_per_100k": 4.87,
+  "pos_still_active_dec": 34
+ },
+ {
+  "first_month": "2023-10-01",
+  "eoa": 2231946,
+  "pos": 82,
+  "pos_scamsniffer": 82,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 3.67,
+  "pos_still_active_dec": 28
+ },
+ {
+  "first_month": "2023-11-01",
+  "eoa": 2342043,
+  "pos": 9,
+  "pos_scamsniffer": 9,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 0.38,
+  "pos_still_active_dec": 2
+ },
+ {
+  "first_month": "2023-12-01",
+  "eoa": 2751604,
+  "pos": 1,
+  "pos_scamsniffer": 1,
+  "pos_muldi_b4e": 0,
+  "pos_per_100k": 0.04,
+  "pos_still_active_dec": 1
+ }
+]

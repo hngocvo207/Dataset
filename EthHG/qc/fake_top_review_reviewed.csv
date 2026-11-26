@@ -1,0 +1,200 @@
+rank_top200,address,symbol,name,transfers,tx_initiators,self_share,is_fake,verdict,confidence,nguon
+1,0x4f06229a42e344b361d8dc9ca58d73e2597a9f1f,USDT,Tether USD (USDT),580527,6,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+2,0xe45ab87d9d33ac56ed3def93ebcd13b4c89971f1,USDT,Tether USD (USDT),327004,6,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+3,0xd791017987bc52f01878fdc5382f4f0c6e88d677,USDT,Tether USD (USDT),185578,52,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+4,0xc50c1c8b7cfcc868cae13654134f1078b3b8a0f2,USDT,Tether USD,148530,12,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+5,0xc34a0e3a710e21a032f4dfc0cc9559b57ad1ec09,USDT,Tether USD (USDT),146443,52,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+6,0x70c78fc35ae0756ca95bb3d95016edefbda8a6a4,USDT,Tether USD,143968,18,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+7,0x385f555fab6c60cdae3e42ce594bcae0fe6924f0,USDC,USD Coin (USDC),127279,6,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+8,0xb05d618d2142158e200f463810f1b7eb26a3f225,USDT,Tether USD (USDT),102512,6,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+9,0x446bbe9df1a1632b29c16ae7942564be720893e1,USDT,USDT...,101227,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+10,0x2ed420318a1a6f0ffc3258539357771803641755,USDT,Tether USD (USDT),91694,6,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+11,0x1de7262dad4dd6887c2e6dac41f16e6624af9727,USDC,USD Coin (USDC),86970,5,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+12,0xfe9d9e5b019315bfafec27bd7a6565c4c1d56cc2,WETH,Wrapped Ether,86321,44,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+13,0x31910cec7b3d1a8a40de7d4101d5e6292ac67287,PEPE,Pepe Open Editions by Matt Furie,77884,5634,0.025,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+14,0xe1283567345349942acdfad3692924a1b16cf3cc,AI,AiDoge,74990,37533,0.3374,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+15,0x80ee046aeb408bce1bbdb9ff7ac9b39f5a01077f,USDT,Tether USD (USDT),65680,8,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+16,0x1a136afb86f46f3d93d93007955c9bd8226754f7,USDT,USDT...,63783,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+17,0x6b8da30095b3c7752104e955fa526469cc8e1276,USDT,Tether USD,59787,11,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+18,0xda35659b559034c55f555d6ca4ecfa0b72d855e3,USDC,USD Coin,57357,13,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+19,0x2bd3d7efa6339b35435a8eb4e59ec35c0dd47e51,USDT,Tether USD (USDT),52312,7,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+20,0x6bac43fa3fb4901123d85d2eaf0cb8fbf8a71989,USDT,USDT...,50226,12,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+21,0xcf7aecb6427dcb1b4b4b57d7db0a0119c4c27aeb,USDT,Tether USD,49766,61,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+22,0x53a600377dd08b0e5ec5aa74e61057dce15e318c,USDC,USD Coin (USDC),48201,54,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+23,0x6d995217db76437ea053770ddab27aa90a298bca,USDT,Tether USD,44304,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+24,0x4d2ceb9b3775515bfeae34a7b6d8f0820c236eaf,USDT,Tether USD (USDT),43823,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+25,0xed5464bd5c477b7f71739ce1d741b43e932b97b0,METH,BAP Methane,43207,2337,0.6523,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+26,0xe2280dfb707eea7fe27b4bd9459930fca4bdd08e,USDT,Tether USD,42717,31,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+27,0x9193265983f21bf2d787e7de2c6f72c12a86f2d1,WETH,Wrapped Ether,42213,15,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+28,0xf4d10fc219c19b4973479b3e3c74f5439cc5d619,USDC,USD Coin (USDC),40787,52,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+29,0xa57ed6e54be8125bbe45d6ca330e45ebb71ef11e,PEPE,PEPE,38678,6112,0.3371,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+30,0x42dc0cecefbaf8e81d631a75fa212510c347f66b,BASED,BasedHeads,38022,13116,0.2027,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+31,0x1153fd2f31be8c68e09c7e3c41b8fb0155a45cc8,USDT,Tether USD (USDT),37727,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+32,0x1962a0fd749792ff4509145cb6f1cff035cebacf,USDT,USDT...,37606,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+33,0xc377cf8ea22ebc196d9c376b1cc952b633bfbc81,USDT,Tether USD (USDT),37458,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+34,0xf67d9ad670892347ced0404556c922d6a820a334,USDT,USDT...,35951,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+35,0x611825f1877a278ce006ba086499747eb6a725bb,USDT,USDT,35831,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+36,0x38f9bb135ea88033f4377b9ea0fb5cfb773fec2f,ALPHA,Alpha,32981,4107,0.4428,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+37,0xb9b207ef957fb679caae55c0e3ae9cb404503cd9,USDT,Tether USD (USDT),32582,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+38,0x31acc4c968e0ee3f19e0fc2dee87a6d291b53605,USDT,Tether USD (USDT),32372,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+39,0x7dd5f67a25afb9e73d4966b1ac578dabd9ccc986,USDT,Tether USD,31226,79,0.0041,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+40,0x749f5ddf5ab4c1f26f74560a78300563c34b417d,ALT,ALTS by adidas,29779,13191,0.2079,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+41,0x3c0fc3bbfed5ac3cab2473765cd0161a7bd67d8e,USDT,USDT...,29309,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+42,0x34a247e253b990394290f8852c9c5e9a8c74d1a6,USDT,Tether USD (USDT),28498,5,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+43,0x2311e4f8743768b0908cf7c628413db35ada7297,USDT,Tether USD (USDT),28422,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+44,0xc7f9ab95a98b27fb81476a40591505ed7eadd25c,USDT,Tether USD (USDT),28377,5,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+45,0xfe6ed1a0bde1d7181a0343998ae47f3993ff3a77,AI,Ai.com,26075,2926,0.3621,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+46,0x59325733eb952a92e069c87f0a6168b29e80627f,MOCA,Mocaverse,25307,5480,0.428,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+47,0x080c23415bd7f11fd8caea9d132a89e866028af3,FF,Fridge Fame,23544,4922,0.1256,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+48,0xe3dd581be7dc3e5867f6c56976ad6d0b57c65d77,USDT,Tether USD,23542,3,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+49,0xe0a8ed732658832fac18141aa5ad3542e2eb503b,PYUSD,PayPal USD,23378,2321,0.255,False,impersonator,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+50,0xa35b5ae81a6d3d0577bb989aa44d757f321923b2,USDT,Tether USD,23163,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+51,0x0b5a91a43cb798c45fd56bfb5d41c13c42a7afa8,APU,APU,23113,2366,0.3294,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+52,0xcafd0457e75ef9fb3f04f33a083087336d199099,USDT,Tether USD,22811,17,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+53,0x0a80ccc5bbd06be093d51bbbaf268e2a1fe0b420,MONA,MonaCoin,22592,2538,0.3716,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+54,0xc253497f434b2085086a9ae42f2d2143f3c351ca,USDC,USD Coin,22349,6,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+55,0x7167d8eff9d7e8f58c58001697a61a71150e79bf,HIGH,Comedian,22163,9208,0.0686,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+56,0xbec40afa0e080e9dd3b9879673838e1ef2d90cbd,PEPE,Pepe,21595,2795,0.1505,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+57,0xe968d5654a3a25ae930d965256944be5bba30a91,USDT,Tether USD (USDT),21552,3,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+58,0x1b41d54b3f8de13d58102c50d7431fd6aa1a2c48,PIRATE,Pirate,21387,2346,0.3072,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+59,0xb281d84989c06e2a6ccdc5ea7bf1663c79a1c31a,ZETA,stoicDAO,21126,3839,0.3855,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+60,0x766b233b1da17f1ce5463553e70a70ca51e6e6ca,USDT,Tether USD,20302,76,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+61,0x67f102f1746e0ead50eef586a2f1c3d398638b16,USDC,USD Coin (USDC),20222,4,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+62,0x5f8c3af28b7af2fd628f9ccd14d12570da0715ae,OMG,BitGoatz,19985,2745,0.0285,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+63,0xb81029f9786277e8a86c00c4ce24566ec3293424,USDT,Tether USD (USDT),19385,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+64,0x010788f781975e66040afb3076b868e08d61c2a3,USDT,USDT...,18697,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+65,0x8942566e4cbe5262966ce8741948ad55fefb6d70,USDC,USD Coin (USDC),18409,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+66,0xddba1fea9969ba8be51f9618924b4500a2c9df8e,USDT,USDT..,18177,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+67,0x69a6caa3044d843e27d19e877d8793e8b88a249e,USDT,Tether USD,18135,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+68,0xae4b4de539ab88a4467a22b711b534671c5d2202,USDT,USDT...,18060,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+69,0x839c6ca36f51fc2dbf466e027b8a57f840dc9c57,FOX,Project Fox,17819,3442,0.0754,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+70,0xfe1ef2b469846d1832b25095ff51b004f090e0c6,PEPE,Pepe Coin,17197,3376,0.2841,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+71,0xab7b83ca4e0deab459cf45d71ede65701865a3ac,USDC,USDC...,17130,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+72,0xc1c146e09640fe9e5d670288cc43c6269949d9a1,ROBO,Robotrade,16925,2545,0.3947,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+73,0xaaf5520d9536480a82261bee357314478eddb2cd,PEPE,Pepe,16915,1571,0.3649,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+74,0x56aa6e978491d8cbeab13f8c1c7dad2f866c9672,YFI,YFI,16897,1561,0.2781,False,impersonator,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+75,0xe89751b31cd4e2eb7006ce168857f72c8e37bceb,MATH,MATH,16426,3667,0.3687,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+76,0x9e7e87608a34bc66396d53e69b9495bd8f5414df,BARD,Bard Protocol,16085,2866,0.2738,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+77,0x7c03c1d1c5b4ba1ac76551e27922e1dcaad57fd8,TOKEN,Token,15949,2995,0.3047,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+78,0x3928e7fb515eae85b3b01514050a55add8793334,AI,Autistic Intelligence,15794,1378,0.2717,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+79,0xb7ef03a771ef8f28b126f55be021997c44226f7a,WETH,WETH,15737,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+80,0x6d8f7ac13e8c2944d27e0f9bc6aa0122f2ec1384,SUPER,SuperMarket,15445,1741,0.297,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+81,0x5b985b4f827072febe33091b42729522b557bba1,T,T,15427,1772,0.2231,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+82,0xd4abf9926fa7620a0464a46b8cba41691f6cc55c,USDC,USD Coin (USDC),15351,3,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+83,0x6485a70d87994e57548dfb8f8bf382e8f505f0ef,USDC,USD Coin,14843,11,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+84,0xb7646b5c99f9949788249f4ef5caef3e830359ec,USDC,USD Coin,14840,61,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+85,0xb06db265e5a892a514cde41cf02f430ed86eea69,USDT,Tether USD (USDT),14727,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+86,0xddc6625feca10438857dd8660c021cd1088806fb,RAD,Radcoin V2,14609,1780,0.3922,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+87,0xf8fc4f865d05d6b622aecc08f4d595c92f205c1b,USDC,USD Coin (USDC),14406,3,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+88,0x88ef1beca37b59cd794976b16a7c226fd7424d0c,USDT,Tether USD,14136,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+89,0x569bc41be351178d3e365d06d22966b782b0cc30,USDT,USDT...,14115,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+90,0x4212a529b9dd67eb1a60f777577de99943f5da7b,USDT,Tether USD,13812,2,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+91,0xe6122fc47c03a62f42b5d22376c30ce1bc205bc4,UP,UPTOBER,13610,1465,0.3608,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+92,0xae143df95d6a7545118dbb8b5d33462bfe909a3b,USDT,USDT...,13467,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+93,0xf752c34a6680ce6d765f838f00ab7c40abfd4f7b,USDT,Tether USD (USDT),13361,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+94,0x876a76c80b32e5cfbb27fd840a1a530ef828ebec,ST,Spotted Turtle,13219,413,0.873,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+95,0x35363b396ce5590144f5533f08a76ebe97ce116c,USDT,USDT...,12881,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+96,0x7b414413cedeebfb3e2ecbeb378c4aaa778583ac,PEPE,Pepe,12868,1286,0.161,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+97,0x222d9170096869db9de9001ad6c5b869e6fefe7a,WETH,WETH,12454,3,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+98,0x4bf9f81efed4163b184568b296674dad0ae51420,FLOKI,Floki,12382,1959,0.2598,False,impersonator,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+99,0xbdd5e7c8235694dc012a34d5bed1e0d300267c55,PEPE,PepeXPepeJesusPepe2.0PepeXPEPEYELLOWPEPEBLUEPEPEGREENPEPEBLACKPEPEVIOLETPEPEPURPLEPEPERAINBOWPEPEINU,12209,1280,0.3319,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+100,0x40331eb48d295d35be0e05169d4bd1428c0853bd,USDT,Tether,12147,1326,1.0,False,fake,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+101,0xfac1f71b4de5d2fdbbaab42efc04840131edd470,USDT,USDT...,12040,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+102,0x1cc2b070caf016a7ddc3047f93272e8c77c9dde9,USDC,USD Coin (USDC),11942,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+103,0x8dbd1331b1de57835b24657ed21d0691e2e7362a,SENT,SentimentAI,11846,2554,0.2942,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+104,0xce2e46afcc50c29daeb29cc3e5a6a5e45cd2f397,USDT,Tеthеr USD,11602,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+105,0xb4efd85c19999d84251304bda99e90b92300bd93,RPL,Rocket Pool,11565,2723,0.2822,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+106,0x9abc68b33961268a3ea4116214d7039226de01e1,USDC,UltraSuperfuckingDementedgreendildoretardstrengthCoin,11433,2392,0.3973,False,impersonator,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+107,0x84f9edbc0599961d9223eee4903ad45648b73536,BIT,Biter Dao,11304,1489,0.2686,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+108,0x082a2f1bb5b51b6bc8b87a7406f6bcdba6e02e9f,USDC,USD Coin,11233,32,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+109,0x64e830c626007d6aea8090711cd0dc6bbadafe1b,USDT,Tether USD,11212,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+110,0x5c3228e02fa41e767c7a202eee7b56c3bab9f932,FF,FatFingers,11193,1873,0.0538,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+111,0x256f9b5c9a523de853d6ec7640e86d451006b8e6,AI,Ai.com,11063,1441,0.3594,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+112,0x4defbc0c6113dc678bc2a4b77d6757eafd07219e,USDT,Tether USD,11061,21,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+113,0x5eb9ccf08ba4f6471d04077b6e8e24ae195baba1,WETH,WETH,11040,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+114,0x1757d3fbb3d4559ca573dcfbec6525d320365f1c,PEPE,CopeHarderBidenElizabethPauly69Inu,10984,1470,0.3486,False,legit,thấp,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+115,0x10da817b9b5311392ce21a9fbf198dac1d912f48,MATIC,HarryPotterObamaPokemon69Inu,10978,1316,0.3778,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+116,0xe5d2446600f15884ce208e1f572149d15ddb3260,WETH,Wrapped Ether,10947,5,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+117,0xc6cd44f9630886a7492cea3d9860e0510933a600,CAP,Fake Market Cap,10925,2555,0.3421,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+118,0xf9637adf4e766efe5ec6f2dba9f2107303751f5e,USDT,Tether USD,10901,6,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+119,0xe0c19090e28e6ba7c07dbc8d3def0e0cc59bfb56,USDT,Tether USD,10899,11,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+120,0xc371a00c91f313f5f5f4bc6a2ed0b848806a0d90,USDT,Tеthеr USD,10873,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+121,0x87debc6db38c46eebaf94d5432fd7e14a54803b9,USDT,Tеthеr USD,10670,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+122,0x4cfe8b8bff85064a0a887d98d4af0d15c11de965,USDT,Tеthеr USD,10639,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+123,0xb7135877cd5d40aa3b086ac6f21c51bbafbbb41f,AUSD,AusdToken,10610,1199,0.6076,False,unclear,thấp,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+124,0x41f7b8b9b897276b7aae926a9016935280b44e97,USDC,USD Coin,10221,2501,0.3551,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+125,0xa53e18be2a9d675622c5d543b2042d0aca69dab4,USDT,USDT...,10198,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+126,0x64694dcd6c7f2445a17da3e281f3d96c48fe6e75,USDC,USDC...,10192,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+127,0xd534f24db4f282aeea0fdf09b2de9dd5860cb25e,USDT,Tеthеr USD,10124,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+128,0x274e6946c928e7d3f960f3e8c7b6d6f6a2a391ca,PEPE,HarryPepe,10089,1022,0.3688,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+129,0x3a314d38b6e174240046bd2feb47f0d5d655c569,BASED,BasePunks,10072,1946,0.1678,False,legit,thấp,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+130,0x80486fb2e1bc695db9dbf205481b3b0aaeab8f8b,USDC,USD Coin (USDC),10066,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+131,0xed8aa3907432db4c7a785e2c3910fb40910940cc,APU,Apu,10061,2225,0.3288,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+132,0x19f9524b97f93c1414c3da218cb63e1426b11a8c,TIME,TimeTrollsNFT,10022,321,0.0006,False,legit,thấp,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+133,0x2df5d848ad6e235ef46ead0650c4ce86fa194222,WOJAK,Crypto Wojaks,10014,101,0.0006,False,legit,thấp,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+134,0x327754e384329c1865fbc955f793cdf268e9efe4,BLZ,Billionaires.zip,10000,1,0.0,False,unclear,thấp,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+135,0xc73f90a3f2552f8853b41139f01d8400dea7acd8,ZKP,ZKPixel,9946,878,0.3818,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+136,0x136852141821df34960325b14692ba5b5a3598c6,USDC,USD Coin (USDC),9886,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+137,0x7744a4167b319be20a68ab8a49ef12f70b69fa8a,Q,Q,9803,2494,0.3385,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+138,0x4f2287a623cffec9dad3c13c0d4287d39c50db77,USDT,USDT...,9643,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+139,0x42a356b5963a27821550c5a1721c860f1ffa84d5,USDT,Tether USD (USDT),9625,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+140,0x14713e38551ab6515e70cb8f15af5d74798e892f,SHIB,ShibariumBoneLeashPawTreat10Inu,9582,1285,0.3531,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+141,0x5583513a1e7e4b3a3aa7aa00e63a7b5e170712a3,USDT,USDT...,9559,4,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+142,0xf2baa6b10b10264503d1921f92cf9d19b6d3b018,USDT,Tet...USD,9350,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+143,0x39dc43d3b71703f3a83d1a965658c36a44acbc4d,ST,Simply Tigers,9245,1657,0.0025,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+144,0x7bee47f88dab85d8026970f78f4cebb0c184062b,COMP,Compound,9217,1368,0.3988,False,impersonator,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+145,0xca9a93bcf3bbc16b5576e208483c5c93bed20d2a,USDT,USDT...,9093,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+146,0x7d91a2805a1206ee0a7cd2d578fdbb100cdcdebe,USDT,Tеthеr USD,9056,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+147,0x947dfe2c32569ecc529bf566b6d839368a83bc50,HIGH,Get a Mac (Remix) | Open Editions by Highlight,8900,3877,0.0137,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+148,0x354c89c1610d6d3c14becee9578169426787ac50,USDT,USDT...,8892,7,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+149,0x5ff43451953139d2d75957173b45a2a0a6837f59,USDC,USD Coin (USDC),8856,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+150,0xdda5263649533af1193c9c836bccc9ffedc16065,USDT,USDT...,8842,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+151,0x44a5a32e9f1b470102d0999abc65e0dbaa519122,USDT,Tether USD (USDT),8801,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+152,0x31fe9d95dde43cf9893b76160f63521a9e3d26b0,PIRATE,Pirate,8752,966,0.5247,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+153,0xdc5291244a210ed98bf92df32c172a25d7b48580,USDC,USDC...,8719,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+154,0xc9418eb101840604c6ccfbc95b8e839c989a5627,USDT,Tether USD (USDT),8713,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+155,0x70040e97ce20581ed121be077fcc6d7aafe39c34,PEPE,PEPE,8581,1093,0.3357,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+156,0x8744dab2fa43055130a85c70d6b0676a82ae4704,USDC,USD Coin (USDC),8536,5,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+157,0x3fde5c8e91d1b3411fa9d602af3c4d2e83dfd588,CAP,THE CAPTAINZ,8438,356,0.0,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+158,0xb8054b408127063520f5b4f0184a77662a0890b1,USDT,USDT...,8415,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+159,0x332b7e2c9c5696db1cf2c3db20f2b141f4b642f0,OMNI,omnis.wtf,8386,358,0.0,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+160,0x87fe407db1af6a24717cf6c7fff35430a9f67dd9,DAI,Dai Stablecoin (DAI),8368,5,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+161,0xd9b854e27de84e6710d095315b83581e46267c16,WETH,Wrapped Ether (WETH),8351,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+162,0x5c1a0cc6dadf4d0fb31425461df35ba80fcbc110,FARM,Farm Land by Pixels,8272,2082,0.4859,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+163,0xbc7f24b6ca08ee71a9d5ad9250903adf04ebb62d,USDC,USDC,8242,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+164,0x4b3afbb89b0ff2784f605ca00cf2bd9410ec349e,AI,AI,8234,2016,0.3618,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+165,0x2697a5ad4004e619f8fc99d78209ff716528a38a,ANT,The Ant Republic,8200,1756,0.1034,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+166,0x8a739d67fc8d12d6d6fbbd7fc3cd7c401220e6a6,USDT,Tether USD,8197,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+167,0x95233eafa19722e43a9333e3dbb8985c7062ba4e,BITCOIN,HarryPotterObamaSonic10Inu,8190,1018,0.3725,False,impersonator,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+168,0x4ebe70cb942d5af0a18b9126762637e7098ff5fd,G,G Revolution,8132,1345,0.3978,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+169,0x9535c5cdd03b3cbb5ade6be69e0e9c730c1dff2b,TURBO,TURBOTOADS,8109,2145,0.0625,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+170,0xca1d5f755198a83e1ab40f05ed3653e26bcdc0a8,USDC,USDC...,8087,9,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+171,0x15e074f7435e6870439b76028cab13688788e787,USDT,Tеthеr USD,8083,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+172,0x15cf56641b9a513f078be8f4b2f133ab691e3225,COOK,LegitCook,8073,944,0.0079,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+173,0xd2ce920413a18444094a894c667cd73d67a49403,USDC,USDC...,8064,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+174,0x1d762ca34138c6b1e85d52b6edd734b831a0ddeb,ALICE,Alice,8010,721,0.3745,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+175,0x7edd8a4b04ae8428279137bb0313b89c5e0c82fb,USDT,Tеthеr USD,7953,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+176,0xbe26e6bf31574a8590a715bd1a6805a066bc14fa,USDT,USDT...,7949,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+177,0xfde00bd1da57349b0df85f134b18124266f3bc5b,DIA,Decentralized Intelligence Agency,7852,1014,0.4159,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+178,0x03f430ed5b29bb2d4d0df5db3dc4cc95a6dd7205,WETH,Wrapped Ether,7785,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+179,0xbdda0056ef37faf323a55f493ee571fdf64f7699,USDT,Tеthеr USD,7748,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+180,0xc9ed7a016bbc05285acd213998564e5fe486390f,PEPE,Pepe on ETH,7660,1470,0.3132,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+181,0xa7ad23477bbfa73850374f97e8f1df16f0097808,USDT,Tether USD,7647,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+182,0xfcbcebaada7f2563b40b7ad9695e18b354b2b1ae,PRIME,Prime Ape Planet,7570,629,0.009,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+183,0x6ff70e08f11a43bd3997f983741e636fcc030cf9,USDC,USD Coin,7567,55,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+184,0x0478aa9246eb94c87fddb470d53330a8f8b0c65e,AI,Antis Inu,7559,878,0.3994,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+185,0x489dc05b47a2bcd87e73a4550a55832f06c90d6a,AI,Autistic Individuals,7552,1066,0.3641,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+186,0x2b2d6b70af263b8a4cc3a85601077d1f08e0da01,USDC,USD Coin (USDC),7515,2,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+187,0xd12eac6387ef63a0b1479aaa5af4424fd7001179,USDT,Tеthеr USD,7512,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+188,0x0362567fb4581fa9fe7fbdd85cdfd768a67d6117,PEPE,Pepe Official,7476,1327,0.3432,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+189,0x18bf8c2e8fc66e79e0aef2416031564700698ff1,RARE,This is Rare,7361,997,0.0154,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+190,0xcd15e64e77bc7773d89c67be8a9b43146f64ea09,MC,Miaocraft,7358,1878,0.1567,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+191,0x65fe2e2a6955d17b9c4346bd3be5dd14be4a176d,WETH,WETH,7355,4,0.0001,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+192,0x69276706a5fe215ed14fd4d55e22456260191420,WOJAK,THE NEW WOJAK ,7308,1024,0.3608,False,legit,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+193,0xdc70b19f54fe4abc3a9830ac2575155ae7f90ffa,USDT,Tеthеr USD,7250,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+194,0xc73f2757d21027cf83482f44bb1b680bcfd03a20,USDT,USDT... (USDT),7204,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+195,0x6d851bb14400c98151ed9bb1c3fdf8be075a9960,USDT,USDT...,7163,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+196,0x05a758ea3a48881cf17451cca985762bf849e979,SOCKS,Unisocks Coin,7134,1478,0.326,False,impersonator,trung bình,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+197,0x62cc883b8d96fb98900ae6eb68dbb328e8e9f412,USDT,Tеthеr USD,7115,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token
+198,0xfbbe098ee65238e4d9f771404edddcbf89cd689b,TREE,TREEMEISTER,7084,1070,0.2647,False,legit,cao,"Claude soát lại 12/11/2026, chi tiết ở qc/03a_top82_review_1112.csv"
+199,0x9009975aaaec6b3c2b01fc5b00642c7118084bec,USDC,USDC...,7065,1,0.0,True,fake,,quy tắc hành vi 03a (khớp 117 token đầu độc của bản soát 04/11); chưa soát lại từng token

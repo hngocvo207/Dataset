@@ -23,6 +23,9 @@ WHERE block_timestamp >= TIMESTAMP('{T0}') AND block_timestamp < TIMESTAMP('{T1}
 UNION ALL
 SELECT e.src, e.dst, e.ts, 'token', e.tx_hash, e.token_address,
        CASE
+         -- fake_tokens.fake_reason (3a, 12/11): spoofed_events -> fake_token, impersonation -> impersonation_token;
+         -- hai lý do cùng mức ưu tiên (một token chỉ có một lý do), đều đứng trước zero_token.
+         WHEN f.fake_reason = 'impersonation' THEN 'impersonation_token'
          WHEN f.address IS NOT NULL THEN 'fake_token'
          WHEN e.std = 'erc20' AND REGEXP_CONTAINS(e.amount_hex, r'^0x0*$') THEN 'zero_token'
        END

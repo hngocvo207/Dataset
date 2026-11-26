@@ -3,6 +3,9 @@
 
 Token list công khai viết địa chỉ theo checksum (hoa thường lẫn lộn), trong khi BigQuery lưu chữ
 thường. Nếu không chuẩn hoá, token thật như USDT sẽ bị xếp thành fake_token mà không báo lỗi.
+
+Cột name (thêm 12/11/2026) phục vụ quy tắc mạo danh của 03a: token ngoài danh mục có symbol hoặc name
+trùng một token trong danh mục. maps/token_whitelist_extra.csv có cột address, symbol, name (name có thể trống).
 """
 import csv
 import hashlib
@@ -31,7 +34,7 @@ def main():
         for item in items:
             address = item["address"].strip().lower()
             if ADDRESS.match(address):
-                entry = tokens.setdefault(address, {"symbol": item["symbol"].strip(), "source": set()})
+                entry = tokens.setdefault(address, {"symbol": item["symbol"].strip(), "name": (item.get("name") or "").strip(), "source": set()})
                 entry["source"].add(path.stem)
                 kept += 1
         report[path.stem] = {"chain1": len(items), "kept": kept,
@@ -42,7 +45,7 @@ def main():
                 address = row["address"].strip().lower()
                 if not ADDRESS.match(address):
                     raise SystemExit(f"Địa chỉ sai định dạng trong {EXTRA.name}: {address}")
-                entry = tokens.setdefault(address, {"symbol": row["symbol"].strip(), "source": set()})
+                entry = tokens.setdefault(address, {"symbol": row["symbol"].strip(), "name": (row.get("name") or "").strip(), "source": set()})
                 entry["source"].add("extra")
 
     for symbol, address in CANARY.items():
@@ -52,10 +55,10 @@ def main():
     out = ROOT / "maps" / "token_whitelist.csv"
     with out.open("w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
-        writer.writerow(["address", "symbol", "source"])
+        writer.writerow(["address", "symbol", "name", "source"])
         for address in sorted(tokens):
             entry = tokens[address]
-            writer.writerow([address, entry["symbol"], "|".join(sorted(entry["source"]))])
+            writer.writerow([address, entry["symbol"], entry["name"], "|".join(sorted(entry["source"]))])
     report["total"] = len(tokens)
     (ROOT / "qc").mkdir(exist_ok=True)
     (ROOT / "qc" / "token_whitelist.json").write_text(json.dumps(report, indent=2) + "\n")

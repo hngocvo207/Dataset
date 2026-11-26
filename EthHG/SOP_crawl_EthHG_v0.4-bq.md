@@ -84,6 +84,17 @@ Các phương án để xem xét khi mở lại OOT:
 | 17 | Cohort cần `first_seen` trước khi chọn seed, nhưng `08b` chạy sau | — | Thêm `04c_first_seen_pre` (lịch sử trước `T0` cho mọi địa chỉ trong `addr_activity`); `08b` đọc lại `04c`, không quét lịch sử nữa | Bước 4, 8b |
 | 18 | Thiếu nguồn nhãn cùng thời với 2023 có ngày gắn cờ | ScamSniffer không có ngày lên danh sách | Thêm ứng viên: nhóm Phish/Hack của Etherscan trong hai repo nhãn đang dùng (ngày suy từ lịch sử commit), nhãn PhishEye | 1f |
 
+### Chỉnh sửa ngày 12/11/2026 theo quyết định của mentor (vẫn là v0.4)
+
+| # | Vấn đề | Lý do | Cách sửa | Mục |
+|---|---|---|---|---|
+| 19 | Quy tắc hành vi bỏ sót token mạo danh có người dùng thật (PayPal USD, WETH/ZRO giả ở phần đuôi) | Token mạo danh là công cụ chính của address poisoning và airdrop lừa đảo; danh sách chọn tay có nguy cơ rò rỉ nhãn và không áp được cho OOT | Quy tắc **mạo danh**: token ngoài danh mục có symbol hoặc name trùng danh mục (sau chuẩn hoá ký tự) → `fake_reason = impersonation`, cạnh `impersonation_token`, ngang hàng `fake_token`. Danh sách tay chỉ dùng đo độ phủ | 3a, 3c, 7e, 7f |
+| 20 | Bản soát top 199 ngày 04/11 bị mất | Thiếu 68 địa chỉ whitelist | Soát lại 82 token không bị xếp giả (`qc/03a_top82_review_1112.csv`): 64 token thật vào `maps/token_whitelist_extra.csv`; whitelist thêm cột `name` | 3a |
+| 21 | Mỗi lần đổi `fake_tokens` phải chạy lại `03c` (1,2 TB) và `04c` (981 GB) | Chỉ phần token đổi | `03c_patch_fake_reason.sql` (188 GB) cập nhật `junk_hint` tại chỗ, kèm `03c_patch_check.sql`; `04c` lưu mốc theo nguồn (`fs_tx`, `fs_trace`, `fs_token`), lần sau chỉ chạy `04c_refresh_token.sql` | 3c, 4c |
+| 22 | Hub `service`, `infra` lẫn vào `eoa`/`contract_other` làm sai heterophily và nhiễu message passing | 17 hub được thêm tay; danh sách phải phủ cả 2024 trước khi đóng băng `maps/` | Gán `service`/`infra` chỉ từ nhãn công khai hoặc quy tắc on-chain (`05c_infra_onchain.sql`: fee recipient ≥ 0,1% block/năm; ví gửi blob ≥ 100 lần trong ≥ 30 ngày của 2024); cột `ntype_rule`; loại khỏi seed và tập node cần phân loại | Bước 5, 9b |
+| 23 | Tỉ lệ cạnh rác chưa nói lên độ chính xác | `mass_airdrop` lớn nhất và dễ bắt nhầm phân phối hợp lệ; mẫu ngẫu nhiên theo cạnh bị vài token lớn chi phối | 7f lấy mẫu `mass_airdrop` phân tầng theo token; so tỉ lệ cạnh bị loại và số seed dưới `MIN_DEG` giữa hai lớp seed | 7f |
+| 24 | Nhãn chưa chín ở cuối 2023 | ScamSniffer không thêm địa chỉ sau 02/12/2023; tỉ lệ dương theo tháng xuất hiện giảm từ 14/100k (01/2023) xuống 0,04/100k (12/2023) | `05q_label_maturity.sql`; chờ mentor quyết định cách chia tập (Mục 10) | Bước 5, Mục 10 |
+
 ---
 
 ## 1. Mục đích và phạm vi
@@ -375,19 +386,24 @@ Ghi kết quả và quyết định vào manifest. Mentor duyệt.
 
 Cạnh rác được đánh dấu ngay ở bảng rút gọn; Bước 4–6 chỉ dùng cạnh sạch. Cạnh rác **không bị xoá**, vẫn được trích ở Bước 7 kèm lý do.
 
-**3a. Danh mục token và token giả** (chạy cho từng cửa sổ) ✅ đã chạy 12/11/2026 với whitelist hiện có; **chưa có 68 địa chỉ** của `token_whitelist_extra_additions.csv`:
+**3a. Danh mục token, token giả và token mạo danh** (chạy cho từng cửa sổ) ✅ chạy lại 12/11/2026 theo quyết định của mentor (quy tắc mạo danh, whitelist thêm 64 địa chỉ):
 
 ```bash
 # Trước tiên nối các địa chỉ đã soát vào maps/token_whitelist_extra.csv
 .venv/bin/python scripts/03_token_whitelist.py
-bq load --location=US --replace --source_format=CSV --skip_leading_rows=1 ethhg_shared.token_whitelist maps/token_whitelist.csv \
-  address:STRING,symbol:STRING,source:STRING
+bq load --location=US --replace --source_format=CSV --skip_leading_rows=1 --allow_quoted_newlines ethhg_shared.token_whitelist maps/token_whitelist.csv \
+  address:STRING,symbol:STRING,name:STRING,source:STRING
 R --yes sql/03a_fake_candidates.sql sql/03a_fake_tokens.sql sql/03a_qc_fake_top.sql
 ```
 
-- **Whitelist:** hiện có 6.149 token (Uniswap 484, CoinGecko 6.111, thêm tay GALA v1), đã đưa về chữ thường. Sẽ thêm 68 địa chỉ từ `token_whitelist_extra_additions.csv`, nên số này sẽ đổi. File thêm tay: `maps/token_whitelist_extra.csv`, cột `address, symbol`. Whitelist còn được `03d` dùng: token trong whitelist không bị xét `mass_airdrop`.
-- **Ứng viên (`03a_fake_candidates`):** token trùng symbol với list Uniswap, trừ `SLP`, `BPT`, `UNI-V2`, `LP`, `CAKE-LP`, và không nằm trong whitelist, kèm chỉ số hành vi trong `[T0, T1)`. Dry-run 2023 quét **128,7 GB** (khoảng $0,73).
-- **Token giả (`03a_fake_tokens`):** ứng viên có `decimals`, không phải ERC-721, có giao dịch trong cửa sổ, `tx_initiators < FAKE_MAX_INITIATORS` và `self_share < FAKE_MAX_SELF_SHARE`. Bước này đọc từ bảng ứng viên nên gần như không tốn phí. Quy tắc không dùng nhãn.
+- **Whitelist (danh mục):** 6.213 token (Uniswap 484, CoinGecko 6.111, thêm tay 65: GALA v1 và 64 token thật từ bản soát lại top 199 ngày 12/11), đã đưa về chữ thường, có cột `name`. File thêm tay: `maps/token_whitelist_extra.csv`, cột `address, symbol, name, note`; danh sách 64 địa chỉ và lý do ở `maps/token_whitelist_extra_additions.csv`. Whitelist còn được `03d` dùng: token trong whitelist không bị xét `mass_airdrop`.
+- **Ứng viên (`03a_fake_candidates`, sửa 12/11):** token ngoài whitelist có **symbol hoặc name** trùng một token trong whitelist sau chuẩn hoá: NFKC, đổi chữ Cyrillic/Greek đồng dạng sang Latin, bỏ khoảng trắng, ký tự vô hình và `$` ở đầu, viết hoa. Bỏ `SLP`, `BPT`, `UNI-V2`, `LP`, `CAKE-LP`. Kèm chỉ số hành vi trong `[T0, T1)` và cột `match_*` (khớp theo đường nào; `match_uni_sym_exact` là quy tắc cũ). Dry-run 2023 quét **129 GB** (khoảng $0,73).
+- **Token giả và mạo danh (`03a_fake_tokens`, sửa 12/11):** chỉ xét token có `decimals`, không phải ERC-721, có giao dịch trong cửa sổ. Mỗi token một lý do (`fake_reason`):
+  - `spoofed_events` (cạnh `fake_token`): `tx_initiators < FAKE_MAX_INITIATORS` và `self_share < FAKE_MAX_SELF_SHARE`. Áp cho mọi ứng viên, vì đã có bằng chứng hành vi.
+  - `impersonation` (cạnh `impersonation_token`): còn lại, nếu trùng symbol/name của danh mục `IMPERSONATION_CATALOG` (mặc định `uniswap`, cộng tài sản gốc ETH: symbol ETH, name ETHER/ETHEREUM), **hoặc** chỉ trùng danh mục nhờ ký tự ngụy trang (`disguised`, ví dụ "UЅDТ", "ЕТН" viết bằng chữ Cyrillic) với bất kỳ phần nào của danh mục.
+  - Lý do chọn `uniswap` thay vì cả danh mục: khớp theo CoinGecko thêm khoảng 29 nghìn token / 16 triệu lượt chuyển, phần lớn là ký hiệu chung (CAT, DOG, INU, LOVE, X) và token ra đời sau 2023 (danh sách chụp năm 2025), tức trùng tình cờ. Đổi sang `all` chỉ cần chạy lại từ `03a_fake_tokens`, không quét lại.
+  - **Quyết định 12/11 (Claude đóng vai mentor theo yêu cầu người dùng):** giữ `IMPERSONATION_CATALOG = uniswap`, cộng ETH gốc và mọi token ngụy trang ký tự. Đăng ký trước cách xử lý nếu 7f không đạt: nếu mẫu 50 cạnh `impersonation_token` dưới 90% đúng là rác, **thu hẹp** chứ không mở rộng (chỉ giữ token trong list Uniswap đã có contract trước `T1`, cộng `disguised`), và không thêm tay. Báo cáo phương án `all` như một ablation độ nhạy ở 7f.
+  - Bảng vẫn tên `fake_tokens` (mỗi địa chỉ một dòng), nên `03c`, `04c`, `07d`, `07e` JOIN qua `address` như cũ. Quy tắc không dùng nhãn và đóng băng trước OOT.
 - **Căn cứ ngưỡng** (data owner soát top 199 của 2023): 117 token đầu độc có tối đa 79 người khởi tạo và `self_share < 0.005`; mọi ERC-20 có giao dịch thật có từ 413 người khởi tạo. Bản soát `fake_top_review_reviewed.csv` chưa có trên server.
 - **Chạy lại:** đổi ngưỡng thì chạy từ `03a_fake_tokens`; đổi whitelist thì chạy từ `03a_fake_candidates`. Sau đó đều phải chạy lại từ `03c`, vì nhãn `fake_token` đi vào `ev_clean`.
 - **Tương thích:** các bước sau (`03c`, `04c`, `07d`, `07e`) chỉ JOIN qua cột `address`; bảng mới vẫn có cột này và mỗi địa chỉ một dòng. Bảng trên BigQuery vẫn là danh sách cũ 97.896 token theo ký hiệu cho tới khi chạy lệnh trên.
@@ -396,11 +412,11 @@ R --yes sql/03a_fake_candidates.sql sql/03a_fake_tokens.sql sql/03a_qc_fake_top.
 - **Tái lập:** bảng `tokens` công khai có thể thay đổi theo thời gian, nên phải ghi ngày tạo `fake_tokens` và lưu bản xuất của nó vào manifest.
 - **Bắt buộc soát tay** kết quả `03a_qc_fake_top`: 200 ứng viên nhiều lượt chuyển nhất kèm cột `is_fake`, kiểm tra cả token thật bị xếp giả lẫn token giả lọt lưới. Token thật bị xếp nhầm thì thêm vào `token_whitelist_extra.csv` và chạy lại 3a. Danh sách này chỉ phủ phần đầu; phần đuôi chỉ được kiểm tra gián tiếp qua mẫu cạnh ở 7f.
 
-**Điểm chờ quyết định về token giả:**
+**Điểm chờ quyết định về token giả** (điểm 1 đã được mentor quyết định 12/11: chặn bằng quy tắc mạo danh ở trên, không dùng danh sách tay):
 
 | # | Vấn đề | Hệ quả | Hạn quyết định |
 |---|---|---|---|
-| 1 | Quy tắc không bắt được **14 token mạo danh có người dùng thật giao dịch** (ví dụ PayPal USD, Compound) | Cạnh của chúng vẫn nằm trong `ev_clean` và được `07d` coi là cạnh thật. Nếu mentor muốn coi là rác, cần thêm danh sách chặn thủ công, ví dụ `maps/token_blocklist_extra.csv`. **Chưa thêm**, chờ mentor | Trước `03c` |
+| 1 | ~~Quy tắc không bắt được 14 token mạo danh có người dùng thật giao dịch~~ | **Đã giải quyết 12/11:** quy tắc mạo danh (`fake_reason = impersonation`) bắt cả 51 token soát tay đánh giả/mạo danh/spam (`qc/03a_imperson_coverage.csv`) | — |
 | 2 | `04c` loại `fake_tokens` khi quét **lịch sử trước `T0`** (trước 11/11 là `08b`, trước `T1`), nhưng danh sách chỉ xét hành vi trong cửa sổ và bỏ các ứng viên không có giao dịch trong cửa sổ | Token giả chỉ hoạt động trước 2023 được tính là thật, nên `first_seen_global` của người nhận có thể sớm hơn thực tế, và điều đó ảnh hưởng tới phép chia tập. QC #19 không phát hiện được lỗi này | Trước `04c` |
 | 3 | `fake_tokens` và `fake_token_candidates` nằm ở `{SH}`, trong khi danh sách phụ thuộc cửa sổ | Chạy 3a với config khác sẽ **ghi đè** danh sách của cửa sổ chính, mà `04c`, `07d`, `07e`, `08d` của cửa sổ chính vẫn đọc bảng này. Phải chuyển hai bảng sang `{DS}` | Trước khi chạy 3a với bất kỳ config nào khác `config_main.yaml` |
 
@@ -414,11 +430,17 @@ R --yes sql/03q_junk_share.sql sql/03q_unparsed.sql
 | File | Nội dung |
 |---|---|
 | `03b_token_events` | Mọi event Transfer, TransferSingle, TransferBatch trong cửa sổ, từ `logs`. `std`: `erc20`, `erc721`, `erc1155`, `transfer_unindexed`, `unparsed` |
-| `03c_ev_window` | Tx, internal, token; có `tx_hash`, `token_address`, `junk_hint` (`zero_eth`, `dust_eth`, `fake_token`, `zero_token`) |
+| `03c_ev_window` | Tx, internal, token; có `tx_hash`, `token_address`, `junk_hint` (`zero_eth`, `dust_eth`, `fake_token`, `impersonation_token`, `zero_token`). Khi chỉ `fake_tokens` đổi: chạy `03c_patch_fake_reason.sql` rồi `03c_patch_check.sql` (phải ra 0 dòng) thay vì chạy lại cả file |
 | `03d_junk_tx` | Giao dịch chuyển một token ngoài danh mục cho ít nhất `AIRDROP_FANOUT` người nhận |
 | `03e_ev_clean` | View cạnh sạch, dùng cho Bước 4–6 |
 
-**Kết quả 3a (12/11/2026).**
+**Kết quả 3a theo quy tắc mạo danh (12/11/2026, chạy lại).**
+- 311.043 ứng viên, 59.412 có giao dịch trong 2023. `fake_tokens` có **19.084 token** (15,36 triệu lượt chuyển): `spoofed_events` 10.735 token (10,89 triệu; gồm đủ 4.556 token của quy tắc cũ), `impersonation` 8.349 token (4,47 triệu; 260 token ngụy trang ký tự). Bản trước lưu ở `ethhg_shared.fake_tokens_behav_1112`.
+- **Độ phủ** trên danh sách tay (`qc/03a_imperson_coverage.csv`): bắt đủ **51/51** token soát tay đánh `fake`, `impersonator`, `spam_airdrop` (bản 41 token và bản 82 token). Con số này **không phải bằng chứng độc lập**: các token đó vốn được tìm ra từ tập ứng viên trùng symbol. 64 token thật trong top 199 nằm trong whitelist nên không bị bắt; nếu không có whitelist, quy tắc sẽ bắt nhầm 37 token có thể chia nhỏ có người dùng thật, tức độ chính xác ở phần đầu chỉ khoảng 30%. Phần đuôi và năm 2024 không có whitelist che, nên độ chính xác thật phải đo ở 7f.
+- **Bằng chứng độc lập:** sau khi chạy lại, số EOA `poisoning` có cạnh sạch giảm từ 1.267.887 xuống 351.763: khoảng 916 nghìn ví poisoning chỉ hoạt động qua token giả hoặc mạo danh. Nhãn poisoning không được dùng khi xây quy tắc.
+- Token "D三G三N" (chữ Hán 三) không bị bắt: không phải ký tự đồng dạng Latin, giữ nguyên.
+
+**Kết quả 3a theo quy tắc hành vi (12/11/2026, bản trước khi có quy tắc mạo danh).**
 - 99.175 ứng viên, trong đó 13.710 có giao dịch trong 2023. `fake_tokens` có **4.556 token**, chiếm 5.441.565 lượt chuyển. Danh sách cũ theo ký hiệu (97.896 token) lưu ở `ethhg_shared.fake_tokens_symbol_rule_0411`.
 - Trong top 200 (`qc/03a_qc_fake_top_ethhg_main.json`), 199 token trùng với bản soát 04/11, trong đó 117 token có `is_fake = TRUE`. Con số này khớp với 117 token đầu độc của bản soát.
 - Có 1 token mới ở hạng 200: MC "Memecoin" `0x28a3…6fda`, với 964 người khởi tạo và `self_share` 0,40. Quy tắc xếp nó là thật. Token này thuộc nhóm token mạo danh có người dùng thật (điểm chờ quyết định 1).
@@ -439,6 +461,16 @@ R --yes sql/03q_junk_share.sql sql/03q_unparsed.sql
 
 Cạnh token bị đánh dấu là **10,03%, vừa vượt ngưỡng cảnh báo 10%**. Phần lớn đến từ `mass_airdrop` (4,8%) và `zero_token` (4,0%); `fake_token` chỉ 1,25%. Cần xem ở 7f.
 
+**Sau khi chạy lại theo quy tắc mạo danh (12/11/2026):** `03c_patch_fake_reason` (188 GB; kiểm tra 0 cạnh mồ côi), `03d` (136 GB, whitelist mới), `03q` (74 GB).
+
+| Nguồn | Sạch | Rác |
+|---|---:|---:|
+| tx | 381.353.362 | `zero_eth` 1.430.678; `dust_eth` 316.611 (0,46%) |
+| internal | 169.561.042 | — |
+| token | 384.370.570 | `mass_airdrop` 18.973.800 (4,35%); `zero_token` 17.319.299 (3,97%); `fake_token` 10.885.648 (2,50%); `impersonation_token` 4.473.917 (1,03%) — tổng **11,85%** |
+
+`mass_airdrop` giảm vì 64 token thật mới vào whitelist được miễn, và vì cạnh của token nay bị gắn `fake_token`/`impersonation_token` không còn tính là airdrop. Mentor đã quyết định để 7f kiểm tra độ chính xác thay vì xét con số 10%.
+
 **Dấu hiệu bất thường:**
 - Trên 10% cạnh token bị đánh dấu ở cửa sổ chính → rà lại danh mục token. Pilot 15/06/2023 đã ở mức 11,6% (fake 5,8%, zero 3,6%, airdrop 2,2%), nên phải xem kỹ khi có số cả năm.
 - OOT có tỉ lệ cạnh rác **thấp hơn** cửa sổ chính → rà lại quy tắc.
@@ -451,11 +483,13 @@ Cạnh token bị đánh dấu là **10,03%, vừa vượt ngưỡng cảnh báo
 R sql/04a_contract_addrs.sql sql/04b_addr_activity.sql sql/04c_first_seen_pre.sql
 ```
 
-**Kết quả 4a, 4b (12/11/2026):** `addr_activity` có 55.511.632 địa chỉ, gồm 45.740.497 EOA. Nhãn hoạt động trên cạnh sạch: 2.921 `phish` (2.653 EOA) và 1.277.425 `poisoning`. Tỉ lệ tự nhiên khoảng 58 phisher EOA trên 1 triệu EOA. Trong 2.505 phisher EOA `fresh` của `02e`, có 2.501 địa chỉ nằm trong `addr_activity`; 4 địa chỉ ScamSniffer chỉ có cạnh rác.
+**Kết quả 4b chạy lại (12/11/2026, sau quy tắc mạo danh):** `addr_activity` có **53.300.626** địa chỉ, gồm **43.529.891** EOA; nhãn hoạt động: 2.921 `phish` (không đổi), 361.301 `poisoning` (trước 1.277.425).
+
+**Kết quả 4a, 4b (12/11/2026, bản đầu):** `addr_activity` có 55.511.632 địa chỉ, gồm 45.740.497 EOA. Nhãn hoạt động trên cạnh sạch: 2.921 `phish` (2.653 EOA) và 1.277.425 `poisoning`. Tỉ lệ tự nhiên khoảng 58 phisher EOA trên 1 triệu EOA. Trong 2.505 phisher EOA `fresh` của `02e`, có 2.501 địa chỉ nằm trong `addr_activity`; 4 địa chỉ ScamSniffer chỉ có cạnh rác.
 
 Bậc tính **trên cạnh sạch**, nên địa chỉ chỉ nhận spam không được coi là hoạt động. Ghi vào QC: số địa chỉ, số EOA, số nhãn theo `label_type`, tỉ lệ tự nhiên = `phish` hoạt động / EOA hoạt động; báo thêm các số này **trong cohort**.
 
-**4c. Thời điểm xuất hiện trước cửa sổ** (mới, 11/11). Tính một lần cho mọi địa chỉ trong `addr_activity`, để Bước 5 lọc cohort và `08b` dùng lại. Dùng đúng các nhánh và điều kiện của `08b` hiện tại; chỉ đổi mốc thời gian thành `T0` và tập địa chỉ thành `addr_activity`. Nếu bản `08b` đang dùng khác SQL dưới đây, theo `08b`.
+**4c. Thời điểm xuất hiện trước cửa sổ** (mới, 11/11; 12/11 lưu thêm mốc theo nguồn `fs_tx`, `fs_trace`, `fs_token` — xem `sql/04c_first_seen_pre.sql`, khối SQL dưới là bản 11/11). Khi chỉ `fake_tokens` đổi và `addr_activity` giữ nguyên tập địa chỉ, chạy `sql/04c_refresh_token.sql` (chỉ quét `token_transfers`). Tính một lần cho mọi địa chỉ trong `addr_activity`, để Bước 5 lọc cohort và `08b` dùng lại. Dùng đúng các nhánh và điều kiện của `08b` hiện tại; chỉ đổi mốc thời gian thành `T0` và tập địa chỉ thành `addr_activity`. Nếu bản `08b` đang dùng khác SQL dưới đây, theo `08b`.
 
 ```sql
 -- sql/04c_first_seen_pre.sql
@@ -483,7 +517,9 @@ GROUP BY act.address;
 
 Địa chỉ không có dòng trong `first_seen_pre` là địa chỉ xuất hiện lần đầu trong cửa sổ. Từ đây: `first_seen_global = COALESCE(first_seen_pre, first_seen_window)`.
 
-**Kết quả 4c (12/11/2026, 980,8 GB):** 16.477.367 trong 55.511.632 địa chỉ có hoạt động trước 2023. Với `COHORT_START = 2022-01-01`, 36.615.690 trong 45.740.497 EOA thuộc cohort. `fake_tokens` dùng ở đây là danh sách theo cửa sổ 2023 (điểm chờ quyết định 2 của 3a).
+**Kết quả 4c chạy lại (12/11/2026, 981 GB):** 16.470.607 địa chỉ có hoạt động trước 2023; 34.408.775 EOA thuộc cohort. Với 6.728.124 địa chỉ, lần xuất hiện sớm nhất trước 2023 là một lần nhận token, nên danh sách token giả ảnh hưởng trực tiếp tới tuổi tài khoản.
+
+**Kết quả 4c (12/11/2026, bản đầu, 980,8 GB):** 16.477.367 trong 55.511.632 địa chỉ có hoạt động trước 2023. Với `COHORT_START = 2022-01-01`, 36.615.690 trong 45.740.497 EOA thuộc cohort. `fake_tokens` dùng ở đây là danh sách theo cửa sổ 2023 (điểm chờ quyết định 2 của 3a).
 
 `05a` (chạy thử, chỉ đếm, chưa điền `N_NEG`):
 
@@ -495,6 +531,8 @@ GROUP BY act.address;
 
 Nếu mentor duyệt cohort, seed dương là **2.530** (98,7% ScamSniffer), và `N_NEG = 100 × 2.530 = 253.000`. Chưa điền vào config.
 
+**Mentor duyệt cohort (12/11):** mốc `COHORT_START = 2022-01-01`; lớp dương là "EOA bị ScamSniffer gắn cờ trong thời kỳ drainer". `05a` chạy lại sau quy tắc mạo danh: seed dương vẫn **2.530** (34 + 2.496), `poisoning` dùng được 351.763. **`N_NEG = 253.000`** đã điền vào `config_main.yaml`. Đối soát với `02e` (2.620 EOA, 115 cũ) ở `PROCESS_LOG` #38 và `qc/05q_cohort_reconcile.csv`: chênh lệch hoàn toàn do định nghĩa (37 EOA chỉ có cạnh internal/token, 4 EOA chỉ có cạnh rác, 2 EOA có hoạt động trước 2022 không phải giao dịch thường).
+
 ---
 
 ### Bước 5 — Chọn seed
@@ -504,7 +542,7 @@ Nếu mentor duyệt cohort, seed dương là **2.530** (98,7% ScamSniffer), và
 ```bash
 .venv/bin/python scripts/05_entity_labels.py
 bq load --location=US --replace --source_format=CSV --skip_leading_rows=1 --allow_quoted_newlines ethhg_shared.entity_labels maps/entity_labels.csv \
-  address:STRING,entity_type:STRING,name:STRING,source:STRING,license:STRING
+  address:STRING,entity_type:STRING,name:STRING,source:STRING,license:STRING,ntype_rule:STRING
 R --yes sql/05q_entity_coverage.sql sql/05q_unlabeled_hubs.sql
 ```
 
@@ -513,6 +551,13 @@ R --yes sql/05q_entity_coverage.sql sql/05q_unlabeled_hubs.sql
 **Bổ sung 12/11.**
 - Thêm 12 sàn vào bảng `EXCHANGES` của `05_entity_labels.py`: Bitvavo, ChangeNOW, Coinhako, CoinList, CoinW, Hoo.com, LAToken, MaskEX, Paxos, Revolut, Shakepay, Uphold. Sửa mẫu loại `pay\b` thành `\bpay\b`, vì mẫu cũ chặn nhầm tên sàn "Shakepay".
 - Kết quả: thêm 130 địa chỉ, không địa chỉ nào bị bớt hay đổi loại. 11 trong top 100 hub chưa có nhãn nay đã có nhãn.
+- **Chuyển `service`/`infra` sang quy tắc (12/11, mentor):** chỉ gán từ nhãn công khai hoặc quy tắc on-chain; mỗi dòng có cột **`ntype_rule`** (`label:<nhãn>`, `label-role:<dự án L2>`, `onchain:<quy tắc>`, `manual-public-label:<nhãn>`). `maps/entity_labels_extra.csv` chỉ còn 2 dòng `exchange`; script dừng nếu file này có `service`/`infra`.
+  - `service` (88): nhãn `payments`, `alphapo`, `coinspaid`, `bitpay`, `gambling`; nhãn `circle`/`centre` chỉ lấy ví "Circle", "Circle: Deposit", "Circle: BUIDL Off-Ramp".
+  - `infra` (271): nhãn `mev-builder` (trừ "MEV Bot"); tên thẻ vai trò (batcher, batch submitter/poster/committer, sequencer, proposer, L2 operator) trong nhãn của các dự án L2; và `sql/05c_infra_onchain.sql` → `maps/entity_labels_onchain.csv` (90 địa chỉ mới; 21 GB), chạy **một lần cho 2023–2024** để phủ cả OOT trước khi đóng băng `maps/`:
+    - `block_fee_recipient`: địa chỉ nhận phí của ≥ 0,1% số block trong một năm (51 địa chỉ: beaverbuild, Titan, rsync, Flashbots, BuilderNet, vault của Lido, Rocket Pool...);
+    - `blob_sender`: ví gửi ≥ 100 giao dịch blob trong ≥ 30 ngày của 2024 (77 địa chỉ, gồm batcher Base `0x5050…76c9` mà hai repo không có). Điều kiện số ngày loại các ví blobscription cuối 03/2024.
+  - Bỏ "ZachXBT: Old Donate" (ví quyên góp, không phải service).
+  - **Bản hiện tại** (12/11, đã tải lên kèm cột `ntype_rule`): **10.862** địa chỉ: 9.287 `dex`, 826 `exchange`, 336 `bridge`, 271 `infra`, 88 `service`, 54 `mixer`. Lệnh tải: thêm `,ntype_rule:STRING` vào schema.
 - 89 hub còn lại nằm trong `qc/05q_unlabeled_hubs_review.csv` để soát tay trên Etherscan web:
   - 17 hub có thẻ ở nhóm chưa ánh xạ **đã được thêm** (12/11) qua `maps/entity_labels_extra.csv`, file mà `05_entity_labels.py` gộp vào:
     - `infra` (10): MEV builder, L2 batcher, L2 operator;
@@ -557,6 +602,19 @@ COALESCE(fs.first_seen_pre, a.first_seen_window) >= TIMESTAMP('{COHORT_START}')
 - **`05a`:** thêm cột `source_group` (cùng biểu thức `CASE` như `02e`) vào `GROUP BY`; thêm hai cột `eoa_usable_cohort` (có điều kiện cohort) và `eoa_legacy_dropped` (ngoài cohort).
 - Đặt `N_NEG = SEED_NEG_RATIO × tổng eoa_usable_cohort` của `phish`.
 
+**Độ chín của nhãn theo tháng xuất hiện đầu tiên** (`sql/05q_label_maturity.sql`, 7,8 GB; `qc/05q_label_maturity.csv`). Cùng bộ lọc EOA với `05b`. Tỉ lệ phisher trên 100 nghìn EOA theo tháng của `first_seen_global`:
+
+| Tháng | 01/23 | 02 | 03 | 04 | 05 | 06 | 07 | 08 | 09 | 10 | 11 | 12/23 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Seed dương | 271 | 278 | 262 | 258 | 247 | 155 | 146 | 212 | 109 | 82 | 9 | 1 |
+| /100k EOA | 14,2 | 14,1 | 11,4 | 11,3 | 10,5 | 6,5 | 5,6 | 9,3 | 4,9 | 3,7 | 0,38 | 0,04 |
+
+Nhãn **chưa chín** ở cuối năm: ScamSniffer không thêm địa chỉ sau 02/12/2023, và tài khoản xuất hiện từ 09/2023 có tỉ lệ dương giảm mạnh. Chia 70/10/20 theo thời gian sẽ đặt tập test vào khoảng 10–12/2023, nơi gần như không có nhãn dương; phải báo cáo và để mentor quyết định cách chia (Mục 10). Các tháng 2022 chỉ gồm địa chỉ còn hoạt động trong 2023, nên không so trực tiếp với 2023.
+
+**Kết quả `05b` (12/11/2026):** 2.530 seed dương, 253.000 seed không nhãn.
+
+**Kiểm tra tay 100 seed dương** (`sql/05q_pos_sample100.sql`, `qc/05q_pos_sample100_review.csv`; 10 MulDiGraph/B4E + 90 ScamSniffer, chọn theo hash): 75 có cờ Phish/Hack trên Etherscan (62 do nguồn độc lập với ScamSniffer), 5 liên kết trực tiếp với ví Fake_Phishing, 5 có hành vi giống drainer, 13 không rõ, 2 đáng nghi (một địa chỉ nạp tiền Binance, một ví giao dịch DeFi bình thường). Có bằng chứng ủng hộ 85/100; ước lượng nhiễu nhãn dương rõ ràng khoảng 2%, phần không kiểm chứng được khoảng 13%. 4/100 seed chỉ có bậc 1. Giữ nguyên lớp dương; ghi tỉ lệ này vào `qc_report.md`.
+
 **Quy ước:**
 - `label = 1` là phishing; `label = NULL` là **không nhãn** (PU), không phải "bình thường".
 - Địa chỉ `poisoning` không là seed dương và không làm seed không nhãn. Chúng vẫn có thể vào đồ thị qua mở rộng. Việc đưa poisoning vào lớp dương là quyết định của mentor; mặc định là không.
@@ -582,6 +640,8 @@ R --yes sql/06c_scale_qc.sql
 - OOT nên dùng cùng tham số với cửa sổ chính; nếu buộc phải chỉnh, ghi vào manifest như một khác biệt về pipeline.
 - Mentor duyệt quy mô từng cửa sổ.
 
+**Kết quả cả năm 2023 (12/11/2026):** 255.530 seed (2.530 dương; 56 seed là hub, không mở rộng) → 852.921 node hop 1 → **2.630.484 node** (`HUB_DEG` 5.000, `HOP2_PERMILLE` 100), dưới `NODE_MAX`. Cổng quy mô đạt; không chỉnh tham số. Quét 331 GB.
+
 Pilot 1 ngày: 16.160 seed → 33.499 node hop 1 → 67.023 node. Không suy ra được quy mô cả năm từ con số này, vì bậc của node tăng theo độ dài cửa sổ.
 
 ---
@@ -597,17 +657,40 @@ R --yes sql/07h_poison_coverage.sql
 ```
 
 - **7a.** `sub_id` là chuỗi rỗng, để JOIN theo `(tx_hash, sub_id)` hoạt động đúng.
+- **7b** (12/11/2026): không đọc `traces.input`, nên `method_id` của cạnh internal luôn null. Chi phí giảm từ 1.769 GB xuống 471 GB. Cột này không dùng cho `etype` (9c), `07d` hay `07e`.
 - **7c.** Lọc từ `token_events`. Tỉ lệ `unparsed` lấy từ `03q_unparsed`, không cần quét lại (QC #16). Mint/burn có đầu `0x0`, tự bị loại khỏi danh sách cạnh.
 - **7d. Dò poisoning**, không dùng nhãn. Một cạnh giá trị thấp (ERC-20 số lượng 0, token giả, ETH dưới `DUST_ETH`) là poisoning nếu một đầu có 4 ký tự hex đầu và 4 ký tự hex cuối trùng với đối tác thật của đầu kia, và đầu kia đã giao dịch thật với đối tác đó trong `POISON_LOOKBACK_H` giờ. Xét cả hai chiều. Chỉ thấy đối tác nằm trong `node_set`.
-- **7e.** Thứ tự ưu tiên của lý do chính: `poison_lookalike` > `fake_token` > `mass_airdrop` > `zero_value_token` > `zero_eth` > `dust_eth`.
+- **7e.** Thứ tự ưu tiên của lý do chính: `poison_lookalike` > `fake_token` = `impersonation_token` > `mass_airdrop` > `zero_value_token` > `zero_eth` > `dust_eth`. Một token chỉ có một `fake_reason`, nên hai lý do ngang hàng không bao giờ cùng gắn một cạnh. `07d` coi cả hai là ứng viên poisoning và không coi là cạnh thật.
 - **7g. `deg_junk`:** đếm trên toàn `ev_window`, kể cả cạnh có đầu mút ngoài `node_set`, nên phản ánh đúng mức bị spam của node.
 - **7h. Độ phủ poisoning:** báo số nhãn poisoning trong `node_set` và số cạnh `poison_lookalike`. Cạnh rác có đầu ngoài `node_set` không vào `edges.parquet`, nên thử nghiệm ablation chỉ thấy phần nhỏ của poisoning. Nếu mentor muốn nghiên cứu poisoning như một quan hệ, phải quyết định đưa lookalike chạm tới seed vào đồ thị. Mặc định là không.
 
 **7f. Hiệu chỉnh ngưỡng cạnh rác (cổng duyệt).** Làm **trên cửa sổ chính, trước khi chạy OOT**.
 
 1. **Độ chính xác:** lấy ngẫu nhiên 50 cạnh mỗi lý do, kiểm tra tay trên Etherscan web. Đạt khi ≥ 90% đúng là rác. Nếu một lý do có dưới 50 cạnh, kiểm tra toàn bộ và ghi rõ cỡ mẫu.
+   - **`mass_airdrop`: lấy mẫu phân tầng theo token** (mentor 12/11), không ngẫu nhiên theo cạnh: chia 50 cạnh cho các token đóng góp nhiều cạnh nhất, cộng một phần cho đuôi (ví dụ 30 cạnh từ top 10 token, 20 cạnh từ phần còn lại). Kiểm tra riêng phân phối token hợp lệ và chuyển hàng loạt qua Disperse.
+   - **`impersonation_token`:** đo riêng (ngang hàng `fake_token`). Mẫu phải có token MC "Memecoin" `0x28a3…6fda` và các token trùng symbol tình cờ với token hợp lệ chưa có trong danh mục; đây là chỗ quy tắc dễ bắt nhầm. Token lọt hay bắt nhầm ghi lý do, **không thêm tay vào quy tắc**.
+   - **So ảnh hưởng của cạnh rác giữa hai lớp seed** (mentor 12/11): với seed dương và seed không nhãn, đo (a) tỉ lệ cạnh bị đánh dấu rác trên tổng cạnh của seed, (b) số seed có bậc trên cạnh sạch dưới `MIN_DEG`. Tính từ `e_*` và `e_junk` của Bước 7, gần như không quét thêm. Nếu seed dương mất cạnh nhiều hơn hẳn seed không nhãn, bộ lọc đang thay đổi cấu trúc phân biệt hai lớp: báo cáo, và ablation với `edges.parquet` càng cần thiết.
+   - Báo lại các tỉ lệ cạnh rác sau mỗi lần chạy lại 3a.
 2. **Độ phủ (chỉ báo cáo):** tỉ lệ cạnh chạm địa chỉ `poisoning` bị đánh dấu, lấy từ `07h`.
-3. Nếu không đạt: chỉnh `DUST_ETH`, `AIRDROP_FANOUT`, `POISON_LOOKBACK_H`, `FAKE_MAX_INITIATORS`, `FAKE_MAX_SELF_SHARE` hoặc danh mục token, rồi **chạy lại từ Bước 3 đến hết 7h** (tốn khoảng $20–25 mỗi lần). Chạy lại ít hơn sẽ làm `node_set` và seed không khớp với `ev_clean`.
+3. Nếu không đạt: chỉnh `DUST_ETH`, `AIRDROP_FANOUT`, `POISON_LOOKBACK_H`, `FAKE_MAX_INITIATORS`, `FAKE_MAX_SELF_SHARE`, `IMPERSONATION_CATALOG` hoặc danh mục token, rồi **chạy lại từ Bước 3 đến hết 7h** (tốn khoảng $20–25 mỗi lần). Chạy lại ít hơn sẽ làm `node_set` và seed không khớp với `ev_clean`.
+**Kết quả vòng 7f thứ nhất (12/11/2026; `qc/07f_sample_1112.csv`, PROCESS_LOG #49–#50).**
+
+| Lý do | Cạnh trong đồ thị | Đúng / 50 | Ghi chú |
+|---|---:|---:|---|
+| `zero_eth` | 511.530 | 50 | 40 là tự gửi |
+| `dust_eth` | 54.081 | 50 | 34 là tự gửi |
+| `zero_value_token` | 1.238.368 | 50 | 37 cặp có cạnh sạch khác |
+| `poison_lookalike` | 120.466 | 50 | 43 chạm nhãn poisoning |
+| `fake_token` | 345.025 | 50 | 6 chỉ có căn cứ hành vi |
+| `mass_airdrop` | 3.780.874 | 44 (có trọng số 85–90%) | WETH thật bị gắn ăn theo; bot MEV; Bulksender hợp lệ |
+| `impersonation_token` | 984.266 | **21 (không đạt)** | Trùng ký hiệu tình cờ với dự án tên riêng |
+
+So hai lớp seed: tỉ lệ cạnh rác 1,9% (dương) và 5,0% (không nhãn), không seed nào dưới `MIN_DEG`. Bộ lọc không làm seed dương mất cạnh nhiều hơn.
+
+Sửa đổi cho vòng 2 (chạy lại từ 3a đến 7): mạo danh v2 (trùng cả symbol và name của cùng một token Uniswap có trước `T1`, cộng ngụy trang và ETH gốc); `mass_airdrop` đánh dấu theo cặp (giao dịch, token). Vòng 2 lấy mẫu mới (đổi hạt giống), 50 cạnh đuôi cho `mass_airdrop`.
+
+**Vòng 2 (12/11/2026; `qc/07f_sample_r2_1112.csv`, PROCESS_LOG #51–#52).** Mẫu mới cho hai lý do có quy tắc đổi. `impersonation_token` (v2) **đạt 49/50** (424.814 cạnh trong đồ thị). `mass_airdrop` (khoá theo cặp giao dịch–token) **chưa đạt**: top 10 token 27/30, đuôi 38/50 (có trọng số khoảng 78%). Mười phân phối hợp lệ (presale drop, Disperse của deployer, thưởng holder) đều gửi số lượng khác nhau; spam gửi cùng số lượng. Sửa cho vòng 3: `03d` v3 (`AIRDROP_UNIFORM = 0.8`, `AIRDROP_TRADE_RATIO = 0.5` cho ERC-20; NFT giữ fanout), `04c` phủ mọi địa chỉ của `ev_window`.
+
 4. **Sau khi mentor duyệt, đóng băng ngưỡng.** OOT dùng đúng ngưỡng này.
 5. Nếu cửa sổ chính có quá ít poisoning, có thể hiệu chỉnh trên 10–12/2023 với `config_cal.yaml`, dataset `ethhg_cal` (tạo từ `config_main.yaml`, đổi `dataset`, `T0`, `T1`), chạy Bước 3b–3e và 7. Không chạy 3a với config này khi `fake_tokens` còn ở `{SH}`, vì sẽ ghi đè danh sách của cửa sổ chính. Ghi chi phí vào manifest.
 
@@ -658,9 +741,9 @@ Chạy cho cửa sổ chính trước. OOT dùng nguyên `maps/` đã đóng bă
 
 | # | Điều kiện | Loại node |
 |---|---|---|
-| 1 | Có trong `maps/entity_labels.csv` | `exchange` / `dex` / `bridge` / `mixer` / `service` / `infra` (hai loại sau thêm 12/11) |
+| 1 | Có trong `maps/entity_labels.csv` | `exchange` / `dex` / `bridge` / `mixer` / `service` / `infra` (hai loại sau thêm 12/11, mentor duyệt): `service` = cổng thanh toán, cờ bạc, ví nhận tiền của nhà phát hành stablecoin (người dùng chủ động gửi tiền, gần `exchange`, có thể là kênh rút của phisher); `infra` = MEV builder, fee recipient lớn, L2 batcher/sequencer/proposer (nhận giao dịch theo cơ chế giao thức). `ntype_rule` lấy từ cột cùng tên của `entity_labels` |
 | 2 | Không có trong `contract_info`, **hoặc** `is_7702_delegation = true` | `eoa` |
-| 3 | Có trong `fake_tokens`, **hoặc** token contract có tỉ lệ cạnh rác ≥ `SPAM_TOKEN_SHARE` | `spam_token` |
+| 3 | Có trong `fake_tokens` (cả `spoofed_events` lẫn `impersonation`), **hoặc** token contract có tỉ lệ cạnh rác ≥ `SPAM_TOKEN_SHARE` | `spam_token` |
 | 4 | Phát ra event ERC-1155 trong cửa sổ | `nft` |
 | 5 | `is_erc721 = true` hoặc phát ra Transfer 4 topic | `nft` |
 | 6 | `is_erc20 = true` hoặc phát ra Transfer 3 topic | `erc20` |
@@ -670,7 +753,8 @@ Chạy cho cửa sổ chính trước. OOT dùng nguyên `maps/` đã đóng bă
 
 Ghi chú:
 - Nhãn `phish`, `poisoning` **không bao giờ** được dùng để gán loại node, kể cả với contract drainer, vì sẽ rò rỉ nhãn sang láng giềng.
-- Ví nóng của sàn được gán `exchange` và không thuộc tập node cần phân loại.
+- Ví nóng của sàn được gán `exchange` và không thuộc tập node cần phân loại. `service` và `infra` cũng vậy: không làm seed (`05b` loại mọi địa chỉ trong `entity_labels`) và không thuộc tập node cần phân loại.
+- Loại từ `entity_labels` chỉ đến từ nhãn công khai hoặc quy tắc on-chain (cột `ntype_rule`), không bao giờ suy từ nhãn phishing.
 - Ghi cột `ntype_rule`.
 - **Ngưỡng bắt buộc:** `contract_other` dưới 50% tổng số contract.
 
@@ -811,7 +895,8 @@ Mentor duyệt `qc_report.md` trước khi bàn giao.
 ## 10. Bàn giao cho bước sau
 
 1. **26 đặc trưng EOA** và đặc trưng contract: tính lại tại từng mốc t*, chỉ dùng cạnh trong `edges_clean` có `ts ≤ t*`. `deg_junk` chỉ dùng trong ablation, vì nó tính trên cả cửa sổ và có thể chứa thông tin sau t*.
-2. **Chia tập 70/10/20** trên các seed của cửa sổ chính (đã thuộc cohort), theo `first_seen_global`; mỗi tài khoản thuộc một tập. Tập phát triển cắt từ đầu train. Thêm một lượt chia theo thành phần liên thông.
+2. **Chia tập 70/10/20** trên các seed của cửa sổ chính (đã thuộc cohort), theo `first_seen_global`; mỗi tài khoản thuộc một tập. Tập phát triển cắt từ đầu train. Thêm một lượt chia theo thành phần liên thông. **Lưu ý 12/11 (`05q_label_maturity`):** tỉ lệ dương theo tháng xuất hiện giảm từ khoảng 14/100k (01/2023) xuống 3,7 (10/2023), 0,38 (11/2023) và 0,04 (12/2023), vì ScamSniffer ngừng thêm địa chỉ từ 02/12/2023. Tập test theo thời gian vì vậy có nhãn chưa chín; mentor cần quyết định giữ cách chia này kèm cảnh báo, cắt mốc nhãn (ví dụ chỉ đánh giá tài khoản xuất hiện trước 10/2023), hay dùng đánh giá PU ở mục 10.
+   **Quyết định 12/11 (Claude đóng vai mentor theo yêu cầu người dùng):** giữ cửa sổ, cohort và seed; chỉ đổi cách đánh giá. Mốc độ chín `L` = tháng cuối cùng trước khi tỉ lệ dương/100k EOA giảm xuống dưới 50% trung vị 01–06/2023 (5,68) và ở dưới đó tới hết cửa sổ, tức **L = hết 08/2023** (quy tắc đăng ký trước, tính từ `qc/05q_label_maturity.csv`). Chia 70/10/20 theo `first_seen_global` **chỉ trên seed có `first_seen_global` ≤ 2023-08-31** (ước tính: train khoảng 1.796 dương, val khoảng 170, test khoảng 363, tỉ lệ dương test khoảng 0,98%). Seed xuất hiện sau `L` (201 dương, khoảng 70 nghìn không nhãn) vẫn nằm trong đồ thị, **không dùng nhãn khi huấn luyện**, và tạo tập `test_late` báo cáo riêng, có ghi rõ là nhãn chưa chín. So sánh: chia theo thời gian trên toàn bộ seed thì test chỉ có khoảng 78 dương, tỉ lệ dương khoảng 0,15%, thấp hơn train khoảng 8 lần. Không ảnh hưởng Bước 5–8.
 3. **OOT đang tạm hoãn.** Nếu mở lại, OOT là tập test thứ hai (Mục 9).
 4. Thực hiện danh sách kiểm tra rò rỉ trong Mục 6.2 của bản đề xuất.
 5. Chuyển sang `HeteroData` để dùng với H2GB.
@@ -901,12 +986,12 @@ Cửa sổ chính là **01/01/2023 – 01/01/2024** (block 16.308.190–18.908.8
 | 1 | `01a`, `01_build_labels`, `bq load`, `01_exclude_empty`, `01b` | main | | ✅ Xong (SPN đã bỏ) |
 | 2 | `02a`, `02b`, `02_choose_window` | main | **Mentor: cửa sổ, OOT** | ✅ Đã chốt 01–12/2023, OOT hoãn |
 | 2 | `02d` | main | | ✅ Block 16.308.190–18.908.894 |
-| 2 | `02e_label_breakdown_addr`, `02e_label_breakdown` | main | **Mentor: cohort seed** | ✅ Đã chạy 12/11: `fresh` có giá trị 2.647 (EOA 2.499) ≥ 1.500, **chờ mentor duyệt** |
-| 3 | `03_token_whitelist`, `03a_fake_candidates`, `03a_fake_tokens`, `03a_qc_fake_top` | main | | ✅ Chạy 12/11: 4.556 token giả. Thiếu 68 địa chỉ whitelist; đổi whitelist thì chạy lại từ `03a_fake_candidates` rồi từ `03c` |
-| 3 | `03b`–`03e`, `03q_*` | main | | ✅ Chạy 12/11; cạnh token rác 10,03% |
-| 4 | `04a`, `04b`, `04c` | main | | ✅ Chạy 12/11: 55,5 triệu địa chỉ; 2.530 phisher EOA trong cohort |
-| 5 | `05_entity_labels`, `05q_*` | main | | ✅ Bản đầu đã tải lên |
-| 5 | `05a`, `05b` | main | | Đã sửa cho cohort 12/11, qua dry-run |
+| 2 | `02e_label_breakdown_addr`, `02e_label_breakdown` | main | **Mentor: cohort seed** | ✅ Mentor duyệt mốc 2022-01-01 (12/11); đối soát với `05a`: `05q_cohort_reconcile` |
+| 3 | `03_token_whitelist`, `03a_fake_candidates`, `03a_fake_tokens`, `03a_qc_fake_top` | main | | ✅ Chạy lại 12/11 theo quy tắc mạo danh: 19.084 token (`spoofed_events` 10.735, `impersonation` 8.349); whitelist 6.213 |
+| 3 | `03b`, `03c` (+ `03c_patch_fake_reason`, `03c_patch_check`), `03d`, `03e`, `03q_*` | main | | ✅ Chạy lại 12/11 (patch thay cho chạy lại `03c`); cạnh token rác 11,85% |
+| 4 | `04a`, `04b`, `04c` | main | | ✅ Chạy lại 12/11: 53,3 triệu địa chỉ; `04c` có mốc theo nguồn |
+| 5 | `05_entity_labels`, `05c_infra_onchain`, `05q_*` | main | | ✅ 12/11: 10.862 địa chỉ, cột `ntype_rule`, `service`/`infra` theo quy tắc |
+| 5 | `05a`, `05b` | main | | `05a` chạy lại 12/11: 2.530 seed dương, `N_NEG = 253.000` đã điền; `05b` chưa chạy |
 | 6 | `06a`, `06b`, `06c` | main | **Mentor: quy mô** | Pilot đạt |
 | 7 | `07a`–`07e`, `07g`, `07h` | main | | Pilot đạt |
 | 7f | Hiệu chỉnh cạnh rác | main / cal | **Mentor: ngưỡng → đóng băng** | Chưa làm |

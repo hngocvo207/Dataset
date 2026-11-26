@@ -61,10 +61,12 @@ Xếp theo thứ tự chạy; mọi SQL mới phải dry-run trước.
 
 - [x] Thêm `02e_label_breakdown.sql`, `04c_first_seen_pre.sql`; sửa `05a`, `05b` cho cohort và `08b` để đọc `04c`. Kiểm tra chuỗi nguồn trong `02e` khớp cột `sources`.
 - [x] Chạy `02e`, lưu `qc/label_breakdown.csv`. (12/11: `fresh` có giá trị 2.647, EOA 2.499)
-- [ ] Soát tay top 200 token giả (`03a_qc_fake_top`); token thật thêm vào `token_whitelist_extra.csv` (QC #18).
-- [ ] Bổ sung `entity_labels` cho các hub lớn chưa có nhãn trong `05q_unlabeled_hubs`.
+- [x] Soát tay top 200 token giả (`03a_qc_fake_top`); token thật thêm vào `token_whitelist_extra.csv` (QC #18). (12/11: soát lại 82 token, 64 token thật vào whitelist)
+- [x] Bổ sung `entity_labels` cho các hub lớn chưa có nhãn trong `05q_unlabeled_hubs`. (12/11: `service`/`infra` theo quy tắc, cột `ntype_rule`, phủ cả 2024)
+- [x] (Mentor 12/11) Quy tắc mạo danh trong 3a, chạy lại 3a → 05a; đối soát 02e ↔ 05a; `N_NEG = 253.000`; độ chín nhãn theo tháng.
+- [ ] (Mentor 12/11) Kiểm tra tay 100 seed dương, sau khi chạy `05b`.
 - [x] (Song song, không chặn) Mục 1f: kiểm tra nhóm Phish/Hack trong hai repo nhãn, suy ngày lên danh sách từ lịch sử commit. (12/11: không có nhãn phishing dùng được, xem SOP 1f)
-- [ ] Sau cổng cohort: chạy Bước 3–6 cho cả năm, báo quy mô node.
+- [ ] Sau cổng cohort: chạy Bước 3–6 cho cả năm, báo quy mô node. (12/11: xong Bước 3–4 và `05a`; còn `05b`, Bước 6)
 - [ ] Chạy Bước 7; kiểm tra tay 50 cạnh rác mỗi lý do (mục 7f). Pilot đã có 11,6% cạnh token bị đánh dấu, vượt ngưỡng cảnh báo 10%.
 - [ ] Chạy Bước 8, tải về, giữ hai bản sao ngoài server trước hạn gói dùng thử.
 - [ ] Viết script Bước 9; gán tay `method_groups.csv` (có nhóm `approve_permit`) và `contract_clusters.csv`; đóng băng `maps/`.
@@ -77,8 +79,10 @@ Quyết định về cohort seed là quan trọng nhất, vì nó quyết địn
 
 | Câu hỏi | Ai quyết | Khi nào | Phương án mặc định |
 | --- | --- | --- | --- |
-| Có lọc cohort seed không, mốc `COHORT_START` là gì | Mentor | Sau `02e` | `2022-01-01` nếu có ≥ 1.500 phisher mới có giao dịch có giá trị |
-| Ngưỡng cạnh rác có đạt độ chính xác ≥ 90% không | Mentor | Sau Bước 7 | Giữ ngưỡng hiện tại, chỉnh nếu kiểm tra tay không đạt |
+| ~~Có lọc cohort seed không, mốc `COHORT_START` là gì~~ | Mentor | **Đã chốt 12/11** | `2022-01-01`; 2.530 seed dương, `N_NEG = 253.000` |
+| ~~Token mạo danh xét theo list Uniswap hay cả CoinGecko~~ | Claude (đóng vai mentor, 12/11) | **Đã chốt** | `uniswap` + ETH + ngụy trang; nếu 7f < 90% thì thu hẹp, không thêm tay |
+| ~~Chia tập khi nhãn chưa chín ở cuối 2023~~ | Claude (đóng vai mentor, 12/11) | **Đã chốt** | Mốc độ chín L = hết 08/2023; chia 70/10/20 trên seed ≤ L; seed sau L thành `test_late` báo cáo riêng; không đổi đồ thị |
+| Ngưỡng cạnh rác có đạt độ chính xác ≥ 90% không | Mentor | Sau Bước 7 | Giữ ngưỡng hiện tại, chỉnh nếu kiểm tra tay không đạt. 12/11: rác token 11,85%; 7f lấy mẫu airdrop theo token và so hai lớp seed |
 | Quy mô node có nằm trong 1–3 triệu không | Mentor | Sau Bước 6 | Chỉnh `HOP2_PERMILLE` trước, rồi đến `HUB_DEG` |
 | Có thêm nguồn nhãn cùng thời (Etherscan Phish/Hack, PhishEye) không | Bạn + mentor | Khi xong mục 1f | Chưa dùng |
 | Nhãn cũ ngoài cohort có dùng trong masked label embedding không | Bạn | Bước mô hình | Không |

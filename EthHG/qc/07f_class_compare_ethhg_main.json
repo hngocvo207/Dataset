@@ -1,0 +1,32 @@
+[
+ {
+  "cls": "positive",
+  "seeds": 2530,
+  "junk_share_pooled": 0.0188,
+  "junk_share_median": 0.0,
+  "junk_share_mean": 0.0222,
+  "frac_any_junk": 0.351,
+  "frac_junk_ge50pct": 0.0059,
+  "frac_junk_ge90pct": 0.0004,
+  "below_min_deg": 0,
+  "frac_clean_deg_lt2": 0.0443,
+  "frac_clean_deg_lt3": 0.1348,
+  "frac_clean_deg_lt5": 0.2051,
+  "clean_deg_median": 34
+ },
+ {
+  "cls": "unlabeled",
+  "seeds": 253000,
+  "junk_share_pooled": 0.0478,
+  "junk_share_median": 0.0,
+  "junk_share_mean": 0.0269,
+  "frac_any_junk": 0.1216,
+  "frac_junk_ge50pct": 0.0155,
+  "frac_junk_ge90pct": 0.0004,
+  "below_min_deg": 0,
+  "frac_clean_deg_lt2": 0.1679,
+  "frac_clean_deg_lt3": 0.4204,
+  "frac_clean_deg_lt5": 0.6289,
+  "clean_deg_median": 3
+ }
+]

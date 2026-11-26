@@ -1,14 +1,27 @@
 {
   "input_pairs": 138053,
-  "entities": 10518,
-  "manual_extra": 17,
+  "entities": 10862,
+  "manual_extra": 2,
+  "onchain": 90,
+  "onchain_phish_skipped": [],
   "by_type": {
     "dex": 9287,
+    "infra": 271,
     "exchange": 826,
     "bridge": 336,
     "mixer": 54,
-    "infra": 10,
-    "service": 5
+    "service": 88
+  },
+  "by_type_rule_kind": {
+    "dex:label": 9287,
+    "infra:label": 163,
+    "infra:onchain": 90,
+    "exchange:label": 824,
+    "bridge:label": 336,
+    "infra:label-role": 18,
+    "mixer:label": 54,
+    "exchange:manual-public-label": 2,
+    "service:label": 88
   },
   "multi_type_addresses": 7,
   "phish_conflicts_removed": []

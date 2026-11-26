@@ -21,8 +21,12 @@ params:
   METHOD_COVERAGE: 0.90
   DUST_ETH: "0.00001"
   AIRDROP_FANOUT: 50
+  AIRDROP_UNIFORM: 0.8        # 03d, 7f vòng 2 (12/11): ERC-20 airdrop phải rải cùng số lượng cho ≥ 80% event
+  AIRDROP_TRADE_RATIO: 0.5    # 03d: lượt token whitelist trong tx < 0.5 × người nhận (loại lô mua của bot)
   POISON_LOOKBACK_H: 24
   SPAM_TOKEN_SHARE: 0.9
   FAKE_MAX_INITIATORS: 100
   FAKE_MAX_SELF_SHARE: 0.01
+  IMPERSONATION_CATALOG: uniswap   # 3a, mentor 12/11: token mạo danh = trùng symbol/name list Uniswap ("all" = cả CoinGecko)
+  IMPERSONATION_MATCH: symbol_and_name   # 3a, 7f vòng 1 (12/11): symbol VÀ name của cùng token, token gốc có trước T1 ("symbol_or_name" = vòng 1)
   SALT: ethhg-v1

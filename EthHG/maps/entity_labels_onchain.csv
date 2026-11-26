@@ -1,0 +1,129 @@
+address,entity_type,rule,evidence
+0x000000633b68f5d8d3a86593ebb815b4663bcbe0,infra,blob_sender,"2024: 613110 blob tx, 219 ngày (2024-05-27 → 2024-12-31)"
+0x060b915ca4904b56ada63565626b9c97f6cad212,infra,blob_sender,"2024: 2456 blob tx, 141 ngày (2024-08-13 → 2024-12-31)"
+0x08f9f14ff43e112b18c96f0986f28cb1878f1d11,infra,blob_sender,"2024: 4099 blob tx, 265 ngày (2024-04-11 → 2024-12-31)"
+0x0d3250c3d5facb74ac15834096397a3ef790ec99,infra,blob_sender,"2024: 34851 blob tx, 294 ngày (2024-03-13 → 2024-12-31)"
+0x11805594be0229ef08429d775af0c55f7c4535de,infra,blob_sender,"2024: 193 blob tx, 64 ngày (2024-10-25 → 2024-12-31)"
+0x2986bf308d0684ad77cd32ee1c60429e6573b5af,infra,blob_sender,"2024: 1311 blob tx, 49 ngày (2024-10-07 → 2024-12-01)"
+0x2b8733e8c60a928b19bb7db1d79b918e8e09ac8c,infra,blob_sender,"2024: 257 blob tx, 50 ngày (2024-11-12 → 2024-12-31)"
+0x2c169dfe5fbba12957bdd0ba47d9cedbfe260ca7,infra,blob_sender,"2024: 70363 blob tx, 294 ngày (2024-03-13 → 2024-12-31)"
+0x2f60a5184c63ca94f82a27100643dbabe4f3f7fd,infra,blob_sender,"2024: 1776 blob tx, 60 ngày (2024-11-02 → 2024-12-31)"
+0x31d2b422a0b0bd0e8e2570623c10bccba2c0fb80,infra,blob_sender,"2024: 148 blob tx, 34 ngày (2024-06-16 → 2024-11-12)"
+0x34e387b37d3adeaa6d5b92ce30de3af3dca39796,infra,blob_sender,"2024: 819 blob tx, 72 ngày (2024-10-21 → 2024-12-31)"
+0x39b85643b8c68b94e9aa04066853fadf391deaf9,infra,blob_sender,"2024: 336 blob tx, 46 ngày (2024-06-01 → 2024-08-14)"
+0x3b45aab9238b22fca2957b97ffca63a68f7387da,infra,blob_sender,"2024: 1171 blob tx, 31 ngày (2024-10-26 → 2024-12-03)"
+0x3d0bf26e60a689a7da5ea3ddad7371f27f7671a5,infra,blob_sender,"2024: 13760 blob tx, 236 ngày (2024-05-10 → 2024-12-31)"
+0x40ea7581ed45bf55f255b465c59ccfd298fc3c89,infra,blob_sender,"2024: 29012 blob tx, 201 ngày (2024-05-08 → 2024-12-20)"
+0x415c8893d514f9bc5211d36eeda4183226b84aa7,infra,blob_sender,"2024: 47720 blob tx, 219 ngày (2024-05-27 → 2024-12-31)"
+0x41b8cd6791de4d8f9e0eaf7861ac506822adce12,infra,blob_sender,"2024: 40725 blob tx, 251 ngày (2024-04-25 → 2024-12-31)"
+0x41f2f55571f9e8e3ba511adc48879bd67626a2b6,infra,blob_sender,"2024: 30365 blob tx, 89 ngày (2024-06-10 → 2024-12-31)"
+0x43ca061ea80fbb4a2b5515f4be4e953b191147af,infra,blob_sender,"2024: 752 blob tx, 141 ngày (2024-08-13 → 2024-12-31)"
+0x46d2f319fd42165d4318f099e143dea8124e9e3e,infra,blob_sender,"2024: 2520 blob tx, 75 ngày (2024-10-18 → 2024-12-31)"
+0x479b7c95b9509e1a834c994fc94e3581aa8a73b9,infra,blob_sender,"2024: 468 blob tx, 71 ngày (2024-10-22 → 2024-12-31)"
+0x4cfaa5f421714eae1645dd3276a89b15c9bcf70c,infra,blob_sender,"2024: 973 blob tx, 69 ngày (2024-10-24 → 2024-12-31)"
+0x4d875acfd836eb3d8a2f25ba03de16c97ec9fc0f,infra,blob_sender,"2024: 2691 blob tx, 137 ngày (2024-07-17 → 2024-12-01)"
+0x5050f69a9786f081509234f1a7f4684b5e5b76c9,infra,blob_sender,"2024: 297694 blob tx, 293 ngày (2024-03-14 → 2024-12-31)"
+0x52ee324f2bcd0c5363d713eb9f62d1ee47266ac1,infra,blob_sender,"2024: 27409 blob tx, 227 ngày (2024-05-19 → 2024-12-31)"
+0x574f7c2aa6d650701e26da5d862365ed93e1dc5a,infra,blob_sender,"2024: 939 blob tx, 115 ngày (2024-06-26 → 2024-12-31)"
+0x5c53f2ff1030c7fbc0616fd5b8fc6be97aa27e00,infra,blob_sender,"2024: 3454 blob tx, 231 ngày (2024-05-15 → 2024-12-31)"
+0x5ead389b57d533a94a0eacd570dc1cc59c25f2d4,infra,blob_sender,"2024: 319 blob tx, 117 ngày (2024-04-11 → 2024-08-05)"
+0x61f2945d4bc9e40b66a6376d1094a50438f613e2,infra,blob_sender,"2024: 931 blob tx, 72 ngày (2024-10-21 → 2024-12-31)"
+0x625726c858dbf78c0125436c943bf4b4be9d9033,infra,blob_sender,"2024: 10299 blob tx, 293 ngày (2024-03-14 → 2024-12-31)"
+0x65115c6d23274e0a29a63b69130efe901aa52e7a,infra,blob_sender,"2024: 4625 blob tx, 109 ngày (2024-09-09 → 2024-12-31)"
+0x66cc9a0eb519e9e1de68f6cf0aa1aa1efe3723d5,infra,blob_sender,"2024: 30424 blob tx, 124 ngày (2024-06-17 → 2024-12-31)"
+0x6776be80dbada6a02b5f2095cf13734ac303b8d1,infra,blob_sender,"2024: 230 blob tx, 30 ngày (2024-12-02 → 2024-12-31)"
+0x6779030bc30a2dda8a419f2b78495f34c469af42,infra,blob_sender,"2024: 191 blob tx, 50 ngày (2024-08-08 → 2024-11-09)"
+0x67a44ce38627f46f20b1293960559ed85dd194f1,infra,blob_sender,"2024: 2804 blob tx, 205 ngày (2024-06-10 → 2024-12-31)"
+0x6887246668a3b87f54deb3b94ba47a6f63f32985,infra,blob_sender,"2024: 77122 blob tx, 293 ngày (2024-03-14 → 2024-12-31)"
+0x68bdfece01535090c8f3c27ec3b1ae97e83fa4aa,infra,blob_sender,"2024: 12244 blob tx, 233 ngày (2024-05-13 → 2024-12-31)"
+0x6ab0e960911b50f6d14f249782ac12ec3e7584a0,infra,blob_sender,"2024: 814 blob tx, 72 ngày (2024-10-21 → 2024-12-31)"
+0x70105426726a7b7604420cdf40b64cd70c3b385b,infra,blob_sender,"2024: 374 blob tx, 33 ngày (2024-06-14 → 2024-11-17)"
+0x74691471d26a56f933e1602564fe033231ef44a6,infra,blob_sender,"2024: 1040 blob tx, 65 ngày (2024-10-28 → 2024-12-31)"
+0x79fb4ebdd543d0927b809b1e8f552f1bf74dec65,infra,blob_sender,"2024: 8947 blob tx, 87 ngày (2024-06-12 → 2024-12-30)"
+0x7a2e00b3528f454125ae2913af9ded6492c443f1,infra,blob_sender,"2024: 153 blob tx, 40 ngày (2024-11-07 → 2024-12-31)"
+0x7ab7da0c3117d7dfe0abfaa8d8d33883f8477c74,infra,blob_sender,"2024: 6528 blob tx, 211 ngày (2024-06-04 → 2024-12-31)"
+0x7f9d9c1bce1062e1077845ea39a0303429600a06,infra,blob_sender,"2024: 3967 blob tx, 159 ngày (2024-06-26 → 2024-12-01)"
+0x851db1d9944413325966c69804810271237b2c44,infra,blob_sender,"2024: 2262 blob tx, 71 ngày (2024-10-10 → 2024-12-31)"
+0x8cda8351236199af7532bad53d683ddd9b275d89,infra,blob_sender,"2024: 11911 blob tx, 174 ngày (2024-07-09 → 2024-12-31)"
+0x8e3e0967d50bd4bb31be3d01dd834bd874a1f5ff,infra,blob_sender,"2024: 232 blob tx, 30 ngày (2024-07-23 → 2024-11-12)"
+0x90680f0f6d63060fb7a16bdc722a85b992dd5047,infra,blob_sender,"2024: 7592 blob tx, 143 ngày (2024-06-27 → 2024-11-20)"
+0x9084ee7f65d32763ac436e4fc971e7d2cc52e672,infra,blob_sender,"2024: 21527 blob tx, 50 ngày (2024-09-15 → 2024-11-19)"
+0x99199a22125034c808ff20f377d91187e8050f2e,infra,blob_sender,"2024: 9315 blob tx, 293 ngày (2024-03-14 → 2024-12-31)"
+0x9a5cc6e3a3325cdc19fc76926cc9666c80139c09,infra,blob_sender,"2024: 8750 blob tx, 49 ngày (2024-11-13 → 2024-12-31)"
+0x9f682c5b355003328fc48e657817c8da4996402c,infra,blob_sender,"2024: 684 blob tx, 111 ngày (2024-05-21 → 2024-12-07)"
+0xa59b26db10c5ca26a97aa2fd2e74cb8da9d1eb65,infra,blob_sender,"2024: 822 blob tx, 71 ngày (2024-10-22 → 2024-12-31)"
+0xa6ea2f3299b63c53143c993d2d5e60a69cd6fe24,infra,blob_sender,"2024: 3650 blob tx, 243 ngày (2024-05-03 → 2024-12-31)"
+0xa9268341831efa4937537bc3e9eb36dbece83c7e,infra,blob_sender,"2024: 62120 blob tx, 205 ngày (2024-03-26 → 2024-10-18)"
+0xa9b074b27de97f492f8f07fd7c213400e4ca5391,infra,blob_sender,"2024: 1779 blob tx, 111 ngày (2024-09-12 → 2024-12-31)"
+0xaf1e4f6a47af647f87c0ec814d8032c4a4bff145,infra,blob_sender,"2024: 90813 blob tx, 183 ngày (2024-07-02 → 2024-12-31)"
+0xafd966b5f7d0c7a35ec785e8788f457b95cf69b1,infra,blob_sender,"2024: 1072 blob tx, 71 ngày (2024-09-09 → 2024-11-18)"
+0xb1b676357de100c5bd846299cf6c85436803e839,infra,blob_sender,"2024: 8443 blob tx, 188 ngày (2024-06-27 → 2024-12-31)"
+0xb6cf39ee72e0127e6ea6059e38b8c197227a6ac7,infra,blob_sender,"2024: 833 blob tx, 72 ngày (2024-10-21 → 2024-12-31)"
+0xbba36cdf020788f0d08d5688c0bee3fb30ce1c80,infra,blob_sender,"2024: 848 blob tx, 72 ngày (2024-10-21 → 2024-12-31)"
+0xc1b634853cb333d3ad8663715b08f41a3aec47cc,infra,blob_sender,"2024: 201627 blob tx, 293 ngày (2024-03-14 → 2024-12-31)"
+0xc23ff969d6a84a3b6c8c8fa9ca8d9b0f1f7176f7,infra,blob_sender,"2024: 5889 blob tx, 50 ngày (2024-09-13 → 2024-11-27)"
+0xc70ae19b5feaa5c19f576e621d2bad9771864fe2,infra,blob_sender,"2024: 57735 blob tx, 293 ngày (2024-03-14 → 2024-12-31)"
+0xc94c243f8fb37223f3eb2f7961f7072602a51b8b,infra,blob_sender,"2024: 77205 blob tx, 280 ngày (2024-03-27 → 2024-12-31)"
+0xcf2898225ed05be911d3709d9417e86e0b4cfc8f,infra,blob_sender,"2024: 180213 blob tx, 239 ngày (2024-04-29 → 2024-12-23)"
+0xdbbe3d8c2d2b22a2611c5a94a9a12c2fcd49eb29,infra,blob_sender,"2024: 76383 blob tx, 189 ngày (2024-06-26 → 2024-12-31)"
+0xde794bec196832474f2f218135bfd0f7ca7fb038,infra,blob_sender,"2024: 5016 blob tx, 197 ngày (2024-06-18 → 2024-12-31)"
+0xdec273bf31ad79ad00d619c52662f724176a12fb,infra,blob_sender,"2024: 3373 blob tx, 186 ngày (2024-04-17 → 2024-10-22)"
+0xe1b64045351b0b6e9821f19b39f81bc4711d2230,infra,blob_sender,"2024: 12284 blob tx, 260 ngày (2024-04-16 → 2024-12-31)"
+0xe27f3f6db6824def1738b2aace2672ac59046a39,infra,blob_sender,"2024: 1005 blob tx, 162 ngày (2024-07-23 → 2024-12-31)"
+0xe42aa6d07e28655bc060251d6ccbb1368e4333fd,infra,blob_sender,"2024: 1237 blob tx, 51 ngày (2024-10-09 → 2024-11-28)"
+0xea0337efc12e98ab118948da570c07691e8e4b37,infra,blob_sender,"2024: 3358 blob tx, 86 ngày (2024-10-07 → 2024-12-31)"
+0xf7ca543d652e38692fd12f989eb55b5327ec9a20,infra,blob_sender,"2024: 4639 blob tx, 162 ngày (2024-07-23 → 2024-12-31)"
+0xf834ffbeb6bb3f4841afc6b5fb40b94cd580fa23,infra,blob_sender,"2024: 818 blob tx, 72 ngày (2024-10-21 → 2024-12-31)"
+0xf854cd5b26bfd73d51236c0122798907ed65b1f2,infra,blob_sender,"2024: 873 blob tx, 35 ngày (2024-11-27 → 2024-12-31)"
+0xfbb1bcb6fe16934c2e3d53ed1fe0271f3cfe8726,infra,blob_sender,"2024: 4749 blob tx, 180 ngày (2024-07-05 → 2024-12-31)"
+0x0aa8ebb6ad5a8e499e550ae2c461197624c6e667,infra,block_fee_recipient,2023:11207 blocks (0.43%); 2024:6382 blocks (0.24%)
+0x199d5ed7f45f4ee35960cf22eade2076e95b253f,infra,block_fee_recipient,2023:13603 blocks (0.52%)
+0x1f9090aae28b8a3dceadf281b0f12828e676c326,infra,block_fee_recipient,2023:442564 blocks (17.02%); 2024:247611 blocks (9.46%)
+0x22eec85ba6a5cd97ead4728ea1c69e1d9c6fa778,infra,block_fee_recipient,2024:3351 blocks (0.13%)
+0x24d6c74d811cfde65995ed26fd08af445f8aab06,infra,block_fee_recipient,2023:3989 blocks (0.15%)
+0x333333f332a06ecb5d20d35da44ba07986d6e203,infra,block_fee_recipient,2023:13634 blocks (0.52%)
+0x388c818ca8b9251b393131c08a736a67ccb19297,infra,block_fee_recipient,2023:169637 blocks (6.52%); 2024:108153 blocks (4.13%)
+0x3b64216ad1a58f61538b4fa1b27327675ab7ed67,infra,block_fee_recipient,2023:6682 blocks (0.26%)
+0x3b7faec3181114a99c243608bc822c5436441fff,infra,block_fee_recipient,2023:2801 blocks (0.11%)
+0x3bee5122e2a2fbe11287aafb0cb918e22abb5436,infra,block_fee_recipient,2023:4663 blocks (0.18%)
+0x4675c7e5baafbffbca748158becba61ef3b0a263,infra,block_fee_recipient,2023:52976 blocks (2.04%); 2024:6734 blocks (0.26%)
+0x473780deaf4a2ac070bbba936b0cdefe7f267dfc,infra,block_fee_recipient,2023:7463 blocks (0.29%)
+0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97,infra,block_fee_recipient,2023:142494 blocks (5.48%); 2024:767770 blocks (29.34%)
+0x5124fcc2b3f99f571ad67d075643c743f38f1c34,infra,block_fee_recipient,2023:33758 blocks (1.30%); 2024:8717 blocks (0.33%)
+0x5f927395213ee6b95de97bddcb1b2b1c0f16844f,infra,block_fee_recipient,2023:20178 blocks (0.78%)
+0x62d4d3785f8117be8d2ee8e1e81c9147098bc3ff,infra,block_fee_recipient,2024:2997 blocks (0.11%)
+0x690b9a9e9aa1c9db991c7721a92d351db4fac990,infra,block_fee_recipient,2023:293391 blocks (11.28%); 2024:8277 blocks (0.32%)
+0x6d2e03b7effeae98bd302a9f836d0d6ab0002766,infra,block_fee_recipient,2023:12176 blocks (0.47%)
+0x758a4a45dd08d826fc3f2436ce3fa263fb1a4f42,infra,block_fee_recipient,2023:3763 blocks (0.14%)
+0x77777a6c097a1ce65c61a96a49bd1100f660ec94,infra,block_fee_recipient,2023:5141 blocks (0.20%); 2024:5797 blocks (0.22%)
+0x7e2a2fa2a064f693f0a55c5639476d913ff12d05,infra,block_fee_recipient,2023:5509 blocks (0.21%); 2024:13777 blocks (0.53%)
+0x8186b214a917fb4922eb984fb80cfafa30ee8810,infra,block_fee_recipient,2023:2619 blocks (0.10%); 2024:6464 blocks (0.25%)
+0x8306300ffd616049fd7e4b0354a64da835c1a81c,infra,block_fee_recipient,2023:3082 blocks (0.12%)
+0x88c6c46ebf353a52bdbab708c23d0c81daa8134a,infra,block_fee_recipient,2023:10195 blocks (0.39%); 2024:31740 blocks (1.21%)
+0x95222290dd7278aa3ddd389cc1e1d165cc4bafe5,infra,block_fee_recipient,2023:501339 blocks (19.28%); 2024:1159478 blocks (44.31%)
+0x9f4cf329f4cf376b7aded854d6054859dd102a2a,infra,block_fee_recipient,2023:2649 blocks (0.10%)
+0xa27cef8af2b6575903b676e5644657fae96f491f,infra,block_fee_recipient,2023:4665 blocks (0.18%)
+0xa8c62111e4652b07110a0fc81816303c42632f64,infra,block_fee_recipient,2023:5332 blocks (0.21%)
+0xaab27b150451726ec7738aa1d0a94505c8729bd1,infra,block_fee_recipient,2023:11675 blocks (0.45%)
+0xb279d48442aafcf8f2af6d9e7d5d9c23f63b4e16,infra,block_fee_recipient,2024:5404 blocks (0.21%)
+0xb4c9e4617a16be36b92689b9e07e9f64757c1792,infra,block_fee_recipient,2023:5235 blocks (0.20%)
+0xba401cdac1a3b6aeede21c9c4a483be6c29f88c5,infra,block_fee_recipient,2023:2638 blocks (0.10%)
+0xbaf6dc2e647aeb6f510f9e318856a1bcd66c5e19,infra,block_fee_recipient,2023:46107 blocks (1.77%)
+0xbd3afb0bb76683ecb4225f9dbc91f998713c3b01,infra,block_fee_recipient,2023:21480 blocks (0.83%); 2024:3066 blocks (0.12%)
+0xcda9d71bdfae59b89cee131ed3079f8ac4c77062,infra,block_fee_recipient,2023:2789 blocks (0.11%)
+0xce0babc8398144aa98d9210d595e3a9714910748,infra,block_fee_recipient,2023:9889 blocks (0.38%)
+0xd2090025857b9c7b24387741f120538e928a3a59,infra,block_fee_recipient,2023:8105 blocks (0.31%)
+0xd4e96ef8eee8678dbff4d535e033ed1a4f7605b7,infra,block_fee_recipient,2023:6546 blocks (0.25%); 2024:3307 blocks (0.13%)
+0xdadb0d80178819f2319190d340ce9a924f783711,infra,block_fee_recipient,2024:2918 blocks (0.11%)
+0xdafea492d9c6733ae3d56b7ed1adb60692c98bc5,infra,block_fee_recipient,2023:351729 blocks (13.52%); 2024:18904 blocks (0.72%)
+0xdcca982701a264e8d629a6e8cfba9c1a27912623,infra,block_fee_recipient,2024:4940 blocks (0.19%)
+0xdf99a0839818b3f120ebac9b73f82b617dc6a555,infra,block_fee_recipient,2024:20063 blocks (0.77%)
+0xe43cc5b6ff052f5aa931a4f9ef2bfa0c500014ca,infra,block_fee_recipient,2023:3004 blocks (0.12%)
+0xe688b84b23f322a994a53dbf8e15fa82cdb71127,infra,block_fee_recipient,2023:21964 blocks (0.84%); 2024:4550 blocks (0.17%)
+0xe94f1fa4f27d9d288ffea234bb62e1fbc086ca0c,infra,block_fee_recipient,2023:7722 blocks (0.30%)
+0xebec795c9c8bbd61ffc14a6662944748f299cacf,infra,block_fee_recipient,2023:16284 blocks (0.63%)
+0xed33259a056f4fb449ffb7b7e2ecb43a9b5685bf,infra,block_fee_recipient,2023:3182 blocks (0.12%)
+0xf15689636571dba322b48e9ec9ba6cfb3df818e1,infra,block_fee_recipient,2023:4453 blocks (0.17%); 2024:14220 blocks (0.54%)
+0xf2f5c73fa04406b1995e397b55c24ab1f3ea726c,infra,block_fee_recipient,2023:3609 blocks (0.14%)
+0xfeebabe6b0418ec13b30aadf129f5dcdd4f70cea,infra,block_fee_recipient,2023:27345 blocks (1.05%)
+0xffee087852cb4898e6c3532e776e68bc68b1143b,infra,block_fee_recipient,2023:10589 blocks (0.41%)

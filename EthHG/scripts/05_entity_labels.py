@@ -35,7 +35,18 @@ BRIDGES = {"bridge", "hop-protocol", "across-protocol", "multichain", "synapse",
 DEXES = {"dex", "0x-protocol", "1inch", "cow-protocol", "paraswap", "airswap", "kyberswap", "sushiswap", "balancer",
          "curve-fi", "curve-finance", "bancor", "pancakeswap", "maverick", "dex-ag", "idex", "mcdex"}
 MIXERS = {"tornado-cash", "mixer", "ethereum-mixer"}
-PRIORITY = ["mixer", "bridge", "exchange", "dex"]
+# service / infra (mentor 12/11/2026): chỉ gán từ nhãn công khai hoặc quy tắc on-chain; quy tắc ghi ở cột ntype_rule.
+#   service: cổng thanh toán, cờ bạc, nhà phát hành stablecoin — nơi người dùng chủ động gửi tiền.
+#   infra:   MEV builder, L2 batcher/sequencer/proposer/operator — nhận giao dịch theo cơ chế giao thức.
+SERVICES = {"payments", "alphapo", "coinspaid", "bitpay", "gambling", "circle", "centre"}
+CIRCLE_NAME = re.compile(r"^circle( \d+)?(: (deposit|buidl off-ramp))?$")   # circle/centre: chỉ ví nhận tiền của Circle, không lấy contract CCTP/USDC
+L2_LABELS = {"arbitrum", "arbitrum-one", "arbitrum-nova", "optimism", "base", "zksync", "starknet", "layer-2", "scroll",
+             "polygon", "ink", "aevo", "dydx", "linea", "blast", "zora", "mode", "taiko", "mantle", "metis", "boba",
+             "loopring", "immutable-x", "lyra"}
+L2_ROLE = re.compile(r"batch submitter|batcher|batch poster|batch committer|batch sequencer|sequencer( \d+)?$|"
+                     r"state root proposer|: proposer$|l2 (on-chain )?operator|: operator$|era: validator$")
+L2_ROLE_REJECT = re.compile(r"timelock|inbox|utils|wallet creator|one ?step|verifier|multisig")
+PRIORITY = ["mixer", "bridge", "exchange", "dex", "service", "infra"]
 
 # Thẻ không phải thực thể vận hành: vesting, token, quản trị, địa chỉ nạp tiền của người dùng...
 REJECT_ALL = re.compile(r"vest|deployer|\btoken\b|airdrop|team|treasury|timelock|multisig|multi-sig|governance|"
@@ -52,19 +63,27 @@ CANARY = {
 
 
 def classify(label, name):
-    """Trả về loại thực thể của một cặp (nhãn, tên thẻ), hoặc None nếu không nhận."""
+    """Trả về (loại thực thể, quy tắc) của một cặp (nhãn, tên thẻ), hoặc (None, None) nếu không nhận."""
     text = name.strip().lower()
+    if label == "mev-builder" and "mev bot" not in text:          # cả thẻ trống / "MEV Builder: 0x…"
+        return "infra", "label:mev-builder"
     if not text or REJECT_ALL.search(text):
-        return None
+        return None, None
     if label in MIXERS:
-        return "mixer"
+        return "mixer", f"label:{label}"
     if label in BRIDGES:
-        return "bridge"
+        return "bridge", f"label:{label}"
     if label in EXCHANGES:
-        return "exchange" if EXCHANGES[label] in text and not REJECT_EXCHANGE.search(text) else None
+        if EXCHANGES[label] in text and not REJECT_EXCHANGE.search(text):
+            return "exchange", f"label:{label}"
+        return None, None
     if label in DEXES:
-        return "dex"
-    return None
+        return "dex", f"label:{label}"
+    if label in SERVICES and (label not in ("circle", "centre") or CIRCLE_NAME.search(text)):
+        return "service", f"label:{label}"
+    if label in L2_LABELS and L2_ROLE.search(text) and not L2_ROLE_REJECT.search(text):
+        return "infra", f"label-role:{label}"
+    return None, None
 
 
 def read_sources():
@@ -86,9 +105,9 @@ def main():
     found = {}
     pairs = read_sources()
     for address, label, name, source in pairs:
-        entity = classify(label, name)
+        entity, rule = classify(label, name)
         if entity and ADDRESS.match(address):
-            found.setdefault(address, {}).setdefault(entity, []).append((name.strip(), source))
+            found.setdefault(address, {}).setdefault(entity, []).append((name.strip(), source, rule))
 
     with open(ROOT / "labels" / "labels.csv") as f:
         phish = {row["address"] for row in csv.DictReader(f) if row["label_type"] == "phish"}
@@ -101,15 +120,36 @@ def main():
         multi_type += len(types) > 1
         entity = next(t for t in PRIORITY if t in types)
         names = types[entity]
-        sources = "|".join(sorted({s for _, s in names}))
-        rows.append([address, entity, names[0][0], sources, LICENSE])
+        sources = "|".join(sorted({s for _, s, _ in names}))
+        rule = "|".join(sorted({r for _, _, r in names}))
+        name = next((n for n, _, _ in names if n), "")
+        rows.append([address, entity, name, sources, LICENSE, rule])
+
+    # Quy tắc on-chain (sql/05c_infra_onchain.sql, chạy một lần cho 2023–2024): block_fee_recipient, blob_sender -> infra.
+    onchain_path = ROOT / "maps" / "entity_labels_onchain.csv"
+    onchain, onchain_phish = 0, []
+    have = {r[0] for r in rows}
+    if onchain_path.exists():
+        with onchain_path.open() as f:
+            for item in csv.DictReader(f):
+                address = item["address"].strip().lower()
+                if not ADDRESS.match(address):
+                    raise SystemExit(f"Địa chỉ sai định dạng trong entity_labels_onchain.csv: {address}")
+                if address in phish:
+                    onchain_phish.append(address)
+                    continue
+                if address in have:
+                    continue
+                rows.append([address, item["entity_type"].strip(), item["evidence"].strip(), "onchain@2026-11-12",
+                             "dữ liệu công khai BigQuery crypto_ethereum", f"onchain:{item['rule'].strip()}"])
+                have.add(address)
+                onchain += 1
 
     # Nhãn thêm tay (12/11/2026): hub lớn có thẻ trong hai repo nhưng ở nhóm chưa ánh xạ, xem qc/05q_unlabeled_hubs_review.csv.
-    # Loại mới: service (cổng thanh toán, cờ bạc, nhà phát hành stablecoin), infra (MEV builder, L2 batcher/operator).
+    # Từ 12/11 chỉ còn exchange (ChangeNOW thẻ trống, Bitstamp: Deployer); service/infra đã chuyển sang quy tắc ở trên.
     extra_path = ROOT / "maps" / "entity_labels_extra.csv"
     manual = 0
     if extra_path.exists():
-        have = {r[0] for r in rows}
         with extra_path.open() as f:
             for item in csv.DictReader(f):
                 address = item["address"].strip().lower()
@@ -119,7 +159,10 @@ def main():
                     raise SystemExit(f"Địa chỉ thêm tay trùng nhãn phish: {address}")
                 if address in have:
                     continue
-                rows.append([address, item["entity_type"].strip(), item["name"].strip(), "manual@2026-11-12", LICENSE])
+                if item["entity_type"].strip() in ("service", "infra"):
+                    raise SystemExit(f"service/infra phải đến từ quy tắc, không thêm tay: {address}")
+                rows.append([address, item["entity_type"].strip(), item["name"].strip(), "manual@2026-11-12", LICENSE,
+                             "manual-public-label:" + item["note"].split("repo: ")[-1].split(":")[0].strip()])
                 manual += 1
         rows.sort(key=lambda r: r[0])
 
@@ -132,13 +175,18 @@ def main():
     out = ROOT / "maps" / "entity_labels.csv"
     with out.open("w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
-        writer.writerow(["address", "entity_type", "name", "source", "license"])
+        writer.writerow(["address", "entity_type", "name", "source", "license", "ntype_rule"])
         writer.writerows(rows)
 
     counts = {}
     for row in rows:
         counts[row[1]] = counts.get(row[1], 0) + 1
-    report = {"input_pairs": len(pairs), "entities": len(rows), "manual_extra": manual, "by_type": counts,
+    rules = {}
+    for row in rows:
+        key = f"{row[1]}:{row[5].split(':')[0]}"
+        rules[key] = rules.get(key, 0) + 1
+    report = {"input_pairs": len(pairs), "entities": len(rows), "manual_extra": manual, "onchain": onchain,
+              "onchain_phish_skipped": onchain_phish, "by_type": counts, "by_type_rule_kind": rules,
               "multi_type_addresses": multi_type, "phish_conflicts_removed": conflicts}
     (ROOT / "qc" / "entity_labels.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))

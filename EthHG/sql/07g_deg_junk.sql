@@ -3,7 +3,7 @@ CREATE OR REPLACE TABLE `{P}.{DS}.deg_junk` AS
 WITH junk AS (
   SELECT e.a, e.b
   FROM `{P}.{DS}.ev_window` e
-  LEFT JOIN `{P}.{DS}.junk_tx` j ON e.src = 'token' AND e.tx_hash = j.tx_hash
+  LEFT JOIN `{P}.{DS}.junk_tx` j ON e.src = 'token' AND e.tx_hash = j.tx_hash AND e.token_address = j.token_address
   WHERE e.junk_hint IS NOT NULL OR j.tx_hash IS NOT NULL
 ),
 ends AS (

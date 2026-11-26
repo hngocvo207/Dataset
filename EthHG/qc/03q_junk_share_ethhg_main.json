@@ -7,22 +7,27 @@
  {
   "src": "token",
   "class": "clean",
-  "edges": 392307506
+  "edges": 386323355
  },
  {
   "src": "token",
   "class": "mass_airdrop",
-  "edges": 20938452
+  "edges": 18893052
  },
  {
   "src": "token",
   "class": "zero_token",
-  "edges": 17335711
+  "edges": 17329016
  },
  {
   "src": "token",
   "class": "fake_token",
-  "edges": 5441565
+  "edges": 10885648
+ },
+ {
+  "src": "token",
+  "class": "impersonation_token",
+  "edges": 2592163
  },
  {
   "src": "tx",
