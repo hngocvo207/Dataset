@@ -1,0 +1,602 @@
+[
+ {
+  "address": "0x165aacaec4650f146121d03c73ff2760797f85ee",
+  "label": 1,
+  "etype": "call_approve_permit",
+  "edges": 25,
+  "clean_edges": 25,
+  "etherscan": "https://etherscan.io/address/0x165aacaec4650f146121d03c73ff2760797f85ee"
+ },
+ {
+  "address": "0x165aacaec4650f146121d03c73ff2760797f85ee",
+  "label": 1,
+  "etype": "call_other",
+  "edges": 6,
+  "clean_edges": 6,
+  "etherscan": "https://etherscan.io/address/0x165aacaec4650f146121d03c73ff2760797f85ee"
+ },
+ {
+  "address": "0x165aacaec4650f146121d03c73ff2760797f85ee",
+  "label": 1,
+  "etype": "call_transfer",
+  "edges": 51,
+  "clean_edges": 51,
+  "etherscan": "https://etherscan.io/address/0x165aacaec4650f146121d03c73ff2760797f85ee"
+ },
+ {
+  "address": "0x165aacaec4650f146121d03c73ff2760797f85ee",
+  "label": 1,
+  "etype": "erc20_transfer",
+  "edges": 3,
+  "clean_edges": 3,
+  "etherscan": "https://etherscan.io/address/0x165aacaec4650f146121d03c73ff2760797f85ee"
+ },
+ {
+  "address": "0x165aacaec4650f146121d03c73ff2760797f85ee",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 56,
+  "clean_edges": 56,
+  "etherscan": "https://etherscan.io/address/0x165aacaec4650f146121d03c73ff2760797f85ee"
+ },
+ {
+  "address": "0x165aacaec4650f146121d03c73ff2760797f85ee",
+  "label": 1,
+  "etype": "internal",
+  "edges": 16,
+  "clean_edges": 16,
+  "etherscan": "https://etherscan.io/address/0x165aacaec4650f146121d03c73ff2760797f85ee"
+ },
+ {
+  "address": "0x17ca7975474bca5c4a46d27c8a5ae42049d3015b",
+  "label": 1,
+  "etype": "call_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x17ca7975474bca5c4a46d27c8a5ae42049d3015b"
+ },
+ {
+  "address": "0x17ca7975474bca5c4a46d27c8a5ae42049d3015b",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 3,
+  "clean_edges": 3,
+  "etherscan": "https://etherscan.io/address/0x17ca7975474bca5c4a46d27c8a5ae42049d3015b"
+ },
+ {
+  "address": "0x22359070103de90af7b51688aeacda5c4d0173df",
+  "label": 1,
+  "etype": "call_approve_permit",
+  "edges": 37,
+  "clean_edges": 37,
+  "etherscan": "https://etherscan.io/address/0x22359070103de90af7b51688aeacda5c4d0173df"
+ },
+ {
+  "address": "0x22359070103de90af7b51688aeacda5c4d0173df",
+  "label": 1,
+  "etype": "call_transfer",
+  "edges": 8,
+  "clean_edges": 8,
+  "etherscan": "https://etherscan.io/address/0x22359070103de90af7b51688aeacda5c4d0173df"
+ },
+ {
+  "address": "0x22359070103de90af7b51688aeacda5c4d0173df",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x22359070103de90af7b51688aeacda5c4d0173df"
+ },
+ {
+  "address": "0x2a600ef923b1b5c2d2e916164bcc43ad3c5c0e13",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 4,
+  "clean_edges": 4,
+  "etherscan": "https://etherscan.io/address/0x2a600ef923b1b5c2d2e916164bcc43ad3c5c0e13"
+ },
+ {
+  "address": "0x2e541bd6bdaf0e52f2bc000ddc483de00b5e26e5",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x2e541bd6bdaf0e52f2bc000ddc483de00b5e26e5"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "call_approve_permit",
+  "edges": 17,
+  "clean_edges": 17,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "call_deposit_withdraw",
+  "edges": 3,
+  "clean_edges": 3,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "call_nft_ops",
+  "edges": 16,
+  "clean_edges": 16,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "call_other",
+  "edges": 8,
+  "clean_edges": 8,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "call_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "erc20_transfer",
+  "edges": 7,
+  "clean_edges": 7,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 40,
+  "clean_edges": 34,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "internal",
+  "edges": 3,
+  "clean_edges": 3,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x42bac0718917c3c27d8cb41733e0a4b474ccf447",
+  "label": 1,
+  "etype": "nft_transfer",
+  "edges": 96,
+  "clean_edges": 96,
+  "etherscan": "https://etherscan.io/address/0x42bac0718917c3c27d8cb41733e0a4b474ccf447"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "call_approve_permit",
+  "edges": 8,
+  "clean_edges": 8,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "call_deposit_withdraw",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "call_nft_ops",
+  "edges": 8,
+  "clean_edges": 8,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "call_other",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "call_transfer",
+  "edges": 17,
+  "clean_edges": 17,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "erc20_transfer",
+  "edges": 6,
+  "clean_edges": 6,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 38,
+  "clean_edges": 38,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "internal",
+  "edges": 8,
+  "clean_edges": 8,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7ac02207250ff4fee68e587ee6571f0725376e96",
+  "label": 1,
+  "etype": "nft_transfer",
+  "edges": 70,
+  "clean_edges": 70,
+  "etherscan": "https://etherscan.io/address/0x7ac02207250ff4fee68e587ee6571f0725376e96"
+ },
+ {
+  "address": "0x7dd6583f4a0de31b6ec1d22b5c4b69e86eafb1ee",
+  "label": 1,
+  "etype": "call_other",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x7dd6583f4a0de31b6ec1d22b5c4b69e86eafb1ee"
+ },
+ {
+  "address": "0x7dd6583f4a0de31b6ec1d22b5c4b69e86eafb1ee",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 3,
+  "clean_edges": 3,
+  "etherscan": "https://etherscan.io/address/0x7dd6583f4a0de31b6ec1d22b5c4b69e86eafb1ee"
+ },
+ {
+  "address": "0xaa6787221cc254b149b4b61e0fc1edab26eae1c8",
+  "label": 1,
+  "etype": "call_swap",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0xaa6787221cc254b149b4b61e0fc1edab26eae1c8"
+ },
+ {
+  "address": "0xaa6787221cc254b149b4b61e0fc1edab26eae1c8",
+  "label": 1,
+  "etype": "erc20_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0xaa6787221cc254b149b4b61e0fc1edab26eae1c8"
+ },
+ {
+  "address": "0xaa6787221cc254b149b4b61e0fc1edab26eae1c8",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 9,
+  "clean_edges": 9,
+  "etherscan": "https://etherscan.io/address/0xaa6787221cc254b149b4b61e0fc1edab26eae1c8"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "call_approve_permit",
+  "edges": 25,
+  "clean_edges": 25,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "call_deposit_withdraw",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "call_other",
+  "edges": 4,
+  "clean_edges": 4,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "call_swap",
+  "edges": 13,
+  "clean_edges": 13,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "call_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "erc20_transfer",
+  "edges": 50,
+  "clean_edges": 50,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "eth_transfer",
+  "edges": 48,
+  "clean_edges": 48,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "internal",
+  "edges": 17,
+  "clean_edges": 17,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2",
+  "label": 1,
+  "etype": "nft_transfer",
+  "edges": 129,
+  "clean_edges": 128,
+  "etherscan": "https://etherscan.io/address/0xd0c5fa8d30b983f5fa3c925039e7307c034dc4a2"
+ },
+ {
+  "address": "0x014e1bc202d2d8039aa2d98495c4ca4efd26e8dc",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x014e1bc202d2d8039aa2d98495c4ca4efd26e8dc"
+ },
+ {
+  "address": "0x014e1bc202d2d8039aa2d98495c4ca4efd26e8dc",
+  "label": null,
+  "etype": "internal",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x014e1bc202d2d8039aa2d98495c4ca4efd26e8dc"
+ },
+ {
+  "address": "0x11be48a79d9a7c41861e691f16592b38b5abb85a",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x11be48a79d9a7c41861e691f16592b38b5abb85a"
+ },
+ {
+  "address": "0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e",
+  "label": null,
+  "etype": "call_approve_permit",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e"
+ },
+ {
+  "address": "0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e",
+  "label": null,
+  "etype": "call_swap",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e"
+ },
+ {
+  "address": "0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e",
+  "label": null,
+  "etype": "erc20_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e"
+ },
+ {
+  "address": "0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e"
+ },
+ {
+  "address": "0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e",
+  "label": null,
+  "etype": "internal",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0x2ff8a56ef55a4049606384cacbe72e4dcbb8ef6e"
+ },
+ {
+  "address": "0x33c7c8a0294697ef57ac3d31c4b863be246c665c",
+  "label": null,
+  "etype": "call_approve_permit",
+  "edges": 394,
+  "clean_edges": 394,
+  "etherscan": "https://etherscan.io/address/0x33c7c8a0294697ef57ac3d31c4b863be246c665c"
+ },
+ {
+  "address": "0x33c7c8a0294697ef57ac3d31c4b863be246c665c",
+  "label": null,
+  "etype": "call_other",
+  "edges": 64,
+  "clean_edges": 64,
+  "etherscan": "https://etherscan.io/address/0x33c7c8a0294697ef57ac3d31c4b863be246c665c"
+ },
+ {
+  "address": "0x33c7c8a0294697ef57ac3d31c4b863be246c665c",
+  "label": null,
+  "etype": "call_swap",
+  "edges": 1055,
+  "clean_edges": 1055,
+  "etherscan": "https://etherscan.io/address/0x33c7c8a0294697ef57ac3d31c4b863be246c665c"
+ },
+ {
+  "address": "0x33c7c8a0294697ef57ac3d31c4b863be246c665c",
+  "label": null,
+  "etype": "call_transfer",
+  "edges": 10,
+  "clean_edges": 10,
+  "etherscan": "https://etherscan.io/address/0x33c7c8a0294697ef57ac3d31c4b863be246c665c"
+ },
+ {
+  "address": "0x33c7c8a0294697ef57ac3d31c4b863be246c665c",
+  "label": null,
+  "etype": "erc20_transfer",
+  "edges": 1458,
+  "clean_edges": 1433,
+  "etherscan": "https://etherscan.io/address/0x33c7c8a0294697ef57ac3d31c4b863be246c665c"
+ },
+ {
+  "address": "0x33c7c8a0294697ef57ac3d31c4b863be246c665c",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 319,
+  "clean_edges": 318,
+  "etherscan": "https://etherscan.io/address/0x33c7c8a0294697ef57ac3d31c4b863be246c665c"
+ },
+ {
+  "address": "0x33c7c8a0294697ef57ac3d31c4b863be246c665c",
+  "label": null,
+  "etype": "internal",
+  "edges": 590,
+  "clean_edges": 590,
+  "etherscan": "https://etherscan.io/address/0x33c7c8a0294697ef57ac3d31c4b863be246c665c"
+ },
+ {
+  "address": "0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797",
+  "label": null,
+  "etype": "call_nft_ops",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797"
+ },
+ {
+  "address": "0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797",
+  "label": null,
+  "etype": "call_other",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797"
+ },
+ {
+  "address": "0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797",
+  "label": null,
+  "etype": "call_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797"
+ },
+ {
+  "address": "0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797",
+  "label": null,
+  "etype": "erc20_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797"
+ },
+ {
+  "address": "0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 1,
+  "clean_edges": 0,
+  "etherscan": "https://etherscan.io/address/0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797"
+ },
+ {
+  "address": "0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797",
+  "label": null,
+  "etype": "internal",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797"
+ },
+ {
+  "address": "0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797",
+  "label": null,
+  "etype": "nft_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x3ca8ea7aac1daeb4bc33d4d88fa4bc59c87ee797"
+ },
+ {
+  "address": "0x8b978e810645f59b2ffcddb58837b54f9788816f",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0x8b978e810645f59b2ffcddb58837b54f9788816f"
+ },
+ {
+  "address": "0xb3ec14e359de80c2061881348bd1a5020b6f610d",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0xb3ec14e359de80c2061881348bd1a5020b6f610d"
+ },
+ {
+  "address": "0xc67213d7cc62f4fad77dfedc15306ff1c6b3fca1",
+  "label": null,
+  "etype": "call_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0xc67213d7cc62f4fad77dfedc15306ff1c6b3fca1"
+ },
+ {
+  "address": "0xc67213d7cc62f4fad77dfedc15306ff1c6b3fca1",
+  "label": null,
+  "etype": "erc20_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0xc67213d7cc62f4fad77dfedc15306ff1c6b3fca1"
+ },
+ {
+  "address": "0xc67213d7cc62f4fad77dfedc15306ff1c6b3fca1",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0xc67213d7cc62f4fad77dfedc15306ff1c6b3fca1"
+ },
+ {
+  "address": "0xcffc6b90454a8397058483ba033831dc8bc240d3",
+  "label": null,
+  "etype": "eth_transfer",
+  "edges": 1,
+  "clean_edges": 1,
+  "etherscan": "https://etherscan.io/address/0xcffc6b90454a8397058483ba033831dc8bc240d3"
+ },
+ {
+  "address": "0xeb9db453b1198348d3d60e9f6cf48edb76efd0fd",
+  "label": null,
+  "etype": "call_transfer",
+  "edges": 2,
+  "clean_edges": 2,
+  "etherscan": "https://etherscan.io/address/0xeb9db453b1198348d3d60e9f6cf48edb76efd0fd"
+ },
+ {
+  "address": "0xeb9db453b1198348d3d60e9f6cf48edb76efd0fd",
+  "label": null,
+  "etype": "erc20_transfer",
+  "edges": 4,
+  "clean_edges": 4,
+  "etherscan": "https://etherscan.io/address/0xeb9db453b1198348d3d60e9f6cf48edb76efd0fd"
+ }
+]

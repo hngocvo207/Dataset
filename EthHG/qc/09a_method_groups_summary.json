@@ -1,0 +1,17 @@
+{
+ "methods": 307,
+ "top_k": 301,
+ "total_calls": 149759317,
+ "coverage_of_calls": 0.9002,
+ "needs_review": 75,
+ "unresolved": 37,
+ "seed_signature_mismatch": [],
+ "by_group": {
+  "approve_permit": 21750118,
+  "deposit_withdraw": 5226470,
+  "nft_ops": 11122952,
+  "other": 16296685,
+  "swap": 43630025,
+  "transfer": 36784800
+ }
+}
