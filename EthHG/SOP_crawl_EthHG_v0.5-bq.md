@@ -718,6 +718,8 @@ Sửa đổi cho vòng 2 (chạy lại từ 3a đến 7): mạo danh v2 (trùng 
 
 **Vòng 3 (v0.5, D5; `sql/07f_sample_r3.sql`, hạt giống `7f3`).** Sau khi chạy lại từ `03d` v3 tới 07h. Cỡ mẫu: `mass_airdrop` 40 cạnh top 10 token (4 × 10) + 80 cạnh phần đuôi; `impersonation_token` 50 cạnh mới (gộp vòng 2 thành n = 100). **Quy tắc đạt (đăng ký trước khi xem mẫu):** tỉ lệ đúng ≥ 0,90 (có trọng số theo tầng với `mass_airdrop`) và cận dưới Clopper–Pearson 95% ≥ 0,80 (đuôi: ≥ 72/80; mạo danh gộp: ≥ 90/100). **Không đạt:** không chạy lại; lý do đó vào `CLEAN_KEEP_REASONS` (giữ trong `edges_clean`, vẫn mang `junk_reason` để ablation) và ghi giới hạn.
 
+**Kết quả vòng 3 (27/11, #55): ĐẠT.** `impersonation_token` gộp 97/100 (cận dưới 0,915); `mass_airdrop` top-10 40/40, đuôi 77/80 (cận dưới 0,894), có trọng số 0,965. Ngưỡng đóng băng: `qc/freeze_v1_hashes.txt`. Chi tiết từng cạnh: `qc/07f_sample_r3_review_1127.csv`.
+
 4. **Sau khi mentor duyệt, đóng băng ngưỡng.** OOT dùng đúng ngưỡng này.
 5. Nếu cửa sổ chính có quá ít poisoning, có thể hiệu chỉnh trên 10–12/2023 với `config_cal.yaml`, dataset `ethhg_cal` (tạo từ `config_main.yaml`, đổi `dataset`, `T0`, `T1`), chạy Bước 3b–3e và 7. Không chạy 3a với config này khi `fake_tokens` còn ở `{SH}`, vì sẽ ghi đè danh sách của cửa sổ chính. Ghi chi phí vào manifest.
 
@@ -894,7 +896,7 @@ Không chạy bước này cho tới khi có quyết định mới. Khi mở l�
 | 23 | Phân bố tuổi tài khoản (`T1 − first_seen_global`) của seed dương và seed không nhãn: trung vị, IQR | Báo cáo | Nếu chênh lớn, ghi nhận: tuổi có thể là tín hiệu thật hoặc là lối tắt; Mục 10 có baseline kiểm tra |
 | 24 | (v0.5, D1) So tuổi cũ và mới (`05q_age_def_compare`): số địa chỉ vào và ra cohort theo lớp | Báo cáo | Nếu một lớp đổi cohort nhiều hơn hẳn lớp kia, ghi nhận như một phát hiện về nhiễu tuổi |
 | 25 | (v0.5, D2) Seed hub theo lớp; node chỉ vào qua mẫu của seed hub (`06c`, `09q_qc`) | Báo cáo; `q10_isolated_seeds` = 0 | Tăng `HUB_SEED_CAP` nếu còn seed cô lập |
-| 26 | (v0.5, D6) Ô khớp bậc × tháng (`05q_degree_match_pool`) | `frac_pos_with_5x` ≥ 0,9 ở mức theo tháng, quý hoặc quý và bin đôi | Báo cáo mức đã dùng |
+| 26 | (v0.5, D6) Ô khớp bậc × tháng (`05q_degree_match_pool`) | `frac_pos_with_5x` ≥ 0,9 ở mức theo tháng, quý hoặc quý và bin đôi | **27/11: không đạt** (0,80 / 0,79 / 0,86) → D11: AUROC phân tầng (Mục 10.14) |
 | 27 | (v0.5, D3) Seed dương có `first_listed` < `T0` (`05q_first_listed_seeds`) | Báo cáo | — |
 | 28 | (v0.5) Parquet khớp BigQuery, `node_id` duy nhất, mọi đầu mút cạnh có trong `nodes`, đủ cột theo `feature_policy.csv` (`09h_verify_parquet.py`) | `ok = true` | Tải lại hoặc xem 9g |
 
@@ -944,7 +946,7 @@ Mentor duyệt `qc_report.md` trước khi bàn giao.
 11. Phân tích AUPRC theo tháng (Mục 11, phần 6.6).
 12. So sánh heterophily giữa thời kỳ cũ và 2023 (Mục 11, phần C2).
 13. **(v0.5, D4) Chính sách đặc trưng:** theo `maps/feature_policy.csv`. Mọi đặc trưng **và** message passing của GNN chỉ dùng cạnh có `ts ≤ t*`. Cột `forbidden` không được dùng; `ablation_only` chỉ dùng trong ablation. Báo thêm ablation không `ntype` (nhãn thực thể lấy từ snapshot sau cửa sổ).
-14. **(v0.5, D6) Tập khớp bậc:** mỗi dương ở test lấy 5 seed không nhãn ở test cùng ô (bin log2 bậc sạch tại t* × tháng `first_seen_global`; mức ô theo QC #26), chọn tất định theo hash. Báo AUPRC trên tập khớp, cùng baseline chỉ-bậc trên tập chính.
+14. **(v0.5, D6 sửa bởi D11 ngày 27/11) Kiểm soát bậc:** QC #26 không đạt ở cả ba mức ô (0,80 / 0,79 / 0,86, hụt ở bậc ≥ 2^9). Thước đo chính: **AUROC phân tầng** theo ô quý × cặp bin log2 bậc sạch tại t* (xác suất một dương xếp trên một không nhãn cùng ô, trung bình có trọng số theo số dương). Phụ: AUPRC tập khớp với k = min(5, số không nhãn ở test cùng ô), chọn tất định theo hash; báo số dương có ít hơn 5. Kèm baseline chỉ-bậc trên tập chính.
 15. **(v0.5, D7) Hạ tầng chung:** chia dương ở test theo việc có dương ở train cùng nhóm hạ tầng (`qc/10_infra_groups.csv`) hay không; báo AUPRC riêng hai nhóm (cùng toàn bộ không nhãn ở test). Chỉ để báo cáo.
 16. **(v0.5, D3) Nhãn đã gắn cờ trước T0:** báo riêng dương có `listed_before_t0`.
 
@@ -1026,17 +1028,17 @@ Thứ tự chi tiết, ước tính GB và điểm dừng của phần còn lạ
 |---|---|---|---|
 | 0 | `00_schema`, `00b`, `00c` | | ✅ Xong |
 | 1 | `01a`, `01_build_labels`, `bq load`, `01_exclude_empty`, `01b` | | ✅ Xong (SPN bỏ) |
-| 1 | `01c_scamsniffer_first_listed`, `01_build_labels`, `bq load` (v0.5, D3) | | ⏳ RUNBOOK giai đoạn A |
+| 1 | `01c_scamsniffer_first_listed`, `01_build_labels`, `bq load` (v0.5, D3) | | ✅ #54 |
 | 2 | `02a`, `02b`, `02_choose_window`, `02d`, `02e_*` | Mentor: cửa sổ, OOT, cohort | ✅ Chốt 01–12/2023, OOT hoãn, cohort 2022-01-01 |
 | 3 | `03_token_whitelist`, `03a_*` (mạo danh v2), `03b`, `03c` (+ `03c_patch_*`, `03c_resync_tokens`), `03e`, `03q_*` | | ✅ Xong tới vòng 2 của 7f (#51) |
-| 3 | `03d` v3 (`mass_airdrop` đồng loạt, loại lô mua của bot) | Mentor: #52 (Claude vai mentor) | ⏳ RUNBOOK B1 |
+| 3 | `03d` v3 (`mass_airdrop` đồng loạt, loại lô mua của bot) | Mentor: #52 (Claude vai mentor) | ✅ #54 |
 | 4 | `04a`, `04b`, `04c` | | ✅ Vòng 2; `04b` chạy lại ở B3 |
-| 4 | `04d_first_active` (v0.5, D1), `05q_age_def_compare` | | ⏳ RUNBOOK B4–B5 |
+| 4 | `04d_first_active` (v0.5, D1), `05q_age_def_compare` | | ✅ #54 (1.414 GB) |
 | 5 | `05_entity_labels`, `05c_infra_onchain`, `05q_*` | | ✅ 10.862 địa chỉ, `ntype_rule` |
-| 5 | `05a`, `set_n_neg.py`, `05b`, `05q_degree_match_pool`, `05q_first_listed_seeds`, `05q_label_maturity` | | ⏳ RUNBOOK B6–B9 (vòng 2: 2.530 dương, 253.000 không nhãn) |
-| 6 | `06a` (hub có trần, D2), `06b`, `06c` | Quy mô (quy tắc tự áp dụng ở RUNBOOK) | ⏳ RUNBOOK B10 (vòng 2: 2.635.498 node) |
-| 7 | `07a`–`07e`, `07g`, `07h` | | ⏳ RUNBOOK B11–B12 (vòng 2 đã chạy) |
-| 7f | Vòng 1 ✅ (#49), vòng 2 ✅ (#51), vòng 3 `07f_sample_r3` (D5) | Quy tắc đạt đăng ký trước → đóng băng ngưỡng | ⏳ RUNBOOK B13, rồi soát tay |
+| 5 | `05a`, `set_n_neg.py`, `05b`, `05q_degree_match_pool`, `05q_first_listed_seeds`, `05q_label_maturity` | | ✅ #54: 2.531 dương, 253.100 không nhãn |
+| 6 | `06a` (hub có trần, D2), `06b`, `06c` | Quy mô (quy tắc tự áp dụng ở RUNBOOK) | ✅ #54: 2.671.855 node |
+| 7 | `07a`–`07e`, `07g`, `07h` | | ✅ #54 |
+| 7f | Vòng 1 ✅ (#49), vòng 2 ✅ (#51), vòng 3 ✅ ĐẠT (#55) | Quy tắc đạt đăng ký trước → đóng băng ngưỡng | ✅ Đóng băng `qc/freeze_v1_hashes.txt` |
 | 8 | `08a` (v0.5), `08e`, `08b` | | ⏳ RUNBOOK C1–C2 |
 | 9 | `09a`–`09g`, scripts `09a`, `09b`, `10`, `09h` | Mentor: QC | ⏳ RUNBOOK C3–C16 |
 | QC | `qc_report.md`, `manifest.json` | Mentor | ⏳ Sau C16 |

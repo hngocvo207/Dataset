@@ -1,0 +1,34 @@
+{
+ "impersonation_token": {
+  "r3": "48/50",
+  "r2": "49/50",
+  "pooled_k": 97,
+  "pooled_n": 100,
+  "pooled_rate": 0.97,
+  "cp_lower95": 0.9148,
+  "pass": true,
+  "strict_r3_genuine_trades_as_wrong": "43/50"
+ },
+ "mass_airdrop": {
+  "top10": "40/40",
+  "tail": "77/80",
+  "tail_cp_lower95": 0.8943,
+  "weights_edges": {
+   "top10": 177699,
+   "tail": 2841442
+  },
+  "weighted_rate": 0.9647,
+  "verdicts": {
+   "dung": 117,
+   "sai": 1,
+   "mo_ho": 2
+  },
+  "pass": true
+ },
+ "basis_counts": {
+  "r2_token": 81,
+  "r3_manual": 65,
+  "r3_objective": 17,
+  "r3_same_token": 7
+ }
+}
