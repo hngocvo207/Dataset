@@ -11,7 +11,7 @@ params:
   EXCLUDE_TABLE: project-f616f6ea-ee60-4853-ab8.ethhg_shared.exclude_empty
   COHORT_START: "2022-01-01 00:00:00"   # = T0 - 12 tháng; chốt sau 02e (mentor)
   SEED_NEG_RATIO: 100
-  N_NEG: 253000                  # = SEED_NEG_RATIO × 2.530 seed dương (05a sau khi chạy lại 3a, 12/11/2026)
+  N_NEG: 253100             # = SEED_NEG_RATIO × 2531 seed dương (05a, set_n_neg.py)
   MIN_DEG: 1
   K_HOP: 2
   HUB_DEG: 5000

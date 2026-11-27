@@ -1,10 +1,13 @@
 [
  {
-  "seeds": 255530,
-  "pos_seeds": 2530,
-  "hub_seeds_not_expanded": 56,
-  "nodes_hop1": 854062,
-  "nodes_total": 2635498,
+  "seeds": 255631,
+  "pos_seeds": 2531,
+  "hub_seeds_pos": 10,
+  "hub_seeds_unlabeled": 46,
+  "hub_seed_cap": 1000,
+  "nodes_hop1": 872860,
+  "nodes_hop1_hub_sample_only": 18367,
+  "nodes_total": 2671855,
   "node_max": 3000000
  }
 ]

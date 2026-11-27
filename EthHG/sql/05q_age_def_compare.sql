@@ -18,7 +18,7 @@ WITH eoa AS (
     AND a.deg >= {MIN_DEG}
     AND a.address != '0x0000000000000000000000000000000000000000'
 ),
-cls AS (
+classed AS (
   SELECT e.*,
          CASE WHEN l.label_type = 'phish' THEN 'phish'
               WHEN l.address IS NULL AND el.address IS NULL THEN 'unlabeled'
@@ -42,7 +42,7 @@ SELECT cls,
        APPROX_QUANTILES(TIMESTAMP_DIFF(TIMESTAMP('{T1}'), fs_new, DAY), 4) AS age_days_q_new,
        APPROX_QUANTILES(IF(fs_new >= TIMESTAMP('{COHORT_START}'), TIMESTAMP_DIFF(TIMESTAMP('{T1}'), fs_new, DAY), NULL), 4)
          AS age_days_q_new_in_cohort
-FROM cls
+FROM classed
 WHERE cls IS NOT NULL
 GROUP BY cls
-ORDER BY cls;
+ORDER BY cls;  -- 27/11: CTE đổi tên cls → classed; trước đó "cls" trỏ vào cả dòng CTE (STRUCT), không phải cột

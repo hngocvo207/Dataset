@@ -1,0 +1,70 @@
+[
+ {
+  "cls": "phish",
+  "eoa": 2657,
+  "cohort_old": 2534,
+  "cohort_new": 2531,
+  "enter_cohort": 0,
+  "leave_cohort": 3,
+  "younger_under_new": 91,
+  "older_under_new": 4,
+  "old_first_is_token": 140,
+  "frac_old_first_is_token": 0.0527,
+  "frac_has_tx_out": 0.9721,
+  "age_days_q_old": [
+   7,
+   203,
+   288,
+   353,
+   2469
+  ],
+  "age_days_q_new": [
+   7,
+   203,
+   288,
+   353,
+   2469
+  ],
+  "age_days_q_new_in_cohort": [
+   7,
+   195,
+   278,
+   347,
+   729
+  ]
+ },
+ {
+  "cls": "unlabeled",
+  "eoa": 43478337,
+  "cohort_old": 34355385,
+  "cohort_new": 34413728,
+  "enter_cohort": 132854,
+  "leave_cohort": 74511,
+  "younger_under_new": 1405644,
+  "older_under_new": 104385,
+  "old_first_is_token": 6694159,
+  "frac_old_first_is_token": 0.154,
+  "frac_has_tx_out": 0.8702,
+  "age_days_q_old": [
+   0,
+   139,
+   278,
+   599,
+   3068
+  ],
+  "age_days_q_new": [
+   0,
+   140,
+   278,
+   604,
+   3068
+  ],
+  "age_days_q_new_in_cohort": [
+   0,
+   109,
+   218,
+   334,
+   729
+  ]
+ }
+]
