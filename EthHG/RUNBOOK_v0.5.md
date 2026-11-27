@@ -76,6 +76,13 @@ Sau đó tôi soát tay mẫu 7f vòng 3 (Etherscan web). Nếu bạn muốn t�
 - **Không đạt:** không chạy lại Bước 3–7. Lý do đó được đưa vào `CLEAN_KEEP_REASONS` (ví dụ `"'mass_airdrop'"`) trước giai đoạn C: cạnh vẫn giữ `junk_reason` để làm ablation, nhưng nằm trong `edges_clean`. Ghi vào phần giới hạn.
 - Sau 7f vòng 3: **đóng băng ngưỡng** (ghi hash `config_main.yaml` và `maps/` vào manifest).
 
+## Trạng thái (27/11/2026)
+
+- Giai đoạn A, B: **xong** (#54; giai đoạn B tính phí 4,33 TB).
+- 7f vòng 3: **ĐẠT** (#55). `CLEAN_KEEP_REASONS` giữ `''`. Ngưỡng đóng băng ở `qc/freeze_v1_hashes.txt`: **không sửa `config_main.yaml` và các file `maps/` đã có** trước khi xong giai đoạn C. Hai file `maps/method_groups.csv` và `maps/contract_clusters.csv` là file mới của giai đoạn C, không thuộc diện đóng băng này.
+- Kiểm tra nhanh trước C: `sha256sum -c <(grep -v '^#' qc/freeze_v1_hashes.txt)` phải in `OK` cho mọi dòng.
+- **Được phép chạy giai đoạn C.**
+
 ## Giai đoạn C — Bước 8 và 9 (≈ 0,9 TB)
 
 | # | File | GB ước tính | Ghi chú |
