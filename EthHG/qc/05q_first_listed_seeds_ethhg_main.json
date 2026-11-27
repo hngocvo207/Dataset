@@ -1,0 +1,38 @@
+[
+ {
+  "listed": "before_T0",
+  "pos_seeds": 317,
+  "min_listed": "2022-05-31",
+  "max_listed": "2022-12-31",
+  "first_seen_after_listed": 29,
+  "days_listed_to_first_window_edge": [
+   1,
+   26,
+   74,
+   125,
+   509
+  ]
+ },
+ {
+  "listed": "in_window",
+  "pos_seeds": 30,
+  "min_listed": "2023-01-01",
+  "max_listed": "2023-01-08",
+  "first_seen_after_listed": 0,
+  "days_listed_to_first_window_edge": [
+   -7,
+   -3,
+   -1,
+   0,
+   278
+  ]
+ },
+ {
+  "listed": "unknown",
+  "pos_seeds": 2184,
+  "min_listed": null,
+  "max_listed": null,
+  "first_seen_after_listed": 0,
+  "days_listed_to_first_window_edge": []
+ }
+]

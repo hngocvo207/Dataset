@@ -1,0 +1,192 @@
+[
+ {
+  "grain": "hist",
+  "dbin": 0,
+  "cells_with_pos": null,
+  "pos": 111,
+  "unl_in_pos_cells": 43470,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.00255
+ },
+ {
+  "grain": "hist",
+  "dbin": 1,
+  "cells_with_pos": null,
+  "pos": 336,
+  "unl_in_pos_cells": 86522,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.00387
+ },
+ {
+  "grain": "hist",
+  "dbin": 2,
+  "cells_with_pos": null,
+  "pos": 254,
+  "unl_in_pos_cells": 63480,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.00399
+ },
+ {
+  "grain": "hist",
+  "dbin": 3,
+  "cells_with_pos": null,
+  "pos": 271,
+  "unl_in_pos_cells": 28556,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.0094
+ },
+ {
+  "grain": "hist",
+  "dbin": 4,
+  "cells_with_pos": null,
+  "pos": 264,
+  "unl_in_pos_cells": 15121,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.01716
+ },
+ {
+  "grain": "hist",
+  "dbin": 5,
+  "cells_with_pos": null,
+  "pos": 292,
+  "unl_in_pos_cells": 7716,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.03646
+ },
+ {
+  "grain": "hist",
+  "dbin": 6,
+  "cells_with_pos": null,
+  "pos": 282,
+  "unl_in_pos_cells": 4086,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.06456
+ },
+ {
+  "grain": "hist",
+  "dbin": 7,
+  "cells_with_pos": null,
+  "pos": 303,
+  "unl_in_pos_cells": 2181,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.12198
+ },
+ {
+  "grain": "hist",
+  "dbin": 8,
+  "cells_with_pos": null,
+  "pos": 197,
+  "unl_in_pos_cells": 1085,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.15367
+ },
+ {
+  "grain": "hist",
+  "dbin": 9,
+  "cells_with_pos": null,
+  "pos": 132,
+  "unl_in_pos_cells": 510,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.20561
+ },
+ {
+  "grain": "hist",
+  "dbin": 10,
+  "cells_with_pos": null,
+  "pos": 59,
+  "unl_in_pos_cells": 219,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.21223
+ },
+ {
+  "grain": "hist",
+  "dbin": 11,
+  "cells_with_pos": null,
+  "pos": 16,
+  "unl_in_pos_cells": 85,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.15842
+ },
+ {
+  "grain": "hist",
+  "dbin": 12,
+  "cells_with_pos": null,
+  "pos": 10,
+  "unl_in_pos_cells": 48,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.17241
+ },
+ {
+  "grain": "hist",
+  "dbin": 13,
+  "cells_with_pos": null,
+  "pos": 3,
+  "unl_in_pos_cells": 13,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.1875
+ },
+ {
+  "grain": "hist",
+  "dbin": 14,
+  "cells_with_pos": null,
+  "pos": 0,
+  "unl_in_pos_cells": 5,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.0
+ },
+ {
+  "grain": "hist",
+  "dbin": 15,
+  "cells_with_pos": null,
+  "pos": 1,
+  "unl_in_pos_cells": 3,
+  "pos_with_5x": null,
+  "pos_with_1x": null,
+  "frac_pos_with_5x": 0.25
+ },
+ {
+  "grain": "month",
+  "dbin": null,
+  "cells_with_pos": 235,
+  "pos": 2531,
+  "unl_in_pos_cells": 232998,
+  "pos_with_5x": 2021,
+  "pos_with_1x": 2517,
+  "frac_pos_with_5x": 0.7985
+ },
+ {
+  "grain": "quarter",
+  "dbin": null,
+  "cells_with_pos": 92,
+  "pos": 2531,
+  "unl_in_pos_cells": 252383,
+  "pos_with_5x": 1998,
+  "pos_with_1x": 2527,
+  "frac_pos_with_5x": 0.7894
+ },
+ {
+  "grain": "quarter_bin2",
+  "dbin": null,
+  "cells_with_pos": 50,
+  "pos": 2531,
+  "unl_in_pos_cells": 252999,
+  "pos_with_5x": 2175,
+  "pos_with_1x": 2531,
+  "frac_pos_with_5x": 0.8593
+ }
+]

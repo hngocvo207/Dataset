@@ -2,17 +2,17 @@
  {
   "label_type": "phish",
   "source_group": "muldi_b4e",
-  "eoa_usable": 130,
+  "eoa_usable": 133,
   "eoa_usable_cohort": 34,
-  "eoa_legacy_dropped": 96,
+  "eoa_legacy_dropped": 99,
   "contract_dropped": 21,
   "excluded": 0
  },
  {
   "label_type": "phish",
   "source_group": "scamsniffer",
-  "eoa_usable": 2523,
-  "eoa_usable_cohort": 2496,
+  "eoa_usable": 2524,
+  "eoa_usable_cohort": 2497,
   "eoa_legacy_dropped": 27,
   "contract_dropped": 247,
   "excluded": 0
@@ -20,8 +20,8 @@
  {
   "label_type": "poisoning",
   "source_group": "poisoning",
-  "eoa_usable": 365043,
-  "eoa_usable_cohort": 365041,
+  "eoa_usable": 457368,
+  "eoa_usable_cohort": 457366,
   "eoa_legacy_dropped": 2,
   "contract_dropped": 9538,
   "excluded": 0
