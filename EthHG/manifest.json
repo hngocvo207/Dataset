@@ -2,8 +2,8 @@
  "name": "EthHG",
  "version": "v1",
  "window": "main",
- "generated_at": "2026-12-14T16:41:43+00:00",
- "git_parent_commit": "300bedae2a1888389e833eabda1c246abf2e3edd",
+ "generated_at": "2026-12-14T17:56:56+00:00",
+ "git_parent_commit": "b6a556a26e2aedc2b7d02d3b2e3d9b747cce01b8",
  "source": {
   "chain_data": "bigquery-public-data.crypto_ethereum",
   "project": "project-f616f6ea-ee60-4853-ab8",
@@ -179,6 +179,10 @@
    "files": 500,
    "bytes": 980563872
   },
+  "features": {
+   "files": 8,
+   "bytes": 1845663690
+  },
   "labels": {
    "files": 1,
    "bytes": 17868029
@@ -186,6 +190,10 @@
   "nodes": {
    "files": 12,
    "bytes": 282709165
+  },
+  "split": {
+   "files": 1,
+   "bytes": 12367871
   }
  },
  "bigquery_usage": {
