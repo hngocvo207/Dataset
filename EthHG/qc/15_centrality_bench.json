@@ -1,0 +1,150 @@
+{
+ "pos": {
+  "quantiles_10_25_50_75_90": [
+   19,
+   1710,
+   289662,
+   548174,
+   752787
+  ],
+  "pct_over_10k": 72.66666666666667,
+  "pct_over_100k": 66.0
+ },
+ "unlabeled": {
+  "quantiles_10_25_50_75_90": [
+   67,
+   3095,
+   43941,
+   200859,
+   376451
+  ],
+  "pct_over_10k": 66.0,
+  "pct_over_100k": 44.0
+ },
+ "median_case": {
+  "nodes": 289633,
+  "edges": 9963417,
+  "build_sec": 19.6,
+  "sec": 478.7,
+  "values": {
+   "katz_centrality": 0.0,
+   "betweenness_centrality": 8.56e-06,
+   "degree_centrality": 0.00012084,
+   "closeness_centrality": 0.43465227,
+   "clustering_coefficient": 0.05492424,
+   "eigenvector_centrality": 5.667e-05,
+   "in_degree_centrality": 7.596e-05,
+   "out_degree_centrality": 4.488e-05
+  }
+ },
+ "timing": [
+  {
+   "nodes": 2,
+   "edges": 1,
+   "sec": 0.0,
+   "katz": 0.70886794,
+   "eig": 0.0,
+   "bet": 0.0,
+   "clo": 1.0
+  },
+  {
+   "nodes": 4,
+   "edges": 5,
+   "sec": 0.0,
+   "katz": 0.49937152,
+   "eig": 0.38251403,
+   "bet": 0.0,
+   "clo": 0.5
+  },
+  {
+   "nodes": 10,
+   "edges": 10,
+   "sec": 0.0,
+   "katz": 0.31622934,
+   "eig": 0.33333296,
+   "bet": 0.0,
+   "clo": 0.2
+  },
+  {
+   "nodes": 23,
+   "edges": 26,
+   "sec": 0.0,
+   "katz": 0.20837912,
+   "eig": 0.19523209,
+   "bet": 0.00865801,
+   "clo": 0.1038961
+  },
+  {
+   "nodes": 46,
+   "edges": 102,
+   "sec": 0.0,
+   "katz": 0.15166528,
+   "eig": 0.07521579,
+   "bet": 0.01565657,
+   "clo": 0.35009107
+  },
+  {
+   "nodes": 110,
+   "edges": 186,
+   "sec": 0.0,
+   "katz": 0.09501421,
+   "eig": 0.04086159,
+   "bet": 0.0,
+   "clo": 0.02085071
+  },
+  {
+   "nodes": 391,
+   "edges": 2059,
+   "sec": 0.1,
+   "katz": 0.04891445,
+   "eig": 0.0,
+   "bet": 0.0,
+   "clo": 0.0
+  },
+  {
+   "nodes": 1319,
+   "edges": 2579,
+   "sec": 0.08,
+   "katz": 0.02683295,
+   "eig": 0.0,
+   "bet": 0.0,
+   "clo": 0.0
+  },
+  {
+   "nodes": 3008,
+   "edges": 15499,
+   "sec": 0.27,
+   "katz": 0.01714114,
+   "eig": 0.0,
+   "bet": 0.0,
+   "clo": 0.0
+  },
+  {
+   "nodes": 6256,
+   "edges": 11842,
+   "sec": 0.39,
+   "katz": 0.01230577,
+   "eig": 0.00376604,
+   "bet": 0.0,
+   "clo": 0.13437102
+  },
+  {
+   "nodes": 12353,
+   "edges": 32188,
+   "sec": 0.5,
+   "katz": 0.00887965,
+   "eig": 0.00068464,
+   "bet": 0.0,
+   "clo": 0.07374655
+  },
+  {
+   "nodes": 17792,
+   "edges": 36704,
+   "sec": 0.97,
+   "katz": 0.00781742,
+   "eig": 0.00016951,
+   "bet": 1.967e-05,
+   "clo": 0.34020376
+  }
+ ]
+}
