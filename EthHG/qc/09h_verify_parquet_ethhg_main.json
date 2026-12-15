@@ -1,0 +1,16 @@
+{
+ "nodes": 2671855,
+ "edges": 518955328,
+ "edges_clean": 513324872,
+ "edges_junk": 5630456,
+ "labels": 274722,
+ "match_bigquery": {
+  "nodes": true,
+  "edges": true,
+  "edges_clean": true
+ },
+ "dup_node_id": 0,
+ "edge_endpoint_not_in_nodes": 0,
+ "columns_missing_vs_feature_policy": [],
+ "ok": true
+}

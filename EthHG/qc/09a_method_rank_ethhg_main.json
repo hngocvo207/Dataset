@@ -1,0 +1,4002 @@
+[
+ {
+  "method_id": "0xa9059cbb",
+  "n": 34705626,
+  "rk": 1,
+  "share": 0.231743,
+  "cum_share": 0.231743,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3593564c",
+  "n": 18396579,
+  "rk": 2,
+  "share": 0.122841,
+  "cum_share": 0.354584,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x095ea7b3",
+  "n": 16127740,
+  "rk": 3,
+  "share": 0.107691,
+  "cum_share": 0.462275,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa22cb465",
+  "n": 5538001,
+  "rk": 4,
+  "share": 0.036979,
+  "cum_share": 0.499254,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb6f9de95",
+  "n": 5325507,
+  "rk": 5,
+  "share": 0.03556,
+  "cum_share": 0.534814,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x791ac947",
+  "n": 5053552,
+  "rk": 6,
+  "share": 0.033744,
+  "cum_share": 0.568559,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x23b872dd",
+  "n": 2079174,
+  "rk": 7,
+  "share": 0.013883,
+  "cum_share": 0.582442,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2e1a7d4d",
+  "n": 1802287,
+  "rk": 8,
+  "share": 0.012035,
+  "cum_share": 0.594477,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x64617461",
+  "n": 1779137,
+  "rk": 9,
+  "share": 0.01188,
+  "cum_share": 0.606357,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7ff36ab5",
+  "n": 1694396,
+  "rk": 10,
+  "share": 0.011314,
+  "cum_share": 0.617671,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd0e30db0",
+  "n": 1597751,
+  "rk": 11,
+  "share": 0.010669,
+  "cum_share": 0.62834,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfb0f3ee1",
+  "n": 1492780,
+  "rk": 12,
+  "share": 0.009968,
+  "cum_share": 0.638308,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa0712d68",
+  "n": 1448395,
+  "rk": 13,
+  "share": 0.009671,
+  "cum_share": 0.647979,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5ae401dc",
+  "n": 1377810,
+  "rk": 14,
+  "share": 0.0092,
+  "cum_share": 0.657179,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5f575529",
+  "n": 1360168,
+  "rk": 15,
+  "share": 0.009082,
+  "cum_share": 0.666262,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfb3bdb41",
+  "n": 1316617,
+  "rk": 16,
+  "share": 0.008792,
+  "cum_share": 0.675053,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00000000",
+  "n": 1294232,
+  "rk": 17,
+  "share": 0.008642,
+  "cum_share": 0.683695,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0162e2d0",
+  "n": 1039570,
+  "rk": 18,
+  "share": 0.006942,
+  "cum_share": 0.690637,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0502b1c5",
+  "n": 959571,
+  "rk": 19,
+  "share": 0.006407,
+  "cum_share": 0.697044,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9a1fc3a7",
+  "n": 747089,
+  "rk": 20,
+  "share": 0.004989,
+  "cum_share": 0.702033,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfd9f1e10",
+  "n": 715624,
+  "rk": 21,
+  "share": 0.004778,
+  "cum_share": 0.706811,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x12aa3caf",
+  "n": 698110,
+  "rk": 22,
+  "share": 0.004662,
+  "cum_share": 0.711473,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x24856bc3",
+  "n": 649978,
+  "rk": 23,
+  "share": 0.00434,
+  "cum_share": 0.715813,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb88d4fde",
+  "n": 609629,
+  "rk": 24,
+  "share": 0.004071,
+  "cum_share": 0.719884,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x70fef1da",
+  "n": 588476,
+  "rk": 25,
+  "share": 0.003929,
+  "cum_share": 0.723813,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc658695c",
+  "n": 573135,
+  "rk": 26,
+  "share": 0.003827,
+  "cum_share": 0.72764,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xac9650d8",
+  "n": 524368,
+  "rk": 27,
+  "share": 0.003501,
+  "cum_share": 0.731142,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfa2b068f",
+  "n": 523411,
+  "rk": 28,
+  "share": 0.003495,
+  "cum_share": 0.734637,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xefef39a1",
+  "n": 519192,
+  "rk": 29,
+  "share": 0.003467,
+  "cum_share": 0.738104,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x18cbafe5",
+  "n": 494657,
+  "rk": 30,
+  "share": 0.003303,
+  "cum_share": 0.741407,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf242432a",
+  "n": 486829,
+  "rk": 31,
+  "share": 0.003251,
+  "cum_share": 0.744657,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x42842e0e",
+  "n": 478927,
+  "rk": 32,
+  "share": 0.003198,
+  "cum_share": 0.747855,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x38ed1739",
+  "n": 467349,
+  "rk": 33,
+  "share": 0.003121,
+  "cum_share": 0.750976,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x87201b41",
+  "n": 445746,
+  "rk": 34,
+  "share": 0.002976,
+  "cum_share": 0.753953,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf2d12b12",
+  "n": 406071,
+  "rk": 35,
+  "share": 0.002711,
+  "cum_share": 0.756664,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1a1da075",
+  "n": 400931,
+  "rk": 36,
+  "share": 0.002677,
+  "cum_share": 0.759341,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x26c858a4",
+  "n": 399535,
+  "rk": 37,
+  "share": 0.002668,
+  "cum_share": 0.762009,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb3be57f8",
+  "n": 358423,
+  "rk": 38,
+  "share": 0.002393,
+  "cum_share": 0.764402,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x252f7b01",
+  "n": 349705,
+  "rk": 39,
+  "share": 0.002335,
+  "cum_share": 0.766737,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xce2e62ff",
+  "n": 337066,
+  "rk": 40,
+  "share": 0.002251,
+  "cum_share": 0.768988,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd9627aa4",
+  "n": 336308,
+  "rk": 41,
+  "share": 0.002246,
+  "cum_share": 0.771234,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe449022e",
+  "n": 336027,
+  "rk": 42,
+  "share": 0.002244,
+  "cum_share": 0.773478,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x19948479",
+  "n": 318402,
+  "rk": 43,
+  "share": 0.002126,
+  "cum_share": 0.775604,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe21fd0e9",
+  "n": 316819,
+  "rk": 44,
+  "share": 0.002116,
+  "cum_share": 0.777719,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xca350aa6",
+  "n": 309407,
+  "rk": 45,
+  "share": 0.002066,
+  "cum_share": 0.779785,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe7acab24",
+  "n": 304039,
+  "rk": 46,
+  "share": 0.00203,
+  "cum_share": 0.781815,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xed98a574",
+  "n": 283285,
+  "rk": 47,
+  "share": 0.001892,
+  "cum_share": 0.783707,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xeb672419",
+  "n": 258813,
+  "rk": 48,
+  "share": 0.001728,
+  "cum_share": 0.785435,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x32389b71",
+  "n": 249238,
+  "rk": 49,
+  "share": 0.001664,
+  "cum_share": 0.787099,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5c11d795",
+  "n": 245051,
+  "rk": 50,
+  "share": 0.001636,
+  "cum_share": 0.788736,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x49c36c07",
+  "n": 241734,
+  "rk": 51,
+  "share": 0.001614,
+  "cum_share": 0.79035,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1249c58b",
+  "n": 236437,
+  "rk": 52,
+  "share": 0.001579,
+  "cum_share": 0.791929,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8ee938a9",
+  "n": 235667,
+  "rk": 53,
+  "share": 0.001574,
+  "cum_share": 0.793502,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x66b210ac",
+  "n": 225757,
+  "rk": 54,
+  "share": 0.001507,
+  "cum_share": 0.79501,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9871efa4",
+  "n": 213872,
+  "rk": 55,
+  "share": 0.001428,
+  "cum_share": 0.796438,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5cf54026",
+  "n": 213753,
+  "rk": 56,
+  "share": 0.001427,
+  "cum_share": 0.797865,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0d1d7ae5",
+  "n": 208292,
+  "rk": 57,
+  "share": 0.001391,
+  "cum_share": 0.799256,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4e71d92d",
+  "n": 206942,
+  "rk": 58,
+  "share": 0.001382,
+  "cum_share": 0.800638,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2db11544",
+  "n": 202895,
+  "rk": 59,
+  "share": 0.001355,
+  "cum_share": 0.801993,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe9e05c42",
+  "n": 200700,
+  "rk": 60,
+  "share": 0.00134,
+  "cum_share": 0.803333,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x736da5ad",
+  "n": 193901,
+  "rk": 61,
+  "share": 0.001295,
+  "cum_share": 0.804628,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0938b20b",
+  "n": 183811,
+  "rk": 62,
+  "share": 0.001227,
+  "cum_share": 0.805855,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8af033fb",
+  "n": 181949,
+  "rk": 63,
+  "share": 0.001215,
+  "cum_share": 0.80707,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x13d79a0b",
+  "n": 176371,
+  "rk": 64,
+  "share": 0.001178,
+  "cum_share": 0.808248,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8803dbee",
+  "n": 167517,
+  "rk": 65,
+  "share": 0.001119,
+  "cum_share": 0.809366,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x574da717",
+  "n": 166814,
+  "rk": 66,
+  "share": 0.001114,
+  "cum_share": 0.81048,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7822d813",
+  "n": 165868,
+  "rk": 67,
+  "share": 0.001108,
+  "cum_share": 0.811588,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4a21a2df",
+  "n": 163878,
+  "rk": 68,
+  "share": 0.001094,
+  "cum_share": 0.812682,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x70bce2d6",
+  "n": 162777,
+  "rk": 69,
+  "share": 0.001087,
+  "cum_share": 0.813769,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x161ac21f",
+  "n": 152535,
+  "rk": 70,
+  "share": 0.001019,
+  "cum_share": 0.814787,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x55944a42",
+  "n": 151166,
+  "rk": 71,
+  "share": 0.001009,
+  "cum_share": 0.815797,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe2bbb158",
+  "n": 147343,
+  "rk": 72,
+  "share": 0.000984,
+  "cum_share": 0.816781,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xda815cb5",
+  "n": 146351,
+  "rk": 73,
+  "share": 0.000977,
+  "cum_share": 0.817758,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfa558b71",
+  "n": 144984,
+  "rk": 74,
+  "share": 0.000968,
+  "cum_share": 0.818726,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7c025200",
+  "n": 141522,
+  "rk": 75,
+  "share": 0.000945,
+  "cum_share": 0.819671,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf14fcbc8",
+  "n": 136885,
+  "rk": 76,
+  "share": 0.000914,
+  "cum_share": 0.820585,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe263967e",
+  "n": 136341,
+  "rk": 77,
+  "share": 0.00091,
+  "cum_share": 0.821495,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x84bb1e42",
+  "n": 133848,
+  "rk": 78,
+  "share": 0.000894,
+  "cum_share": 0.822389,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x27d175fa",
+  "n": 132588,
+  "rk": 79,
+  "share": 0.000885,
+  "cum_share": 0.823275,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5e05b33c",
+  "n": 132369,
+  "rk": 80,
+  "share": 0.000884,
+  "cum_share": 0.824158,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0965d04b",
+  "n": 128458,
+  "rk": 81,
+  "share": 0.000858,
+  "cum_share": 0.825016,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x439370b1",
+  "n": 126483,
+  "rk": 82,
+  "share": 0.000845,
+  "cum_share": 0.825861,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd85d3d27",
+  "n": 119796,
+  "rk": 83,
+  "share": 0.0008,
+  "cum_share": 0.826661,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb3a34c4c",
+  "n": 119286,
+  "rk": 84,
+  "share": 0.000797,
+  "cum_share": 0.827457,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9a2b8115",
+  "n": 115646,
+  "rk": 85,
+  "share": 0.000772,
+  "cum_share": 0.828229,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x414bf389",
+  "n": 113694,
+  "rk": 86,
+  "share": 0.000759,
+  "cum_share": 0.828989,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x44b8be68",
+  "n": 113607,
+  "rk": 87,
+  "share": 0.000759,
+  "cum_share": 0.829747,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc10bea5c",
+  "n": 113189,
+  "rk": 88,
+  "share": 0.000756,
+  "cum_share": 0.830503,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb6b55f25",
+  "n": 111599,
+  "rk": 89,
+  "share": 0.000745,
+  "cum_share": 0.831248,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x357a150b",
+  "n": 108508,
+  "rk": 90,
+  "share": 0.000725,
+  "cum_share": 0.831973,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x27b19eee",
+  "n": 107870,
+  "rk": 91,
+  "share": 0.00072,
+  "cum_share": 0.832693,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb089fef4",
+  "n": 104693,
+  "rk": 92,
+  "share": 0.000699,
+  "cum_share": 0.833392,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6ecd2306",
+  "n": 104631,
+  "rk": 93,
+  "share": 0.000699,
+  "cum_share": 0.834091,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5b34b966",
+  "n": 103317,
+  "rk": 94,
+  "share": 0.00069,
+  "cum_share": 0.834781,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xdb980f4f",
+  "n": 103028,
+  "rk": 95,
+  "share": 0.000688,
+  "cum_share": 0.835469,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb510391f",
+  "n": 102685,
+  "rk": 96,
+  "share": 0.000686,
+  "cum_share": 0.836154,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4300a4e6",
+  "n": 102278,
+  "rk": 97,
+  "share": 0.000683,
+  "cum_share": 0.836837,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3d13f874",
+  "n": 102208,
+  "rk": 98,
+  "share": 0.000682,
+  "cum_share": 0.83752,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xcba9bc66",
+  "n": 101601,
+  "rk": 99,
+  "share": 0.000678,
+  "cum_share": 0.838198,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x23685496",
+  "n": 101547,
+  "rk": 100,
+  "share": 0.000678,
+  "cum_share": 0.838876,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5b70ea9f",
+  "n": 100954,
+  "rk": 101,
+  "share": 0.000674,
+  "cum_share": 0.83955,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2e95b6c8",
+  "n": 100165,
+  "rk": 102,
+  "share": 0.000669,
+  "cum_share": 0.840219,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0b86a4c1",
+  "n": 99275,
+  "rk": 103,
+  "share": 0.000663,
+  "cum_share": 0.840882,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2d2da806",
+  "n": 97632,
+  "rk": 104,
+  "share": 0.000652,
+  "cum_share": 0.841534,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf3fef3a3",
+  "n": 95543,
+  "rk": 105,
+  "share": 0.000638,
+  "cum_share": 0.842172,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2e7a21ce",
+  "n": 92047,
+  "rk": 106,
+  "share": 0.000615,
+  "cum_share": 0.842787,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb80c2f09",
+  "n": 89696,
+  "rk": 107,
+  "share": 0.000599,
+  "cum_share": 0.843385,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x76f892b7",
+  "n": 86529,
+  "rk": 108,
+  "share": 0.000578,
+  "cum_share": 0.843963,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x41af3763",
+  "n": 85397,
+  "rk": 109,
+  "share": 0.00057,
+  "cum_share": 0.844534,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2955a21d",
+  "n": 84158,
+  "rk": 110,
+  "share": 0.000562,
+  "cum_share": 0.845095,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2646478b",
+  "n": 83770,
+  "rk": 111,
+  "share": 0.000559,
+  "cum_share": 0.845655,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xceb5748e",
+  "n": 82804,
+  "rk": 112,
+  "share": 0.000553,
+  "cum_share": 0.846208,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x96aa7368",
+  "n": 77891,
+  "rk": 113,
+  "share": 0.00052,
+  "cum_share": 0.846728,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xca8bd1f9",
+  "n": 77405,
+  "rk": 114,
+  "share": 0.000517,
+  "cum_share": 0.847245,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3598d8ab",
+  "n": 74288,
+  "rk": 115,
+  "share": 0.000496,
+  "cum_share": 0.847741,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe94d4d93",
+  "n": 74285,
+  "rk": 116,
+  "share": 0.000496,
+  "cum_share": 0.848237,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0d5f0e3b",
+  "n": 73843,
+  "rk": 117,
+  "share": 0.000493,
+  "cum_share": 0.84873,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xbba64976",
+  "n": 73658,
+  "rk": 118,
+  "share": 0.000492,
+  "cum_share": 0.849222,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x26092b83",
+  "n": 73421,
+  "rk": 119,
+  "share": 0.00049,
+  "cum_share": 0.849712,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x75713a08",
+  "n": 72733,
+  "rk": 120,
+  "share": 0.000486,
+  "cum_share": 0.850198,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc9dad696",
+  "n": 71997,
+  "rk": 121,
+  "share": 0.000481,
+  "cum_share": 0.850678,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x619a309f",
+  "n": 71062,
+  "rk": 122,
+  "share": 0.000475,
+  "cum_share": 0.851153,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2d9a56f6",
+  "n": 70820,
+  "rk": 123,
+  "share": 0.000473,
+  "cum_share": 0.851626,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x60b0b0f0",
+  "n": 70171,
+  "rk": 124,
+  "share": 0.000469,
+  "cum_share": 0.852094,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x89a153cc",
+  "n": 68661,
+  "rk": 125,
+  "share": 0.000458,
+  "cum_share": 0.852553,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf7a16963",
+  "n": 68092,
+  "rk": 126,
+  "share": 0.000455,
+  "cum_share": 0.853008,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6ac56d4e",
+  "n": 68014,
+  "rk": 127,
+  "share": 0.000454,
+  "cum_share": 0.853462,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf4acd740",
+  "n": 67909,
+  "rk": 128,
+  "share": 0.000453,
+  "cum_share": 0.853915,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7034d120",
+  "n": 67898,
+  "rk": 129,
+  "share": 0.000453,
+  "cum_share": 0.854368,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6af479b2",
+  "n": 67893,
+  "rk": 130,
+  "share": 0.000453,
+  "cum_share": 0.854822,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf305d719",
+  "n": 67174,
+  "rk": 131,
+  "share": 0.000449,
+  "cum_share": 0.85527,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4ded60db",
+  "n": 66398,
+  "rk": 132,
+  "share": 0.000443,
+  "cum_share": 0.855714,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb1a1a882",
+  "n": 66189,
+  "rk": 133,
+  "share": 0.000442,
+  "cum_share": 0.856156,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3ddf078f",
+  "n": 66150,
+  "rk": 134,
+  "share": 0.000442,
+  "cum_share": 0.856597,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xba41b0c6",
+  "n": 65547,
+  "rk": 135,
+  "share": 0.000438,
+  "cum_share": 0.857035,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa694fc3a",
+  "n": 65506,
+  "rk": 136,
+  "share": 0.000437,
+  "cum_share": 0.857473,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6a627842",
+  "n": 65331,
+  "rk": 137,
+  "share": 0.000436,
+  "cum_share": 0.857909,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x09ba153d",
+  "n": 64376,
+  "rk": 138,
+  "share": 0.00043,
+  "cum_share": 0.858339,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x415565b0",
+  "n": 64367,
+  "rk": 139,
+  "share": 0.00043,
+  "cum_share": 0.858768,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6a761202",
+  "n": 63258,
+  "rk": 140,
+  "share": 0.000422,
+  "cum_share": 0.859191,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xab7e8cba",
+  "n": 62239,
+  "rk": 141,
+  "share": 0.000416,
+  "cum_share": 0.859606,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x08bbb824",
+  "n": 61884,
+  "rk": 142,
+  "share": 0.000413,
+  "cum_share": 0.86002,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x381b4682",
+  "n": 61817,
+  "rk": 143,
+  "share": 0.000413,
+  "cum_share": 0.860432,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x441a3e70",
+  "n": 61573,
+  "rk": 144,
+  "share": 0.000411,
+  "cum_share": 0.860844,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0dc4bdae",
+  "n": 61073,
+  "rk": 145,
+  "share": 0.000408,
+  "cum_share": 0.861251,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x472b43f3",
+  "n": 60288,
+  "rk": 146,
+  "share": 0.000403,
+  "cum_share": 0.861654,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3ce33bff",
+  "n": 59974,
+  "rk": 147,
+  "share": 0.0004,
+  "cum_share": 0.862054,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3111c54f",
+  "n": 59938,
+  "rk": 148,
+  "share": 0.0004,
+  "cum_share": 0.862455,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x42966c68",
+  "n": 59411,
+  "rk": 149,
+  "share": 0.000397,
+  "cum_share": 0.862851,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3f62192e",
+  "n": 59217,
+  "rk": 150,
+  "share": 0.000395,
+  "cum_share": 0.863247,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00f714ce",
+  "n": 58103,
+  "rk": 151,
+  "share": 0.000388,
+  "cum_share": 0.863635,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3cd18ca0",
+  "n": 58031,
+  "rk": 152,
+  "share": 0.000387,
+  "cum_share": 0.864022,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd2cab056",
+  "n": 57908,
+  "rk": 153,
+  "share": 0.000387,
+  "cum_share": 0.864409,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb77a147b",
+  "n": 57110,
+  "rk": 154,
+  "share": 0.000381,
+  "cum_share": 0.86479,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x06bb5402",
+  "n": 56935,
+  "rk": 155,
+  "share": 0.00038,
+  "cum_share": 0.86517,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x23caab49",
+  "n": 55956,
+  "rk": 156,
+  "share": 0.000374,
+  "cum_share": 0.865544,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9f3ce55a",
+  "n": 55830,
+  "rk": 157,
+  "share": 0.000373,
+  "cum_share": 0.865917,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x987fa5e1",
+  "n": 55271,
+  "rk": 158,
+  "share": 0.000369,
+  "cum_share": 0.866286,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xefd0cbf9",
+  "n": 55050,
+  "rk": 159,
+  "share": 0.000368,
+  "cum_share": 0.866654,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x74694a2b",
+  "n": 53575,
+  "rk": 160,
+  "share": 0.000358,
+  "cum_share": 0.867011,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x049639fb",
+  "n": 52424,
+  "rk": 161,
+  "share": 0.00035,
+  "cum_share": 0.867361,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3f8fc233",
+  "n": 51941,
+  "rk": 162,
+  "share": 0.000347,
+  "cum_share": 0.867708,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x54e3f31b",
+  "n": 51093,
+  "rk": 163,
+  "share": 0.000341,
+  "cum_share": 0.868049,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x97474f13",
+  "n": 50602,
+  "rk": 164,
+  "share": 0.000338,
+  "cum_share": 0.868387,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x803ba26d",
+  "n": 50299,
+  "rk": 165,
+  "share": 0.000336,
+  "cum_share": 0.868723,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x21938f75",
+  "n": 50176,
+  "rk": 166,
+  "share": 0.000335,
+  "cum_share": 0.869058,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf6326fb3",
+  "n": 49751,
+  "rk": 167,
+  "share": 0.000332,
+  "cum_share": 0.86939,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3a127029",
+  "n": 49518,
+  "rk": 168,
+  "share": 0.000331,
+  "cum_share": 0.869721,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3805550f",
+  "n": 48673,
+  "rk": 169,
+  "share": 0.000325,
+  "cum_share": 0.870046,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd782d491",
+  "n": 47941,
+  "rk": 170,
+  "share": 0.00032,
+  "cum_share": 0.870366,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xbc80f1a8",
+  "n": 47693,
+  "rk": 171,
+  "share": 0.000318,
+  "cum_share": 0.870685,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xda218207",
+  "n": 47687,
+  "rk": 172,
+  "share": 0.000318,
+  "cum_share": 0.871003,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc47f0027",
+  "n": 46829,
+  "rk": 173,
+  "share": 0.000313,
+  "cum_share": 0.871316,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3925c3c3",
+  "n": 46728,
+  "rk": 174,
+  "share": 0.000312,
+  "cum_share": 0.871628,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x263fd4a1",
+  "n": 46726,
+  "rk": 175,
+  "share": 0.000312,
+  "cum_share": 0.87194,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xad58bdd1",
+  "n": 46541,
+  "rk": 176,
+  "share": 0.000311,
+  "cum_share": 0.87225,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x40c10f19",
+  "n": 46256,
+  "rk": 177,
+  "share": 0.000309,
+  "cum_share": 0.872559,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfd08ed6e",
+  "n": 46164,
+  "rk": 178,
+  "share": 0.000308,
+  "cum_share": 0.872868,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2ad33c59",
+  "n": 46140,
+  "rk": 179,
+  "share": 0.000308,
+  "cum_share": 0.873176,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0644cefa",
+  "n": 45669,
+  "rk": 180,
+  "share": 0.000305,
+  "cum_share": 0.873481,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3ccfd60b",
+  "n": 45595,
+  "rk": 181,
+  "share": 0.000304,
+  "cum_share": 0.873785,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00020d80",
+  "n": 45371,
+  "rk": 182,
+  "share": 0.000303,
+  "cum_share": 0.874088,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x449b2cf6",
+  "n": 45006,
+  "rk": 183,
+  "share": 0.000301,
+  "cum_share": 0.874389,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x20a325d0",
+  "n": 44761,
+  "rk": 184,
+  "share": 0.000299,
+  "cum_share": 0.874687,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc3a086d0",
+  "n": 44548,
+  "rk": 185,
+  "share": 0.000297,
+  "cum_share": 0.874985,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6be550a8",
+  "n": 44392,
+  "rk": 186,
+  "share": 0.000296,
+  "cum_share": 0.875281,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc18a84bc",
+  "n": 44299,
+  "rk": 187,
+  "share": 0.000296,
+  "cum_share": 0.875577,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9013ffa2",
+  "n": 44145,
+  "rk": 188,
+  "share": 0.000295,
+  "cum_share": 0.875872,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x08dc9f42",
+  "n": 43957,
+  "rk": 189,
+  "share": 0.000294,
+  "cum_share": 0.876165,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0fbf0a93",
+  "n": 43140,
+  "rk": 190,
+  "share": 0.000288,
+  "cum_share": 0.876454,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x98a6e993",
+  "n": 42324,
+  "rk": 191,
+  "share": 0.000283,
+  "cum_share": 0.876736,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x521da65d",
+  "n": 42098,
+  "rk": 192,
+  "share": 0.000281,
+  "cum_share": 0.877017,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00640061",
+  "n": 41999,
+  "rk": 193,
+  "share": 0.00028,
+  "cum_share": 0.877298,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x88a7765b",
+  "n": 41848,
+  "rk": 194,
+  "share": 0.000279,
+  "cum_share": 0.877577,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe63d38ed",
+  "n": 41838,
+  "rk": 195,
+  "share": 0.000279,
+  "cum_share": 0.877856,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8600c0fe",
+  "n": 41667,
+  "rk": 196,
+  "share": 0.000278,
+  "cum_share": 0.878135,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc17d5959",
+  "n": 41047,
+  "rk": 197,
+  "share": 0.000274,
+  "cum_share": 0.878409,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9dcaafb4",
+  "n": 40434,
+  "rk": 198,
+  "share": 0.00027,
+  "cum_share": 0.878679,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9a2ac6d5",
+  "n": 40239,
+  "rk": 199,
+  "share": 0.000269,
+  "cum_share": 0.878947,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1114cd2a",
+  "n": 40236,
+  "rk": 200,
+  "share": 0.000269,
+  "cum_share": 0.879216,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7649b957",
+  "n": 40174,
+  "rk": 201,
+  "share": 0.000268,
+  "cum_share": 0.879484,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe3dec8fb",
+  "n": 40042,
+  "rk": 202,
+  "share": 0.000267,
+  "cum_share": 0.879752,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7ebbc073",
+  "n": 39751,
+  "rk": 203,
+  "share": 0.000265,
+  "cum_share": 0.880017,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xacf1a841",
+  "n": 39741,
+  "rk": 204,
+  "share": 0.000265,
+  "cum_share": 0.880283,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8fe965b3",
+  "n": 39664,
+  "rk": 205,
+  "share": 0.000265,
+  "cum_share": 0.880547,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x90fec7e7",
+  "n": 39631,
+  "rk": 206,
+  "share": 0.000265,
+  "cum_share": 0.880812,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf812b9a4",
+  "n": 39016,
+  "rk": 207,
+  "share": 0.000261,
+  "cum_share": 0.881073,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00000001",
+  "n": 38752,
+  "rk": 208,
+  "share": 0.000259,
+  "cum_share": 0.881331,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7b0472f0",
+  "n": 38322,
+  "rk": 209,
+  "share": 0.000256,
+  "cum_share": 0.881587,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2228f3a4",
+  "n": 38122,
+  "rk": 210,
+  "share": 0.000255,
+  "cum_share": 0.881842,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5173ffaa",
+  "n": 37774,
+  "rk": 211,
+  "share": 0.000252,
+  "cum_share": 0.882094,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x322bba21",
+  "n": 37692,
+  "rk": 212,
+  "share": 0.000252,
+  "cum_share": 0.882346,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb6aff8c1",
+  "n": 37633,
+  "rk": 213,
+  "share": 0.000251,
+  "cum_share": 0.882597,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x244a7353",
+  "n": 37533,
+  "rk": 214,
+  "share": 0.000251,
+  "cum_share": 0.882848,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf78dc253",
+  "n": 37248,
+  "rk": 215,
+  "share": 0.000249,
+  "cum_share": 0.883096,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa1fe0362",
+  "n": 37188,
+  "rk": 216,
+  "share": 0.000248,
+  "cum_share": 0.883345,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4faa8a26",
+  "n": 36104,
+  "rk": 217,
+  "share": 0.000241,
+  "cum_share": 0.883586,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9db4f7aa",
+  "n": 36045,
+  "rk": 218,
+  "share": 0.000241,
+  "cum_share": 0.883826,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x760f2a0b",
+  "n": 35396,
+  "rk": 219,
+  "share": 0.000236,
+  "cum_share": 0.884063,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe6930a22",
+  "n": 35358,
+  "rk": 220,
+  "share": 0.000236,
+  "cum_share": 0.884299,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xefb6b11f",
+  "n": 35029,
+  "rk": 221,
+  "share": 0.000234,
+  "cum_share": 0.884533,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xcd586579",
+  "n": 35015,
+  "rk": 222,
+  "share": 0.000234,
+  "cum_share": 0.884767,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7ba0e2e7",
+  "n": 34798,
+  "rk": 223,
+  "share": 0.000232,
+  "cum_share": 0.884999,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8279e760",
+  "n": 34486,
+  "rk": 224,
+  "share": 0.00023,
+  "cum_share": 0.885229,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xdfd1fb7a",
+  "n": 34437,
+  "rk": 225,
+  "share": 0.00023,
+  "cum_share": 0.885459,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xde05e6a0",
+  "n": 34180,
+  "rk": 226,
+  "share": 0.000228,
+  "cum_share": 0.885687,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xdeace8f5",
+  "n": 34154,
+  "rk": 227,
+  "share": 0.000228,
+  "cum_share": 0.885915,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x379607f5",
+  "n": 34051,
+  "rk": 228,
+  "share": 0.000227,
+  "cum_share": 0.886143,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7ff48afb",
+  "n": 33975,
+  "rk": 229,
+  "share": 0.000227,
+  "cum_share": 0.88637,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa94e78ef",
+  "n": 33378,
+  "rk": 230,
+  "share": 0.000223,
+  "cum_share": 0.886593,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5b1f763f",
+  "n": 33305,
+  "rk": 231,
+  "share": 0.000222,
+  "cum_share": 0.886815,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x88316456",
+  "n": 33284,
+  "rk": 232,
+  "share": 0.000222,
+  "cum_share": 0.887037,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xae0b51df",
+  "n": 33032,
+  "rk": 233,
+  "share": 0.000221,
+  "cum_share": 0.887258,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1509af71",
+  "n": 32929,
+  "rk": 234,
+  "share": 0.00022,
+  "cum_share": 0.887478,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6ba4c138",
+  "n": 32781,
+  "rk": 235,
+  "share": 0.000219,
+  "cum_share": 0.887697,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf52cbf0e",
+  "n": 32701,
+  "rk": 236,
+  "share": 0.000218,
+  "cum_share": 0.887915,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x04e45aaf",
+  "n": 32635,
+  "rk": 237,
+  "share": 0.000218,
+  "cum_share": 0.888133,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00020000",
+  "n": 32509,
+  "rk": 238,
+  "share": 0.000217,
+  "cum_share": 0.88835,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x731133e9",
+  "n": 32432,
+  "rk": 239,
+  "share": 0.000217,
+  "cum_share": 0.888566,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe6d37b88",
+  "n": 32362,
+  "rk": 240,
+  "share": 0.000216,
+  "cum_share": 0.888783,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2eb2c2d6",
+  "n": 32347,
+  "rk": 241,
+  "share": 0.000216,
+  "cum_share": 0.888999,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd2ce7d65",
+  "n": 32193,
+  "rk": 242,
+  "share": 0.000215,
+  "cum_share": 0.889214,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x69328dec",
+  "n": 32069,
+  "rk": 243,
+  "share": 0.000214,
+  "cum_share": 0.889428,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3c97298c",
+  "n": 32025,
+  "rk": 244,
+  "share": 0.000214,
+  "cum_share": 0.889641,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x39509351",
+  "n": 31553,
+  "rk": 245,
+  "share": 0.000211,
+  "cum_share": 0.889852,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa8174404",
+  "n": 31446,
+  "rk": 246,
+  "share": 0.00021,
+  "cum_share": 0.890062,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x38bcdfc0",
+  "n": 31294,
+  "rk": 247,
+  "share": 0.000209,
+  "cum_share": 0.890271,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00aeef8a",
+  "n": 31215,
+  "rk": 248,
+  "share": 0.000208,
+  "cum_share": 0.89048,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa71bbebe",
+  "n": 30950,
+  "rk": 249,
+  "share": 0.000207,
+  "cum_share": 0.890686,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa1903eab",
+  "n": 30836,
+  "rk": 250,
+  "share": 0.000206,
+  "cum_share": 0.890892,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x16b01148",
+  "n": 30442,
+  "rk": 251,
+  "share": 0.000203,
+  "cum_share": 0.891095,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8b886bf2",
+  "n": 30403,
+  "rk": 252,
+  "share": 0.000203,
+  "cum_share": 0.891298,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x525b6ba0",
+  "n": 30350,
+  "rk": 253,
+  "share": 0.000203,
+  "cum_share": 0.891501,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfaa25213",
+  "n": 30223,
+  "rk": 254,
+  "share": 0.000202,
+  "cum_share": 0.891703,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xded9382a",
+  "n": 30129,
+  "rk": 255,
+  "share": 0.000201,
+  "cum_share": 0.891904,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4658ad62",
+  "n": 29720,
+  "rk": 256,
+  "share": 0.000198,
+  "cum_share": 0.892103,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2e2d726c",
+  "n": 29579,
+  "rk": 257,
+  "share": 0.000198,
+  "cum_share": 0.8923,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x65746801",
+  "n": 29579,
+  "rk": 258,
+  "share": 0.000198,
+  "cum_share": 0.892498,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2e17de78",
+  "n": 29155,
+  "rk": 259,
+  "share": 0.000195,
+  "cum_share": 0.892692,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x46e44847",
+  "n": 29077,
+  "rk": 260,
+  "share": 0.000194,
+  "cum_share": 0.892886,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x56efe98c",
+  "n": 29041,
+  "rk": 261,
+  "share": 0.000194,
+  "cum_share": 0.89308,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc032dc30",
+  "n": 29028,
+  "rk": 262,
+  "share": 0.000194,
+  "cum_share": 0.893274,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa415bcad",
+  "n": 29026,
+  "rk": 263,
+  "share": 0.000194,
+  "cum_share": 0.893468,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x05710966",
+  "n": 28901,
+  "rk": 264,
+  "share": 0.000193,
+  "cum_share": 0.893661,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4a25d94a",
+  "n": 28411,
+  "rk": 265,
+  "share": 0.00019,
+  "cum_share": 0.893851,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfb9d09c8",
+  "n": 28119,
+  "rk": 266,
+  "share": 0.000188,
+  "cum_share": 0.894038,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xeb14f53e",
+  "n": 28014,
+  "rk": 267,
+  "share": 0.000187,
+  "cum_share": 0.894225,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x90411a32",
+  "n": 27962,
+  "rk": 268,
+  "share": 0.000187,
+  "cum_share": 0.894412,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe7a050aa",
+  "n": 27958,
+  "rk": 269,
+  "share": 0.000187,
+  "cum_share": 0.894599,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5c19a95c",
+  "n": 27882,
+  "rk": 270,
+  "share": 0.000186,
+  "cum_share": 0.894785,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc87df1c2",
+  "n": 27679,
+  "rk": 271,
+  "share": 0.000185,
+  "cum_share": 0.89497,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xadc4f2bf",
+  "n": 27668,
+  "rk": 272,
+  "share": 0.000185,
+  "cum_share": 0.895155,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x73e888fd",
+  "n": 27408,
+  "rk": 273,
+  "share": 0.000183,
+  "cum_share": 0.895338,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x85b2566a",
+  "n": 27195,
+  "rk": 274,
+  "share": 0.000182,
+  "cum_share": 0.895519,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00020c80",
+  "n": 27072,
+  "rk": 275,
+  "share": 0.000181,
+  "cum_share": 0.8957,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8322c8fa",
+  "n": 27030,
+  "rk": 276,
+  "share": 0.00018,
+  "cum_share": 0.89588,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xde442602",
+  "n": 26991,
+  "rk": 277,
+  "share": 0.00018,
+  "cum_share": 0.896061,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe47d166c",
+  "n": 26826,
+  "rk": 278,
+  "share": 0.000179,
+  "cum_share": 0.89624,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xcaa5c23f",
+  "n": 26792,
+  "rk": 279,
+  "share": 0.000179,
+  "cum_share": 0.896419,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc04b8d59",
+  "n": 25901,
+  "rk": 280,
+  "share": 0.000173,
+  "cum_share": 0.896592,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0508941e",
+  "n": 25849,
+  "rk": 281,
+  "share": 0.000173,
+  "cum_share": 0.896764,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6b1a2b7f",
+  "n": 25821,
+  "rk": 282,
+  "share": 0.000172,
+  "cum_share": 0.896937,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x741143fb",
+  "n": 25751,
+  "rk": 283,
+  "share": 0.000172,
+  "cum_share": 0.897109,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2b218022",
+  "n": 25709,
+  "rk": 284,
+  "share": 0.000172,
+  "cum_share": 0.89728,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7aa54b68",
+  "n": 25573,
+  "rk": 285,
+  "share": 0.000171,
+  "cum_share": 0.897451,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x52bbbe29",
+  "n": 25458,
+  "rk": 286,
+  "share": 0.00017,
+  "cum_share": 0.897621,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe343fe12",
+  "n": 25259,
+  "rk": 287,
+  "share": 0.000169,
+  "cum_share": 0.89779,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x020965d0",
+  "n": 25152,
+  "rk": 288,
+  "share": 0.000168,
+  "cum_share": 0.897958,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00000002",
+  "n": 25091,
+  "rk": 289,
+  "share": 0.000168,
+  "cum_share": 0.898125,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9fbf10fc",
+  "n": 24825,
+  "rk": 290,
+  "share": 0.000166,
+  "cum_share": 0.898291,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb6b4af05",
+  "n": 24630,
+  "rk": 291,
+  "share": 0.000164,
+  "cum_share": 0.898455,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1b738b32",
+  "n": 24418,
+  "rk": 292,
+  "share": 0.000163,
+  "cum_share": 0.898619,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7b227022",
+  "n": 24013,
+  "rk": 293,
+  "share": 0.00016,
+  "cum_share": 0.898779,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3d18b912",
+  "n": 23893,
+  "rk": 294,
+  "share": 0.00016,
+  "cum_share": 0.898938,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe0347e4f",
+  "n": 23736,
+  "rk": 295,
+  "share": 0.000158,
+  "cum_share": 0.899097,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc6878519",
+  "n": 23569,
+  "rk": 296,
+  "share": 0.000157,
+  "cum_share": 0.899254,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3536d204",
+  "n": 23393,
+  "rk": 297,
+  "share": 0.000156,
+  "cum_share": 0.89941,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5b6baa0d",
+  "n": 23378,
+  "rk": 298,
+  "share": 0.000156,
+  "cum_share": 0.899567,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa32fe0a1",
+  "n": 23370,
+  "rk": 299,
+  "share": 0.000156,
+  "cum_share": 0.899723,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7d780d82",
+  "n": 23327,
+  "rk": 300,
+  "share": 0.000156,
+  "cum_share": 0.899878,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc725e054",
+  "n": 23183,
+  "rk": 301,
+  "share": 0.000155,
+  "cum_share": 0.900033,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x07883703",
+  "n": 23093,
+  "rk": 302,
+  "share": 0.000154,
+  "cum_share": 0.900187,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x530da4ac",
+  "n": 23001,
+  "rk": 303,
+  "share": 0.000154,
+  "cum_share": 0.900341,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfd404b4c",
+  "n": 22964,
+  "rk": 304,
+  "share": 0.000153,
+  "cum_share": 0.900494,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf90a82c8",
+  "n": 22934,
+  "rk": 305,
+  "share": 0.000153,
+  "cum_share": 0.900647,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x32698bd5",
+  "n": 22864,
+  "rk": 306,
+  "share": 0.000153,
+  "cum_share": 0.9008,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa44bbb15",
+  "n": 22847,
+  "rk": 307,
+  "share": 0.000153,
+  "cum_share": 0.900953,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1a98b2e0",
+  "n": 22796,
+  "rk": 308,
+  "share": 0.000152,
+  "cum_share": 0.901105,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd505accf",
+  "n": 22695,
+  "rk": 309,
+  "share": 0.000152,
+  "cum_share": 0.901256,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x47e7ef24",
+  "n": 22483,
+  "rk": 310,
+  "share": 0.00015,
+  "cum_share": 0.901407,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x372500ab",
+  "n": 22249,
+  "rk": 311,
+  "share": 0.000149,
+  "cum_share": 0.901555,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0f3b31b2",
+  "n": 22201,
+  "rk": 312,
+  "share": 0.000148,
+  "cum_share": 0.901703,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3158952e",
+  "n": 22121,
+  "rk": 313,
+  "share": 0.000148,
+  "cum_share": 0.901851,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x29723511",
+  "n": 21967,
+  "rk": 314,
+  "share": 0.000147,
+  "cum_share": 0.901998,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x93d756aa",
+  "n": 21946,
+  "rk": 315,
+  "share": 0.000147,
+  "cum_share": 0.902144,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6b58f2f0",
+  "n": 21927,
+  "rk": 316,
+  "share": 0.000146,
+  "cum_share": 0.902291,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9f8420b3",
+  "n": 21847,
+  "rk": 317,
+  "share": 0.000146,
+  "cum_share": 0.902437,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe56461ad",
+  "n": 21718,
+  "rk": 318,
+  "share": 0.000145,
+  "cum_share": 0.902582,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1e83409a",
+  "n": 21665,
+  "rk": 319,
+  "share": 0.000145,
+  "cum_share": 0.902726,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xecef9201",
+  "n": 21619,
+  "rk": 320,
+  "share": 0.000144,
+  "cum_share": 0.902871,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7a37dc2c",
+  "n": 21435,
+  "rk": 321,
+  "share": 0.000143,
+  "cum_share": 0.903014,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x06aec5ef",
+  "n": 21336,
+  "rk": 322,
+  "share": 0.000142,
+  "cum_share": 0.903156,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0680475b",
+  "n": 21288,
+  "rk": 323,
+  "share": 0.000142,
+  "cum_share": 0.903298,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2e7ba6ef",
+  "n": 21155,
+  "rk": 324,
+  "share": 0.000141,
+  "cum_share": 0.90344,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1b2ef1ca",
+  "n": 21065,
+  "rk": 325,
+  "share": 0.000141,
+  "cum_share": 0.90358,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x341fedd6",
+  "n": 20852,
+  "rk": 326,
+  "share": 0.000139,
+  "cum_share": 0.90372,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x87517c45",
+  "n": 20776,
+  "rk": 327,
+  "share": 0.000139,
+  "cum_share": 0.903858,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x635d70f4",
+  "n": 20403,
+  "rk": 328,
+  "share": 0.000136,
+  "cum_share": 0.903995,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2195995c",
+  "n": 20372,
+  "rk": 329,
+  "share": 0.000136,
+  "cum_share": 0.904131,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x39125215",
+  "n": 20304,
+  "rk": 330,
+  "share": 0.000136,
+  "cum_share": 0.904266,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x52c7f8dc",
+  "n": 20190,
+  "rk": 331,
+  "share": 0.000135,
+  "cum_share": 0.904401,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0adda1dc",
+  "n": 20098,
+  "rk": 332,
+  "share": 0.000134,
+  "cum_share": 0.904535,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x82762f5c",
+  "n": 19923,
+  "rk": 333,
+  "share": 0.000133,
+  "cum_share": 0.904668,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4b61cd6f",
+  "n": 19652,
+  "rk": 334,
+  "share": 0.000131,
+  "cum_share": 0.904799,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7c928fe9",
+  "n": 19514,
+  "rk": 335,
+  "share": 0.00013,
+  "cum_share": 0.90493,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x771d503f",
+  "n": 19472,
+  "rk": 336,
+  "share": 0.00013,
+  "cum_share": 0.90506,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9ff054df",
+  "n": 19467,
+  "rk": 337,
+  "share": 0.00013,
+  "cum_share": 0.90519,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x69277b67",
+  "n": 19451,
+  "rk": 338,
+  "share": 0.00013,
+  "cum_share": 0.90532,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x617ba037",
+  "n": 19350,
+  "rk": 339,
+  "share": 0.000129,
+  "cum_share": 0.905449,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xedbdf5e2",
+  "n": 19258,
+  "rk": 340,
+  "share": 0.000129,
+  "cum_share": 0.905577,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa49c04be",
+  "n": 19098,
+  "rk": 341,
+  "share": 0.000128,
+  "cum_share": 0.905705,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x58a997f6",
+  "n": 18999,
+  "rk": 342,
+  "share": 0.000127,
+  "cum_share": 0.905832,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x527e797c",
+  "n": 18897,
+  "rk": 343,
+  "share": 0.000126,
+  "cum_share": 0.905958,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x478d3267",
+  "n": 18886,
+  "rk": 344,
+  "share": 0.000126,
+  "cum_share": 0.906084,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe449f341",
+  "n": 18829,
+  "rk": 345,
+  "share": 0.000126,
+  "cum_share": 0.90621,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xce96b706",
+  "n": 18803,
+  "rk": 346,
+  "share": 0.000126,
+  "cum_share": 0.906335,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8b9e4f93",
+  "n": 18764,
+  "rk": 347,
+  "share": 0.000125,
+  "cum_share": 0.906461,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1c560305",
+  "n": 18683,
+  "rk": 348,
+  "share": 0.000125,
+  "cum_share": 0.906585,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x343009a2",
+  "n": 18582,
+  "rk": 349,
+  "share": 0.000124,
+  "cum_share": 0.906709,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x25024a2b",
+  "n": 18497,
+  "rk": 350,
+  "share": 0.000124,
+  "cum_share": 0.906833,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd294f093",
+  "n": 18494,
+  "rk": 351,
+  "share": 0.000123,
+  "cum_share": 0.906956,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6b1ba677",
+  "n": 18394,
+  "rk": 352,
+  "share": 0.000123,
+  "cum_share": 0.907079,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x301a3720",
+  "n": 18315,
+  "rk": 353,
+  "share": 0.000122,
+  "cum_share": 0.907202,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x711f769c",
+  "n": 18291,
+  "rk": 354,
+  "share": 0.000122,
+  "cum_share": 0.907324,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfd13825d",
+  "n": 18214,
+  "rk": 355,
+  "share": 0.000122,
+  "cum_share": 0.907445,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x44bc937b",
+  "n": 18122,
+  "rk": 356,
+  "share": 0.000121,
+  "cum_share": 0.907566,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8107aee3",
+  "n": 17873,
+  "rk": 357,
+  "share": 0.000119,
+  "cum_share": 0.907686,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x61461954",
+  "n": 17831,
+  "rk": 358,
+  "share": 0.000119,
+  "cum_share": 0.907805,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd2234424",
+  "n": 17803,
+  "rk": 359,
+  "share": 0.000119,
+  "cum_share": 0.907924,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2295f9bf",
+  "n": 17571,
+  "rk": 360,
+  "share": 0.000117,
+  "cum_share": 0.908041,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb2185bb1",
+  "n": 17531,
+  "rk": 361,
+  "share": 0.000117,
+  "cum_share": 0.908158,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x03000000",
+  "n": 17319,
+  "rk": 362,
+  "share": 0.000116,
+  "cum_share": 0.908274,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd6b73bdc",
+  "n": 17156,
+  "rk": 363,
+  "share": 0.000115,
+  "cum_share": 0.908388,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe81dc5c1",
+  "n": 17144,
+  "rk": 364,
+  "share": 0.000114,
+  "cum_share": 0.908503,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1688f0b9",
+  "n": 17137,
+  "rk": 365,
+  "share": 0.000114,
+  "cum_share": 0.908617,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x52a438b8",
+  "n": 17041,
+  "rk": 366,
+  "share": 0.000114,
+  "cum_share": 0.908731,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x61c2acc3",
+  "n": 17033,
+  "rk": 367,
+  "share": 0.000114,
+  "cum_share": 0.908845,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9e53a69a",
+  "n": 16976,
+  "rk": 368,
+  "share": 0.000113,
+  "cum_share": 0.908958,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00020200",
+  "n": 16857,
+  "rk": 369,
+  "share": 0.000113,
+  "cum_share": 0.909071,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc2288147",
+  "n": 16789,
+  "rk": 370,
+  "share": 0.000112,
+  "cum_share": 0.909183,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5b0d5984",
+  "n": 16741,
+  "rk": 371,
+  "share": 0.000112,
+  "cum_share": 0.909294,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8b95dd71",
+  "n": 16697,
+  "rk": 372,
+  "share": 0.000111,
+  "cum_share": 0.909406,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa9fd8c57",
+  "n": 16686,
+  "rk": 373,
+  "share": 0.000111,
+  "cum_share": 0.909517,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x573ade81",
+  "n": 16602,
+  "rk": 374,
+  "share": 0.000111,
+  "cum_share": 0.909628,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd41c5fba",
+  "n": 16572,
+  "rk": 375,
+  "share": 0.000111,
+  "cum_share": 0.909739,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb3ab66b0",
+  "n": 16504,
+  "rk": 376,
+  "share": 0.00011,
+  "cum_share": 0.909849,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc736e1ff",
+  "n": 16503,
+  "rk": 377,
+  "share": 0.00011,
+  "cum_share": 0.909959,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4870496f",
+  "n": 16450,
+  "rk": 378,
+  "share": 0.00011,
+  "cum_share": 0.910069,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0f5287b0",
+  "n": 16425,
+  "rk": 379,
+  "share": 0.00011,
+  "cum_share": 0.910179,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe8f9f1dc",
+  "n": 16359,
+  "rk": 380,
+  "share": 0.000109,
+  "cum_share": 0.910288,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2da03409",
+  "n": 16319,
+  "rk": 381,
+  "share": 0.000109,
+  "cum_share": 0.910397,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8054ae3b",
+  "n": 16315,
+  "rk": 382,
+  "share": 0.000109,
+  "cum_share": 0.910506,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2f366637",
+  "n": 16260,
+  "rk": 383,
+  "share": 0.000109,
+  "cum_share": 0.910615,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8ecbffa7",
+  "n": 16148,
+  "rk": 384,
+  "share": 0.000108,
+  "cum_share": 0.910722,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf5298aca",
+  "n": 16148,
+  "rk": 385,
+  "share": 0.000108,
+  "cum_share": 0.91083,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xae30f6ee",
+  "n": 16119,
+  "rk": 386,
+  "share": 0.000108,
+  "cum_share": 0.910938,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x336d8206",
+  "n": 16089,
+  "rk": 387,
+  "share": 0.000107,
+  "cum_share": 0.911045,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7f60d338",
+  "n": 16077,
+  "rk": 388,
+  "share": 0.000107,
+  "cum_share": 0.911153,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x858e83b5",
+  "n": 15996,
+  "rk": 389,
+  "share": 0.000107,
+  "cum_share": 0.911259,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4ba4ecb1",
+  "n": 15907,
+  "rk": 390,
+  "share": 0.000106,
+  "cum_share": 0.911366,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa578efaf",
+  "n": 15849,
+  "rk": 391,
+  "share": 0.000106,
+  "cum_share": 0.911471,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9e2c8a5b",
+  "n": 15698,
+  "rk": 392,
+  "share": 0.000105,
+  "cum_share": 0.911576,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf83b0386",
+  "n": 15678,
+  "rk": 393,
+  "share": 0.000105,
+  "cum_share": 0.911681,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x56781388",
+  "n": 15610,
+  "rk": 394,
+  "share": 0.000104,
+  "cum_share": 0.911785,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xda82fb4c",
+  "n": 15587,
+  "rk": 395,
+  "share": 0.000104,
+  "cum_share": 0.911889,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc2580804",
+  "n": 15542,
+  "rk": 396,
+  "share": 0.000104,
+  "cum_share": 0.911993,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9fb17e34",
+  "n": 15515,
+  "rk": 397,
+  "share": 0.000104,
+  "cum_share": 0.912097,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6e553f65",
+  "n": 15449,
+  "rk": 398,
+  "share": 0.000103,
+  "cum_share": 0.9122,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x57bc3d78",
+  "n": 15432,
+  "rk": 399,
+  "share": 0.000103,
+  "cum_share": 0.912303,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4024cece",
+  "n": 15379,
+  "rk": 400,
+  "share": 0.000103,
+  "cum_share": 0.912406,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7430e0c6",
+  "n": 15370,
+  "rk": 401,
+  "share": 0.000103,
+  "cum_share": 0.912508,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x706394d5",
+  "n": 15352,
+  "rk": 402,
+  "share": 0.000103,
+  "cum_share": 0.912611,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x353ad881",
+  "n": 15318,
+  "rk": 403,
+  "share": 0.000102,
+  "cum_share": 0.912713,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x28ed4f6c",
+  "n": 15250,
+  "rk": 404,
+  "share": 0.000102,
+  "cum_share": 0.912815,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2004ffd9",
+  "n": 15239,
+  "rk": 405,
+  "share": 0.000102,
+  "cum_share": 0.912917,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x08635a95",
+  "n": 15118,
+  "rk": 406,
+  "share": 0.000101,
+  "cum_share": 0.913018,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9d98eda9",
+  "n": 15111,
+  "rk": 407,
+  "share": 0.000101,
+  "cum_share": 0.913118,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x937c5414",
+  "n": 15069,
+  "rk": 408,
+  "share": 0.000101,
+  "cum_share": 0.913219,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00000006",
+  "n": 15048,
+  "rk": 409,
+  "share": 0.0001,
+  "cum_share": 0.91332,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x62bf1b96",
+  "n": 14954,
+  "rk": 410,
+  "share": 0.0001,
+  "cum_share": 0.913419,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x312ff839",
+  "n": 14932,
+  "rk": 411,
+  "share": 0.0001,
+  "cum_share": 0.913519,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xddd5e1b2",
+  "n": 14884,
+  "rk": 412,
+  "share": 9.9e-05,
+  "cum_share": 0.913619,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb8164425",
+  "n": 14584,
+  "rk": 413,
+  "share": 9.7e-05,
+  "cum_share": 0.913716,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4ae25a86",
+  "n": 14565,
+  "rk": 414,
+  "share": 9.7e-05,
+  "cum_share": 0.913813,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe16dd1ef",
+  "n": 14543,
+  "rk": 415,
+  "share": 9.7e-05,
+  "cum_share": 0.91391,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00020600",
+  "n": 14488,
+  "rk": 416,
+  "share": 9.7e-05,
+  "cum_share": 0.914007,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8dbdbe6d",
+  "n": 14472,
+  "rk": 417,
+  "share": 9.7e-05,
+  "cum_share": 0.914104,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x22895118",
+  "n": 14447,
+  "rk": 418,
+  "share": 9.6e-05,
+  "cum_share": 0.9142,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf9cb63ac",
+  "n": 14224,
+  "rk": 419,
+  "share": 9.5e-05,
+  "cum_share": 0.914295,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x01000203",
+  "n": 14219,
+  "rk": 420,
+  "share": 9.5e-05,
+  "cum_share": 0.91439,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4ffe6443",
+  "n": 14193,
+  "rk": 421,
+  "share": 9.5e-05,
+  "cum_share": 0.914485,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb287c8ed",
+  "n": 14154,
+  "rk": 422,
+  "share": 9.5e-05,
+  "cum_share": 0.914579,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf142a441",
+  "n": 14144,
+  "rk": 423,
+  "share": 9.4e-05,
+  "cum_share": 0.914674,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x0000080a",
+  "n": 14115,
+  "rk": 424,
+  "share": 9.4e-05,
+  "cum_share": 0.914768,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa6171eff",
+  "n": 14049,
+  "rk": 425,
+  "share": 9.4e-05,
+  "cum_share": 0.914862,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa6886da9",
+  "n": 14002,
+  "rk": 426,
+  "share": 9.3e-05,
+  "cum_share": 0.914955,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x748a2986",
+  "n": 13945,
+  "rk": 427,
+  "share": 9.3e-05,
+  "cum_share": 0.915048,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3b74651c",
+  "n": 13895,
+  "rk": 428,
+  "share": 9.3e-05,
+  "cum_share": 0.915141,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8c3152e9",
+  "n": 13883,
+  "rk": 429,
+  "share": 9.3e-05,
+  "cum_share": 0.915234,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x67f68fac",
+  "n": 13850,
+  "rk": 430,
+  "share": 9.2e-05,
+  "cum_share": 0.915326,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5c9c18e2",
+  "n": 13710,
+  "rk": 431,
+  "share": 9.2e-05,
+  "cum_share": 0.915418,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4ce6931a",
+  "n": 13655,
+  "rk": 432,
+  "share": 9.1e-05,
+  "cum_share": 0.915509,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf0210929",
+  "n": 13594,
+  "rk": 433,
+  "share": 9.1e-05,
+  "cum_share": 0.9156,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x945bcec9",
+  "n": 13496,
+  "rk": 434,
+  "share": 9e-05,
+  "cum_share": 0.91569,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8553b234",
+  "n": 13483,
+  "rk": 435,
+  "share": 9e-05,
+  "cum_share": 0.91578,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x10f13a8c",
+  "n": 13405,
+  "rk": 436,
+  "share": 9e-05,
+  "cum_share": 0.91587,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xdd78cc7f",
+  "n": 13395,
+  "rk": 437,
+  "share": 8.9e-05,
+  "cum_share": 0.915959,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2b81bc87",
+  "n": 13327,
+  "rk": 438,
+  "share": 8.9e-05,
+  "cum_share": 0.916048,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xdb7fd408",
+  "n": 13276,
+  "rk": 439,
+  "share": 8.9e-05,
+  "cum_share": 0.916137,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x46583a05",
+  "n": 13174,
+  "rk": 440,
+  "share": 8.8e-05,
+  "cum_share": 0.916225,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7bc9200e",
+  "n": 13089,
+  "rk": 441,
+  "share": 8.7e-05,
+  "cum_share": 0.916312,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2c65169e",
+  "n": 13030,
+  "rk": 442,
+  "share": 8.7e-05,
+  "cum_share": 0.916399,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2265c670",
+  "n": 13002,
+  "rk": 443,
+  "share": 8.7e-05,
+  "cum_share": 0.916486,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb3b34f99",
+  "n": 12962,
+  "rk": 444,
+  "share": 8.7e-05,
+  "cum_share": 0.916572,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5390bdfe",
+  "n": 12928,
+  "rk": 445,
+  "share": 8.6e-05,
+  "cum_share": 0.916659,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe8eda9df",
+  "n": 12920,
+  "rk": 446,
+  "share": 8.6e-05,
+  "cum_share": 0.916745,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x1d0a9fdf",
+  "n": 12898,
+  "rk": 447,
+  "share": 8.6e-05,
+  "cum_share": 0.916831,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3043891e",
+  "n": 12893,
+  "rk": 448,
+  "share": 8.6e-05,
+  "cum_share": 0.916917,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00000011",
+  "n": 12877,
+  "rk": 449,
+  "share": 8.6e-05,
+  "cum_share": 0.917003,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x56d3d2eb",
+  "n": 12854,
+  "rk": 450,
+  "share": 8.6e-05,
+  "cum_share": 0.917089,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x48c54b9d",
+  "n": 12830,
+  "rk": 451,
+  "share": 8.6e-05,
+  "cum_share": 0.917175,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7a1eb1b9",
+  "n": 12772,
+  "rk": 452,
+  "share": 8.5e-05,
+  "cum_share": 0.91726,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x01173672",
+  "n": 12763,
+  "rk": 453,
+  "share": 8.5e-05,
+  "cum_share": 0.917345,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc00007b0",
+  "n": 12642,
+  "rk": 454,
+  "share": 8.4e-05,
+  "cum_share": 0.91743,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x983d95ce",
+  "n": 12587,
+  "rk": 455,
+  "share": 8.4e-05,
+  "cum_share": 0.917514,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x056b01ce",
+  "n": 12470,
+  "rk": 456,
+  "share": 8.3e-05,
+  "cum_share": 0.917597,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc8f94f4e",
+  "n": 12452,
+  "rk": 457,
+  "share": 8.3e-05,
+  "cum_share": 0.91768,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5e9833a5",
+  "n": 12411,
+  "rk": 458,
+  "share": 8.3e-05,
+  "cum_share": 0.917763,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2f52ebb7",
+  "n": 12294,
+  "rk": 459,
+  "share": 8.2e-05,
+  "cum_share": 0.917845,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x59e50fed",
+  "n": 12257,
+  "rk": 460,
+  "share": 8.2e-05,
+  "cum_share": 0.917927,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa5e56571",
+  "n": 12224,
+  "rk": 461,
+  "share": 8.2e-05,
+  "cum_share": 0.918008,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xfb488204",
+  "n": 12171,
+  "rk": 462,
+  "share": 8.1e-05,
+  "cum_share": 0.91809,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x110bbd8d",
+  "n": 12154,
+  "rk": 463,
+  "share": 8.1e-05,
+  "cum_share": 0.918171,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa2522d2d",
+  "n": 12153,
+  "rk": 464,
+  "share": 8.1e-05,
+  "cum_share": 0.918252,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa8b82ac1",
+  "n": 12127,
+  "rk": 465,
+  "share": 8.1e-05,
+  "cum_share": 0.918333,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa59f3e0c",
+  "n": 12027,
+  "rk": 466,
+  "share": 8e-05,
+  "cum_share": 0.918413,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x474cf53d",
+  "n": 11964,
+  "rk": 467,
+  "share": 8e-05,
+  "cum_share": 0.918493,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe8e33700",
+  "n": 11940,
+  "rk": 468,
+  "share": 8e-05,
+  "cum_share": 0.918573,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7a265819",
+  "n": 11874,
+  "rk": 469,
+  "share": 7.9e-05,
+  "cum_share": 0.918652,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x3bc33417",
+  "n": 11787,
+  "rk": 470,
+  "share": 7.9e-05,
+  "cum_share": 0.918731,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x19bce9ce",
+  "n": 11778,
+  "rk": 471,
+  "share": 7.9e-05,
+  "cum_share": 0.91881,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa0136443",
+  "n": 11708,
+  "rk": 472,
+  "share": 7.8e-05,
+  "cum_share": 0.918888,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd393c871",
+  "n": 11692,
+  "rk": 473,
+  "share": 7.8e-05,
+  "cum_share": 0.918966,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x6f30d7b5",
+  "n": 11690,
+  "rk": 474,
+  "share": 7.8e-05,
+  "cum_share": 0.919044,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa3c693ee",
+  "n": 11680,
+  "rk": 475,
+  "share": 7.8e-05,
+  "cum_share": 0.919122,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x798bac8d",
+  "n": 11669,
+  "rk": 476,
+  "share": 7.8e-05,
+  "cum_share": 0.9192,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xf104489f",
+  "n": 11577,
+  "rk": 477,
+  "share": 7.7e-05,
+  "cum_share": 0.919277,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xe0f6740b",
+  "n": 11562,
+  "rk": 478,
+  "share": 7.7e-05,
+  "cum_share": 0.919354,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xb95cac28",
+  "n": 11519,
+  "rk": 479,
+  "share": 7.7e-05,
+  "cum_share": 0.919431,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x537924ef",
+  "n": 11509,
+  "rk": 480,
+  "share": 7.7e-05,
+  "cum_share": 0.919508,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x00000009",
+  "n": 11495,
+  "rk": 481,
+  "share": 7.7e-05,
+  "cum_share": 0.919585,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xbe040fb0",
+  "n": 11406,
+  "rk": 482,
+  "share": 7.6e-05,
+  "cum_share": 0.919661,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x87927b58",
+  "n": 11261,
+  "rk": 483,
+  "share": 7.5e-05,
+  "cum_share": 0.919736,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x2be11ae2",
+  "n": 11236,
+  "rk": 484,
+  "share": 7.5e-05,
+  "cum_share": 0.919811,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x932e0eff",
+  "n": 11216,
+  "rk": 485,
+  "share": 7.5e-05,
+  "cum_share": 0.919886,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x8a56c398",
+  "n": 11165,
+  "rk": 486,
+  "share": 7.5e-05,
+  "cum_share": 0.919961,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x7316b024",
+  "n": 11159,
+  "rk": 487,
+  "share": 7.5e-05,
+  "cum_share": 0.920035,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xbd7c3097",
+  "n": 11148,
+  "rk": 488,
+  "share": 7.4e-05,
+  "cum_share": 0.92011,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xc453e35e",
+  "n": 11097,
+  "rk": 489,
+  "share": 7.4e-05,
+  "cum_share": 0.920184,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xadc9772e",
+  "n": 11096,
+  "rk": 490,
+  "share": 7.4e-05,
+  "cum_share": 0.920258,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xdcb0b95e",
+  "n": 11094,
+  "rk": 491,
+  "share": 7.4e-05,
+  "cum_share": 0.920332,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xee2f675e",
+  "n": 11091,
+  "rk": 492,
+  "share": 7.4e-05,
+  "cum_share": 0.920406,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x659dd2b4",
+  "n": 11074,
+  "rk": 493,
+  "share": 7.4e-05,
+  "cum_share": 0.92048,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x65fc3873",
+  "n": 11034,
+  "rk": 494,
+  "share": 7.4e-05,
+  "cum_share": 0.920554,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9bd9bbc6",
+  "n": 10999,
+  "rk": 495,
+  "share": 7.3e-05,
+  "cum_share": 0.920627,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xa5977fbb",
+  "n": 10984,
+  "rk": 496,
+  "share": 7.3e-05,
+  "cum_share": 0.9207,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x9ff3c452",
+  "n": 10927,
+  "rk": 497,
+  "share": 7.3e-05,
+  "cum_share": 0.920773,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x5ef2c7f0",
+  "n": 10759,
+  "rk": 498,
+  "share": 7.2e-05,
+  "cum_share": 0.920845,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0xd6d12c40",
+  "n": 10746,
+  "rk": 499,
+  "share": 7.2e-05,
+  "cum_share": 0.920917,
+  "total_calls": 149759317
+ },
+ {
+  "method_id": "0x4875bccb",
+  "n": 10707,
+  "rk": 500,
+  "share": 7.1e-05,
+  "cum_share": 0.920988,
+  "total_calls": 149759317
+ }
+]

@@ -510,6 +510,27 @@ def n_paths(a, b, N):
     return float(A @ B)
 
 
+def per_middle_order(pairs, ests, args):
+    """--step0-per-middle K: K metapath nhiều đường đi nhất của MỖI kiểu node trung gian, cộng
+    --step0-max-metapaths lớn nhất chung. Metapath soi gương (b ngược, a ngược) cho cùng số đo vô
+    hướng nên chỉ giữ một bản."""
+    rev = lambda n: n[4:] if n.startswith("rev_") else "rev_" + n
+    seen, n_mid, out = set(), {}, []
+    for i in np.argsort(ests)[::-1]:
+        a, b = pairs[i]
+        if ests[i] == 0:
+            break
+        k = (a["st"], a["name"], a["dt"], b["name"], b["dt"])
+        if (b["dt"], rev(b["name"]), a["dt"], rev(a["name"]), a["st"]) in seen:
+            continue
+        seen.add(k)
+        c = n_mid.get(a["dt"], 0)
+        if c < args.step0_per_middle or len(seen) <= args.step0_max_metapaths:
+            out.append(i)
+        n_mid[a["dt"]] = c + 1
+    return out
+
+
 def choose_mode(args, ests):
     """Một chế độ DUY NHẤT cho mọi metapath của một dataset, để giá trị trung bình không trộn
     hai định nghĩa (exact chỉ khi mọi metapath ≤ --max-pairs)."""
@@ -777,6 +798,8 @@ def step0(g, args, outdir, deg, rng):
             pairs = metapath_pairs(rels, task, labb)
             ests = [n_paths(a, b, g.N) for a, b in pairs]
             order = np.argsort(ests)[::-1][: args.step0_max_metapaths]
+            if args.step0_per_middle:
+                order = per_middle_order(pairs, ests, args)
             mode = choose_mode(args, [ests[i] for i in order if ests[i] > 0])
             pool = np.flatnonzero(labb & np.isin(nt, list(task)))
             args.n_perm_scope = args.n_perm_metapath
@@ -1470,6 +1493,8 @@ def main(argv=None):
                     help="Bước 0 chỉ dùng metapath theo chiều cạnh (mặc định có thêm quan hệ ngược)")
     ap.add_argument("--step0-max-metapaths", type=int, default=30,
                     help="chỉ tính Bước 0 cho N metapath nhiều đường đi nhất")
+    ap.add_argument("--step0-per-middle", type=int, default=0,
+                    help="thêm N metapath lớn nhất của mỗi kiểu node trung gian (0 = tắt); bỏ bản soi gương")
     ap.add_argument("--hub-cap", type=int, default=0,
                     help="thêm biến thể bỏ cạnh chạm node có bậc > K (0 = không)")
     ap.add_argument("--skip-step0", action="store_true", help="bỏ qua Bước 0")

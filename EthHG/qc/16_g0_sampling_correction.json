@@ -1,0 +1,46 @@
+{
+ "cohort_unlabeled": 34871408,
+ "f": 0.007258095228044706,
+ "EthHG_train": {
+  "E_pp": 659,
+  "E_pu": 284,
+  "E_uu": 647,
+  "raw": {
+   "H_edge": 0.17861635220125782,
+   "H_adj": 0.3572530534550442,
+   "share_phish_endpoints_phish_neighbor": 0.8227215980024969,
+   "lift_deg": 1.6331177788064546
+  },
+  "corrected": {
+   "H_edge": 0.0031756458162106593,
+   "H_adj": 0.9690043572972098,
+   "share_phish_endpoints_phish_neighbor": 0.03258607599953277,
+   "lift_deg": 19.85374029406198
+  },
+  "phish_all_neighbors": {
+   "pairs": 91522,
+   "phish_phish": 659
+  }
+ },
+ "EthHG_full": {
+  "E_pp": 1119,
+  "E_pu": 473,
+  "E_uu": 1635,
+  "raw": {
+   "H_edge": 0.14657576696622254,
+   "H_adj": 0.3008435862521883,
+   "share_phish_endpoints_phish_neighbor": 0.8255256362965695,
+   "lift_deg": 1.9653052219321503
+  },
+  "corrected": {
+   "H_edge": 0.0020952674681360417,
+   "H_adj": 0.9678472800726619,
+   "share_phish_endpoints_phish_neighbor": 0.03320149012055028,
+   "lift_deg": 30.639669314275856
+  },
+  "phish_all_neighbors": {
+   "pairs": 152300,
+   "phish_phish": 1119
+  }
+ }
+}

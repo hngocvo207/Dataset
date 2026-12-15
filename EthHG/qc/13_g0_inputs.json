@@ -1,0 +1,65 @@
+{
+ "t_star_train": 1685456651,
+ "etypes": [
+  "erc20_transfer",
+  "call_approve_permit",
+  "nft_transfer",
+  "eth_transfer",
+  "call_other",
+  "call_nft_ops",
+  "internal",
+  "call_transfer",
+  "call_swap",
+  "call_deposit_withdraw",
+  "create"
+ ],
+ "ntypes": [
+  "eoa",
+  "dex",
+  "erc20",
+  "contract_other",
+  "nft",
+  "spam_token",
+  "exchange",
+  "bridge",
+  "infra",
+  "smart_wallet",
+  "service",
+  "mixer"
+ ],
+ "EthHG_train": {
+  "nodes": 1593403,
+  "edges": 42281734,
+  "pos": 1753,
+  "unlabeled": 112629,
+  "pos_dropped_no_edge": 42
+ },
+ "EthHG_full": {
+  "nodes": 2670946,
+  "edges": 89767239,
+  "pos": 2524,
+  "unlabeled": 252198,
+  "pos_dropped_no_edge": 7
+ },
+ "EthHG_homo": {
+  "nodes": 2670946,
+  "edges": 89767239,
+  "pos": 2524,
+  "unlabeled": 252198,
+  "pos_dropped_no_edge": 7
+ },
+ "EthHG_allphish": {
+  "nodes": 2670946,
+  "edges": 89767239,
+  "pos": 2711,
+  "unlabeled": 252198,
+  "pos_dropped_no_edge": 7
+ },
+ "EthHG_junk": {
+  "nodes": 2670974,
+  "edges": 92495123,
+  "pos": 2525,
+  "unlabeled": 252225,
+  "pos_dropped_no_edge": 6
+ }
+}

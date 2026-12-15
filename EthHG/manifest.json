@@ -1,0 +1,726 @@
+{
+ "name": "EthHG",
+ "version": "v1",
+ "window": "main",
+ "generated_at": "2026-12-14T17:56:56+00:00",
+ "git_parent_commit": "b6a556a26e2aedc2b7d02d3b2e3d9b747cce01b8",
+ "source": {
+  "chain_data": "bigquery-public-data.crypto_ethereum",
+  "project": "project-f616f6ea-ee60-4853-ab8",
+  "location": "US",
+  "trial_expires": "2027-02",
+  "budget_alert": "50.000 VND"
+ },
+ "time_window": {
+  "T0": "2023-01-01 00:00:00",
+  "T1": "2024-01-01 00:00:00",
+  "block_start": 16308190,
+  "block_end": 18908894
+ },
+ "params": {
+  "SRC": "bigquery-public-data.crypto_ethereum",
+  "T0": "2023-01-01 00:00:00",
+  "T1": "2024-01-01 00:00:00",
+  "EXCLUDE_TABLE": "project-f616f6ea-ee60-4853-ab8.ethhg_shared.exclude_empty",
+  "COHORT_START": "2022-01-01 00:00:00",
+  "SEED_NEG_RATIO": 100,
+  "N_NEG": 253100,
+  "MIN_DEG": 1,
+  "K_HOP": 2,
+  "HUB_DEG": 5000,
+  "HUB_SEED_CAP": 1000,
+  "HOP2_PERMILLE": 100,
+  "NODE_MAX": 3000000,
+  "INTERNAL_ZERO_VALUE": "FALSE",
+  "METHOD_COVERAGE": 0.9,
+  "DUST_ETH": "0.00001",
+  "AIRDROP_FANOUT": 50,
+  "AIRDROP_UNIFORM": 0.8,
+  "AIRDROP_TRADE_RATIO": 0.5,
+  "POISON_LOOKBACK_H": 24,
+  "SPAM_TOKEN_SHARE": 0.9,
+  "FAKE_MAX_INITIATORS": 100,
+  "FAKE_MAX_SELF_SHARE": 0.01,
+  "IMPERSONATION_CATALOG": "uniswap",
+  "IMPERSONATION_MATCH": "symbol_and_name",
+  "CLEAN_KEEP_REASONS": "''",
+  "SALT": "ethhg-v1"
+ },
+ "param_changes": "PROCESS_LOG_EthHG.md (#14–#56); ngưỡng đóng băng sau 7f vòng 3 (#55)",
+ "labels": {
+  "scamsniffer_commit": "9b076e5074cffb0331af4531f7116dd1006f15af",
+  "sources": {
+   "muldi": {
+    "lines": 1165,
+    "unique_valid": 1165,
+    "zero_address_removed": false,
+    "invalid_lines": 0,
+    "duplicate_lines": 0,
+    "file": "phisher_account_muldi.txt",
+    "label_type": "phish",
+    "sha256": "6d8284f2b1da9fddb770336a6a65724b8573eed31f43eea21efd270caa1df089"
+   },
+   "b4e": {
+    "lines": 7067,
+    "unique_valid": 5651,
+    "zero_address_removed": false,
+    "invalid_lines": 10,
+    "duplicate_lines": 1406,
+    "file": "phisher_account_b4e.txt",
+    "label_type": "phish",
+    "sha256": "3b7b2ba02f8bc1df774b3bc442879bab51621fc5f9cf41434fdd5cbf7aa4411b"
+   },
+   "scamsniffer": {
+    "lines": 4607,
+    "unique_valid": 4599,
+    "zero_address_removed": false,
+    "invalid_lines": 8,
+    "duplicate_lines": 0,
+    "file": "all_9b076e5074cffb0331af4531f7116dd1006f15af.json",
+    "label_type": "phish",
+    "sha256": "540f5ee41a7a08dbe728d5aade44a16669efe60b55664e488d4aa87c78283fb4"
+   },
+   "poisoning": {
+    "lines": 6492215,
+    "unique_valid": 6492214,
+    "zero_address_removed": true,
+    "invalid_lines": 0,
+    "duplicate_lines": 0,
+    "file": "lookalike_addresses.txt",
+    "label_type": "poisoning",
+    "sha256": "bc994f4f9638b86f5e7f0e7b05b53fe99c2b0ac53fdd614a9f5f6f48ddfbdf93"
+   }
+  },
+  "first_listed": {
+   "file": "archive_first_listed_9b076e5074cffb0331af4531f7116dd1006f15af.csv",
+   "sha256": "2a71f7a56bc4ff3f29560784e162192e0a3b5efc7ab9521bf4907b52e666003a"
+  },
+  "merged_by_label_type": {
+   "phish": 10262,
+   "poisoning": 6492214,
+   "scamsniffer_with_first_listed": 718
+  },
+  "overlap": {
+   "muldi&b4e": 1146,
+   "muldi&scamsniffer": 0,
+   "muldi&poisoning": 0,
+   "b4e&scamsniffer": 7,
+   "b4e&poisoning": 0,
+   "scamsniffer&poisoning": 0
+  },
+  "sha256": "ea816ee9506e1dfebbc0ae3ff5d3e5c214b1124756627315dbcd54ab65001e04",
+  "origins": {
+   "scamsniffer": {
+    "url": "https://github.com/scamsniffer/scam-database",
+    "license": "GPL-3.0",
+    "downloaded": "2026-11-03"
+   },
+   "poisoning": {
+    "url": "https://kilthub.cmu.edu/articles/dataset/Blockchain_Address_Poisoning_Companion_Dataset_/29212703/1",
+    "license": "CC BY-NC-ND 4.0",
+    "downloaded": "2026-11-03",
+    "extract_report": {
+     "rows": 34905969,
+     "attack_rows": 17365954,
+     "malformed_rows": 0,
+     "lookalike_addresses": 6492215,
+     "victim_addresses": 1330948,
+     "both_lookalike_and_victim": 561,
+     "columns": [
+      "block_number",
+      "tx_hash",
+      "addr",
+      "topics_from_addr",
+      "topics_to_addr",
+      "is_sender_victim",
+      "value",
+      "value_usd",
+      "intended_transfer",
+      "zero_value_transfer",
+      "tiny_transfer",
+      "counterfeit_token_transfer",
+      "payoff_transfer",
+      "payoff_transfer_unconfirmed",
+      "is_not_categorized",
+      "intended_addr",
+      "num_first_matched_digits",
+      "num_last_matched_digits"
+     ]
+    }
+   },
+   "entity_labels": {
+    "brianleect/etherscan-labels": "923aba7",
+    "dawsbot/eth-labels": "d9b21ae",
+    "license": "nguồn gốc Etherscan, chưa xác minh điều khoản"
+   }
+  }
+ },
+ "rows": {
+  "bigquery": {
+   "nodes": 2671855,
+   "edges": 518955328,
+   "edges_clean": 513324872
+  },
+  "parquet": {
+   "nodes": 2671855,
+   "edges": 518955328,
+   "edges_clean": 513324872,
+   "edges_junk": 5630456,
+   "labels": 274722
+  },
+  "match": true
+ },
+ "parquet_files": {
+  "edges_clean": {
+   "files": 500,
+   "bytes": 134933122489
+  },
+  "edges_junk": {
+   "files": 500,
+   "bytes": 980563872
+  },
+  "features": {
+   "files": 8,
+   "bytes": 1845663690
+  },
+  "labels": {
+   "files": 1,
+   "bytes": 17868029
+  },
+  "nodes": {
+   "files": 12,
+   "bytes": 282709165
+  },
+  "split": {
+   "files": 1,
+   "bytes": 12367871
+  }
+ },
+ "bigquery_usage": {
+  "runs": 135,
+  "gb_billed": 17031.2,
+  "usd_list_price": 96.81,
+  "usd_per_tib": 6.25,
+  "note": "Tính từ runs_*.jsonl, chưa đối chiếu billing; chưa trừ miễn phí 1 TiB/tháng và tín dụng.",
+  "by_day_utc": {
+   "2026-11-03": {
+    "runs": 8,
+    "gb_billed": 182.4
+   },
+   "2026-11-04": {
+    "runs": 5,
+    "gb_billed": 58.7
+   },
+   "2026-11-11": {
+    "runs": 16,
+    "gb_billed": 3442.7
+   },
+   "2026-11-12": {
+    "runs": 57,
+    "gb_billed": 8122.3
+   },
+   "2026-11-27": {
+    "runs": 49,
+    "gb_billed": 5225.2
+   }
+  }
+ },
+ "last_run_per_sql": {
+  "00b_completeness.sql": {
+   "job_id": "a5eeb4e5-7a9b-4e9e-8ea9-aa1b846836e4",
+   "finished_at": "2026-11-03T10:51:25.543351+00:00",
+   "sql_sha256": "4e6246becc2fca1af4cbbce88d37ef05e5003404435fbc2c4abc28839173de63",
+   "gb_billed": 13.708
+  },
+  "00c_root_trace.sql": {
+   "job_id": "06f02251-b3b1-4144-87ac-440f6879bd02",
+   "finished_at": "2026-11-03T10:51:07.725009+00:00",
+   "sql_sha256": "2b4e410f835e204c044efae65a46c239dd3fec377577e3b5a8cd90c9f270bc55",
+   "gb_billed": 0.435
+  },
+  "01_exclude_empty.sql": {
+   "job_id": "73e31159-db87-4147-9317-0d30697c2f2d",
+   "finished_at": "2026-11-03T10:51:02.503169+00:00",
+   "sql_sha256": "3dba1d974ca8d6a492b772a21cc90f95ab8b34b633f07fbfee8cc047b028ef06",
+   "gb_billed": 0.0
+  },
+  "01b_entity_labels.sql": {
+   "job_id": "fde59990-eb0a-46e9-abcb-a67c5dc01098",
+   "finished_at": "2026-11-03T10:51:04.252303+00:00",
+   "sql_sha256": "1152edd07be272f6e68f57ae3ac49f17cc60a491752a3e131bcadc0b2588f821",
+   "gb_billed": 0.0
+  },
+  "02a_label_activity.sql": {
+   "job_id": "0ca43dfc-1730-45ea-81c1-a85d109f07b5",
+   "finished_at": "2026-11-03T11:17:08.234174+00:00",
+   "sql_sha256": "745c27f6890011eec5c1eb31204e36e66e8cbfb202193515c713cf7c84020a70",
+   "gb_billed": 161.985
+  },
+  "02b_contract_labels.sql": {
+   "job_id": "52500884-a7f4-401e-bc92-e69497a21bb9",
+   "finished_at": "2026-11-03T11:17:14.947761+00:00",
+   "sql_sha256": "57a8aaef68690c640d9ec6f53f45d472f39e55fa73daaeb5f7086d71a07c3eea",
+   "gb_billed": 5.982
+  },
+  "02d_block_range.sql": {
+   "job_id": "e44aac19-7007-40a2-8570-ee20b25f2c0a",
+   "finished_at": "2026-11-04T03:09:05.273566+00:00",
+   "sql_sha256": "16ff54c0d7c11159ecc64c8cd17724498dd545a27299be48a30096764c11c8df",
+   "gb_billed": 0.042
+  },
+  "02e_label_breakdown.sql": {
+   "job_id": "c5270b10-9546-4839-a788-a7d660e08de5",
+   "finished_at": "2026-11-11T17:04:17.182832+00:00",
+   "sql_sha256": "7c263495de6d1f7b4844d19e113524f81998bfa888f13d65ed502c3e72bea410",
+   "gb_billed": 0.01
+  },
+  "02e_label_breakdown_addr.sql": {
+   "job_id": "d5ca5293-aa20-4ffa-a543-c6c5f638b4dc",
+   "finished_at": "2026-11-11T17:04:14.116217+00:00",
+   "sql_sha256": "651a40ca19d25ac4bf7a2e9932840bbac016662345365c646c6cb864507f8499",
+   "gb_billed": 245.283
+  },
+  "02e_phish2023_breakdown.sql": {
+   "job_id": "d2c2625e-4331-4d79-84a5-6d1d5deff101",
+   "finished_at": "2026-11-11T06:14:19.939920+00:00",
+   "sql_sha256": "5c585c2b7b16ce836f3bf7b3050491843d17e7fb82dc7ada08090693b0ecd211",
+   "gb_billed": 55.241
+  },
+  "03a_fake_candidates.sql": {
+   "job_id": "7cc1854c-f990-49c6-b413-371d4704276c",
+   "finished_at": "2026-11-12T07:03:58.334639+00:00",
+   "sql_sha256": "1d4a7caf58e6179b2a25f7055d144d2e4f1989d5ce9d528cca6e0d217e409189",
+   "gb_billed": 129.03
+  },
+  "03a_fake_tokens.sql": {
+   "job_id": "7304cfb4-708b-4bc8-b293-89ad3f4da392",
+   "finished_at": "2026-11-12T08:26:59.234326+00:00",
+   "sql_sha256": "ae2fc5a57d45bf2c89ad705e78ed29a8c49595fe40d643f3b1bd994d42d57b28",
+   "gb_billed": 5.752
+  },
+  "03a_qc_fake_top.sql": {
+   "job_id": "d4d7cf65-bca3-4c55-bb8a-e7656dce0618",
+   "finished_at": "2026-11-12T07:08:28.513664+00:00",
+   "sql_sha256": "30bbbfba0c377abc7e87146cd13cbc43beca43fc3edc76b64022be646200cc6f",
+   "gb_billed": 0.027
+  },
+  "03a_qc_review_evidence.sql": {
+   "job_id": "ff6460fd-acce-4b05-bf6e-ce2704dd1f87",
+   "finished_at": "2026-11-12T05:15:43.842162+00:00",
+   "sql_sha256": "f129f667013adaea18e13f8ca8697ebb3c9eec05588632c02c4f739a38c2b396",
+   "gb_billed": 159.917
+  },
+  "03a_qc_review_evidence_top82.sql": {
+   "job_id": "668d2b34-d094-47cc-9386-bcd80900d920",
+   "finished_at": "2026-11-12T06:39:30.204579+00:00",
+   "sql_sha256": "8225d5d2268496bee8b88a1400c6c5728db30b77493f103f2898e78a2d21dae1",
+   "gb_billed": 190.625
+  },
+  "03b_token_events.sql": {
+   "job_id": "8799deff-d2d5-4d11-9c21-998042606574",
+   "finished_at": "2026-11-11T17:52:49.404066+00:00",
+   "sql_sha256": "6e07ca5a53333a706b32671fae313d61ef5595a140f15de791460839dfbe47b0",
+   "gb_billed": 424.406
+  },
+  "03c_ev_window.sql": {
+   "job_id": "934bee7e-b837-4dcd-ae63-107ccb5f314f",
+   "finished_at": "2026-11-11T17:53:39.213299+00:00",
+   "sql_sha256": "3f79276af1a43f89a17fd397be09b42fe994cc2b31983dda4c111e71a2ac06f8",
+   "gb_billed": 1215.726
+  },
+  "03c_patch_check.sql": {
+   "job_id": "358f7777-0b5d-4ad1-905e-c5c2cdcdd164",
+   "finished_at": "2026-11-12T08:30:08.338605+00:00",
+   "sql_sha256": "2a0259624058eeaea3b5992a70500956b671437a223226f2ffc80f392f2b7485",
+   "gb_billed": 25.797
+  },
+  "03c_patch_fake_reason.sql": {
+   "job_id": "36bcb568-e58e-4359-96e3-23cd6e9b2a3d",
+   "finished_at": "2026-11-12T07:09:35.385298+00:00",
+   "sql_sha256": "67854da669dbad4364ed97365eea670d530516c3e7ea71bf11b967282fd24c25",
+   "gb_billed": 187.902
+  },
+  "03c_resync_tokens.sql": {
+   "job_id": "bqjob_r39e57562b9902c90_000001a1cedffd25_1",
+   "finished_at": "2026-11-12T08:30:01.012860+00:00",
+   "sql_sha256": null,
+   "gb_billed": 312.612
+  },
+  "03d_junk_tx.sql": {
+   "job_id": "0739d95b-261d-4838-9f85-553ab7c580ee",
+   "finished_at": "2026-11-27T04:44:10.662634+00:00",
+   "sql_sha256": "b23c006384608a0d460463c12fc6470c3c00cbf3f9bc18bc3d8b2083031497b7",
+   "gb_billed": 101.857
+  },
+  "03e_ev_clean.sql": {
+   "job_id": "3fafc5de-0822-4f41-a36b-91794b26fbb0",
+   "finished_at": "2026-11-12T08:30:48.531547+00:00",
+   "sql_sha256": "3d6f624a72f8c92a1e97099ccc39a239427d1b7464811dcfb25c70c600c6aee4",
+   "gb_billed": 0.0
+  },
+  "03q_junk_share.sql": {
+   "job_id": "d93faffc-446f-4361-b953-22d69d6b50aa",
+   "finished_at": "2026-11-27T04:44:15.633791+00:00",
+   "sql_sha256": "82b456f70d14bb50ada490f72bf8dc1d8d2a0ba8af6753dd0cabd36c8d4ff538",
+   "gb_billed": 93.113
+  },
+  "03q_unparsed.sql": {
+   "job_id": "e7d7dac4-1184-49a0-98c2-3f1c4148b697",
+   "finished_at": "2026-11-11T17:54:23.320290+00:00",
+   "sql_sha256": "eccaa9fd99753460ce4388b146cd133bdeab3eeb7cbdcd8cf89fc5b0d3a14e3f",
+   "gb_billed": 3.135
+  },
+  "04a_contract_addrs.sql": {
+   "job_id": "a1284ec7-b939-45c0-ad41-eff109333334",
+   "finished_at": "2026-11-11T17:54:31.918731+00:00",
+   "sql_sha256": "40937d1e1973247111f9826e35845eb34b3e4c8e6933b20101cb6294d09c33d8",
+   "gb_billed": 3.385
+  },
+  "04b_addr_activity.sql": {
+   "job_id": "3061cf4f-7c64-4eda-b9bd-47ff70fab64e",
+   "finished_at": "2026-11-27T04:44:23.240725+00:00",
+   "sql_sha256": "f9748a218c6d0240d215c2981ba3a9b78969f29dff6de99cfa656c9432e78af8",
+   "gb_billed": 188.026
+  },
+  "04c_first_seen_pre.sql": {
+   "job_id": "5e1f9969-e0b0-478e-a23a-43ae4adf3316",
+   "finished_at": "2026-11-12T08:31:48.514125+00:00",
+   "sql_sha256": "553e9c15f16a8dd192d0cd92d06fabb418ff61bc562ccd417509baf4505fae03",
+   "gb_billed": 980.836
+  },
+  "04d_first_active.sql": {
+   "job_id": "45dda027-7867-453c-b5b9-3466e3004329",
+   "finished_at": "2026-11-27T04:45:17.366966+00:00",
+   "sql_sha256": "726ea8e2680eb285218548378d39ddf9880bd559e98845e6fddca63716232922",
+   "gb_billed": 1414.282
+  },
+  "05a_count_pos.sql": {
+   "job_id": "7a2caa92-967c-41e1-8b1a-b3d723e491f6",
+   "finished_at": "2026-11-27T04:47:24.979645+00:00",
+   "sql_sha256": "a02de26276148c81b4adfe3f8514856efa1e6f1df08859ec94d23ce7e6d6217a",
+   "gb_billed": 8.995
+  },
+  "05b_seeds.sql": {
+   "job_id": "7a2429f8-b4e1-4844-a0db-1511a12db475",
+   "finished_at": "2026-11-27T04:47:36.652040+00:00",
+   "sql_sha256": "b0a9bf11519fec7e09ccd0b138f4fbfcb1f014c679214b376154ceda40cca806",
+   "gb_billed": 9.353
+  },
+  "05c_infra_onchain.sql": {
+   "job_id": "d148b3c6-d0b4-4e8a-94de-8047e4faf035",
+   "finished_at": "2026-11-12T07:13:02.082424+00:00",
+   "sql_sha256": "2deeeed4979a35eccf466de802ca69443a212f0f48c387cff00b64628a97e83d",
+   "gb_billed": 21.067
+  },
+  "05q_age_def_compare.sql": {
+   "job_id": "71851a67-b767-4879-84f8-95931791acee",
+   "finished_at": "2026-11-27T04:47:20.051383+00:00",
+   "sql_sha256": "8d7f5361e49005df3b20b6d159c227fd5782d11832a9978231df8e06eefae1c1",
+   "gb_billed": 10.614
+  },
+  "05q_cohort_reconcile.sql": {
+   "job_id": "fb864ec9-7b50-43b8-8d64-b346da7b2553",
+   "finished_at": "2026-11-12T07:55:15.110844+00:00",
+   "sql_sha256": "88fd225c6e4f793d7128676e8e880ac85ad66081bee6b58ee691dbe0ccddba14",
+   "gb_billed": 7.33
+  },
+  "05q_degree_match_pool.sql": {
+   "job_id": "df208d3a-4e6a-446c-969f-8a9a9a1d3b6a",
+   "finished_at": "2026-11-27T04:47:41.449716+00:00",
+   "sql_sha256": "fdaa83cbcdd0d70ee6806cf781bb526c9b35b7830d4209e308fb54d5554587dd",
+   "gb_billed": 6.161
+  },
+  "05q_entity_coverage.sql": {
+   "job_id": "8fe0a05f-00b4-486f-aa29-6e680267c48e",
+   "finished_at": "2026-11-04T03:12:25.605849+00:00",
+   "sql_sha256": "ce714737bea5113e8b8f50dd2917e1356368f5c9f6f9ad307f13017afeeb1344",
+   "gb_billed": 6.459
+  },
+  "05q_first_listed_seeds.sql": {
+   "job_id": "627e9ab0-508f-4c53-98f8-b92dc3345421",
+   "finished_at": "2026-11-27T04:47:45.831714+00:00",
+   "sql_sha256": "feee76415d66280d4d6a53c18c1f9fe20ea8ff0de07db73083913150f1696831",
+   "gb_billed": 6.018
+  },
+  "05q_label_maturity.sql": {
+   "job_id": "f22e4ec1-fd31-4eec-a3db-1f446b95b842",
+   "finished_at": "2026-11-27T04:47:48.834146+00:00",
+   "sql_sha256": "55ed4cbbaa9b9f500cb754fa57fe27e5866cac592f4dd28dbe9fa3a0f03aed82",
+   "gb_billed": 0.0
+  },
+  "05q_pos_sample100.sql": {
+   "job_id": "17627118-ab35-4fc1-bfe6-7b9cbe8d6567",
+   "finished_at": "2026-11-12T07:45:19.032612+00:00",
+   "sql_sha256": "a6d45bec5762fa6e2efb5480e88629746f661ad443fa6754ee78bbc6808f73a1",
+   "gb_billed": 4.922
+  },
+  "05q_unlabeled_hubs.sql": {
+   "job_id": "ee661ed6-d661-4c00-9ab8-fcac04ce7fe9",
+   "finished_at": "2026-11-04T03:12:41.683131+00:00",
+   "sql_sha256": "dd0219cf4feec8506696b32445c48f64de1b21faa806a0ed274d8af534684850",
+   "gb_billed": 6.459
+  },
+  "06a_hop1.sql": {
+   "job_id": "078c601d-0679-48e3-acb4-fc81860e6821",
+   "finished_at": "2026-11-27T04:48:00.769431+00:00",
+   "sql_sha256": "30958e1e7c5f482b146acccee8d11e94c394985429d6517168c62bdc6957e29f",
+   "gb_billed": 182.922
+  },
+  "06b_hop2.sql": {
+   "job_id": "d5d95098-a40b-4ccb-a0a0-d798e47ddf4a",
+   "finished_at": "2026-11-27T04:48:08.686329+00:00",
+   "sql_sha256": "1bbe475473fba286a7e3c4cdd8dfdb5f7c92ed68e0ffdf3d52170d5fb3fbf93d",
+   "gb_billed": 182.95
+  },
+  "06c_scale_qc.sql": {
+   "job_id": "2f1c05ba-b340-4594-817e-d727bdc9bafb",
+   "finished_at": "2026-11-27T04:48:12.174705+00:00",
+   "sql_sha256": "b056a8b7c732f252d06d7cfffa23d3c681ef0f8d583961333f9a947855e2ca73",
+   "gb_billed": 2.806
+  },
+  "07a_e_tx.sql": {
+   "job_id": "eca1a4b1-c0df-49fc-aefa-5c364ba20309",
+   "finished_at": "2026-11-27T04:50:24.430132+00:00",
+   "sql_sha256": "57ecf8fe8ff85d432a485f5d1702eefb8eba0788af5707239161ce5f2571d5bb",
+   "gb_billed": 687.706
+  },
+  "07b_e_internal.sql": {
+   "job_id": "c1b4c8b3-0560-4968-aca3-a838ca83d64f",
+   "finished_at": "2026-11-27T04:52:04.258912+00:00",
+   "sql_sha256": "0a37b75ddf2247838cc57d8d6801515fee3c0b611ebee21911711fcb88c40004",
+   "gb_billed": 470.639
+  },
+  "07c_e_token.sql": {
+   "job_id": "8014fbac-55c6-4d81-8875-2a4fcebc85ea",
+   "finished_at": "2026-11-27T04:52:43.070622+00:00",
+   "sql_sha256": "f1534da06f82e21342b89893649e522d4411ec189abca1de1782359584022822",
+   "gb_billed": 130.188
+  },
+  "07d_e_poison.sql": {
+   "job_id": "54606535-eef3-43b9-8d94-31b7a5787868",
+   "finished_at": "2026-11-27T04:52:53.569241+00:00",
+   "sql_sha256": "f4536e976f6a818dd50bd9d0b8a53eaa152bb22e4f56e447b8eeb060b9486c70",
+   "gb_billed": 95.971
+  },
+  "07e_e_junk.sql": {
+   "job_id": "6197ae41-1014-44b7-b141-f2b24c878212",
+   "finished_at": "2026-11-27T04:52:59.360425+00:00",
+   "sql_sha256": "aca6f4c18815a91bbbfd2b674679d6d5e3f3b51190a0adb1edab13ba49522071",
+   "gb_billed": 58.201
+  },
+  "07f_class_compare.sql": {
+   "job_id": "ef29c788-c563-4d1e-9da5-97145c2b2f96",
+   "finished_at": "2026-11-27T04:53:17.039018+00:00",
+   "sql_sha256": "2523c363ab3133bb5719b386ba02af5c9186f29e5a2d7ab3499104aa1051433f",
+   "gb_billed": 2.852
+  },
+  "07f_sample.sql": {
+   "job_id": "ba10d989-ecb1-46f8-b7b4-e0d056123f36",
+   "finished_at": "2026-11-12T07:58:41.035916+00:00",
+   "sql_sha256": "173987104afbdccbe8f5ea99f59d8fc758006115bb4f388a49efd74fca0b7bdb",
+   "gb_billed": 95.453
+  },
+  "07f_sample_r2.sql": {
+   "job_id": "68ba0274-4e31-4c77-8c49-94d5b928e30f",
+   "finished_at": "2026-11-12T08:37:56.983077+00:00",
+   "sql_sha256": "9aebe8c55fa1a471fd9a4fc641865cd80109e3a1c7b23fca6a35f6948ab8b3ba",
+   "gb_billed": 95.808
+  },
+  "07f_sample_r3.sql": {
+   "job_id": "85b93c1e-97f6-44bd-a6dc-951b6423946c",
+   "finished_at": "2026-11-27T04:53:53.513559+00:00",
+   "sql_sha256": "44cd34ec143314ff4c0c7862abba493aad12ab0f6d4d3e53d3ada198577472d9",
+   "gb_billed": 96.378
+  },
+  "07g_deg_junk.sql": {
+   "job_id": "57047773-f9db-4f07-858d-eafd48fc8a75",
+   "finished_at": "2026-11-27T04:53:09.041079+00:00",
+   "sql_sha256": "c8da41bc80e73882fdd5768bacdd0723297d5d968b4113985f1c553aa9b69b16",
+   "gb_billed": 180.234
+  },
+  "07h_poison_coverage.sql": {
+   "job_id": "0708f87d-7450-4ff6-a45c-d3243c540569",
+   "finished_at": "2026-11-27T04:53:12.260290+00:00",
+   "sql_sha256": "0afb7bf3b03f032f35fb16fa91fef1949f9217a91a6572647a63d82e7101ca94",
+   "gb_billed": 0.476
+  },
+  "08a_contract_info.sql": {
+   "job_id": "ffed832d-1843-4bb1-b26d-789a9deb8354",
+   "finished_at": "2026-11-27T05:38:20.508462+00:00",
+   "sql_sha256": "3e2eae8d22a0680d5d18b208d4d8273dc884e4b192fdc46f2ed75ddf82093012",
+   "gb_billed": 72.42
+  },
+  "08b_first_seen.sql": {
+   "job_id": "78d19372-cafe-49db-b2be-90e47eff12a7",
+   "finished_at": "2026-11-27T05:38:32.996278+00:00",
+   "sql_sha256": "b561693b98b7e644d8cc9d37126a1b1e9e44ae7ed73f3f293869e5b02e2c4a1d",
+   "gb_billed": 6.836
+  },
+  "08d_export_shared_fake_tokens.sql": {
+   "job_id": "2972790e-8df4-4027-b725-eed2d340cdd8",
+   "finished_at": "2026-11-27T05:42:12.144698+00:00",
+   "sql_sha256": "a1220c9f62bdfad11cc000283987c1731813e6b3423bd9f0e4bbbf233376a3fe",
+   "gb_billed": 0.01
+  },
+  "08d_export_shared_label_month_activity.sql": {
+   "job_id": "8d328151-738f-45fb-bf7f-2a474b5985e1",
+   "finished_at": "2026-11-27T05:42:15.630611+00:00",
+   "sql_sha256": "0f23f2ff5b4acc6a951cdf7c7a0050fc87dca5048f95c9072101de91dbbc10c2",
+   "gb_billed": 0.025
+  },
+  "08d_export_shared_labels.sql": {
+   "job_id": "76f6b840-ea2d-46b5-bc2d-594bda0eb7c0",
+   "finished_at": "2026-11-27T05:42:19.863480+00:00",
+   "sql_sha256": "4775377522e2ed3226c78f50f7f5c4b9a26bb9abdf97c6a306e14d3558964587",
+   "gb_billed": 0.43
+  },
+  "08d_export_shared_token_whitelist.sql": {
+   "job_id": "990cdec0-1cf7-4aa0-b0e5-4aa7d47120fb",
+   "finished_at": "2026-11-27T05:42:22.731560+00:00",
+   "sql_sha256": "2ffce8899b63827b08c814eae702e48c10dbaf274dffa2f15273b9a3bb0c0c8c",
+   "gb_billed": 0.01
+  },
+  "08e_impl_info.sql": {
+   "job_id": "ba032d38-5918-4afe-8078-79ff4c337b54",
+   "finished_at": "2026-11-27T05:38:25.060425+00:00",
+   "sql_sha256": "384019843c06469ef76255e053261ebfc07fb154b6286b02c408df39e4dbf6a7",
+   "gb_billed": 5.517
+  },
+  "09a_method_rank.sql": {
+   "job_id": "426fe4be-62d9-41d2-8960-6e11ad7e4c6c",
+   "finished_at": "2026-11-27T05:38:41.189265+00:00",
+   "sql_sha256": "85fc89b830e2f9a50e9f515ccfbddaf40b0c14e6aa8ec98556dfa337648ccc1f",
+   "gb_billed": 1.969
+  },
+  "09b_contract_clusters.sql": {
+   "job_id": "29a8e0bc-e8d5-4a70-902b-8adf02af4697",
+   "finished_at": "2026-11-27T05:39:46.352433+00:00",
+   "sql_sha256": "24eb1c7cf1505a2b2ca3d0b89fc3e9cf5651501fdb7a5a96b51fb774ce35435d",
+   "gb_billed": 0.12
+  },
+  "09c_token_meta.sql": {
+   "job_id": "a00372ff-02b4-457b-9e9e-1ceec35ced05",
+   "finished_at": "2026-11-27T05:40:24.847308+00:00",
+   "sql_sha256": "66789aaec26a1d2e4e21d4cc7bd05bd39a88635c1e7a5148637f238b79db18ad",
+   "gb_billed": 118.158
+  },
+  "09d_nodes.sql": {
+   "job_id": "a7d40198-a27f-46d6-be84-c7d6dc5419b6",
+   "finished_at": "2026-11-27T05:40:38.783779+00:00",
+   "sql_sha256": "389fc8c7a105716f4fd25784e850f5d5ce94a4d644e23fcbe515d8f03a5d9eb1",
+   "gb_billed": 4.225
+  },
+  "09e_edges.sql": {
+   "job_id": "3823994b-d197-4728-b718-5dd050b7cdf7",
+   "finished_at": "2026-11-27T05:41:09.698652+00:00",
+   "sql_sha256": "c6a68956ea5e4888b386ff4a6e5ae3309d67000ea7431795b9d320d58cfad4ff",
+   "gb_billed": 142.845
+  },
+  "09f_labels.sql": {
+   "job_id": "4f33bbb2-0e53-4dbf-b1f7-3e43d8aea2e6",
+   "finished_at": "2026-11-27T05:41:15.235731+00:00",
+   "sql_sha256": "5b156a2e07a9d024a7d97a8332a9a26c0c7603e661da86458214848004b84075",
+   "gb_billed": 0.604
+  },
+  "09g_export_edges_clean.sql": {
+   "job_id": "80caa9d2-8fb3-45c3-8665-af5de8668291",
+   "finished_at": "2026-11-27T05:42:01.783746+00:00",
+   "sql_sha256": "6ed236dc545ad0cb3cbe50c9869a74a5f12edc95e19a5237825efbca844e5499",
+   "gb_billed": 158.004
+  },
+  "09g_export_edges_junk.sql": {
+   "job_id": "ba71307b-57f2-46c1-993d-f3ab4c83e465",
+   "finished_at": "2026-11-27T05:42:05.739204+00:00",
+   "sql_sha256": "c05c611c4e1411a24c24ae7d5dec2a57413bf563a2cd9295093302ae9cd8bf76",
+   "gb_billed": 158.004
+  },
+  "09g_export_labels.sql": {
+   "job_id": "5ec3396c-a00b-4dc3-9e87-3df24ef19909",
+   "finished_at": "2026-11-27T05:42:09.384928+00:00",
+   "sql_sha256": "37b40f8b1fbe407f2dbcf4eb523e5420a4e225a6fbc9c711255d7407009c59bf",
+   "gb_billed": 0.021
+  },
+  "09g_export_nodes.sql": {
+   "job_id": "e7866034-d884-43eb-9c25-97d82113cfd7",
+   "finished_at": "2026-11-27T05:41:43.530732+00:00",
+   "sql_sha256": "8154ac09995b9c1ec4e2d4bffb2f9b2c9b24a04f8e0b3f6af3fad518a9758473",
+   "gb_billed": 0.368
+  },
+  "09q_manual_sample.sql": {
+   "job_id": "5cbb01d6-9ff4-426d-8a54-ba5c683fdcca",
+   "finished_at": "2026-11-27T05:41:31.536890+00:00",
+   "sql_sha256": "e9a656014af66918bc1c11b76fff0f8720f6405557b5c8c3f98cc99b2b759d6d",
+   "gb_billed": 53.418
+  },
+  "09q_pos_shared_nb.sql": {
+   "job_id": "cabd591b-1e54-45a3-bb4d-5ac62fad3e5f",
+   "finished_at": "2026-11-27T05:41:39.562153+00:00",
+   "sql_sha256": "12c0f6f3edaca12f496b6ffcad7ac906525cf304ecf3998c347365af7586d209",
+   "gb_billed": 46.333
+  },
+  "09q_qc.sql": {
+   "job_id": "1ea59442-226c-486d-85ff-3daebf3cd874",
+   "finished_at": "2026-11-27T05:41:27.082117+00:00",
+   "sql_sha256": "119e1cfaed3091330a8a1e0a9faac3c00e9d7b4248f3a30be22c24256a750526",
+   "gb_billed": 126.065
+  },
+  "air_v3_preview.sql": {
+   "job_id": "31950d6f-24a3-4220-8dad-47ad2d8b744d",
+   "finished_at": "2026-11-12T08:44:57.801149+00:00",
+   "sql_sha256": "2793443005e2357ec6e24e7f1c88dae23502ceafbca3cf51b77626bd3e37bce8",
+   "gb_billed": 101.857
+  },
+  "imp_v2_preview.sql": {
+   "job_id": "df940089-4e15-42db-b7e1-2d76297ffe0f",
+   "finished_at": "2026-11-12T08:13:18.569256+00:00",
+   "sql_sha256": "b659a409bd4f2a89af29ba91cc092c71b76f16ff3b619d23989ce631d6d5b612",
+   "gb_billed": 5.716
+  }
+ },
+ "frozen_files": {
+  "config_main.yaml": {
+   "sha256": "14c562704394bc58a7f5891f4c9b9ed4e79e8e20161722084584cc683b4e3add",
+   "unchanged": true
+  },
+  "maps/cluster_rules.csv": {
+   "sha256": "a68ac2cd3ab1a8b59f98232e760cf9aac049ed291e38c1c6cf9e3e3c2c76a8b7",
+   "unchanged": true
+  },
+  "maps/entity_labels.csv": {
+   "sha256": "2dd152df1f6e17f013afeb326f43f7a168a4492297798320cf57ca3eb6eeb645",
+   "unchanged": true
+  },
+  "maps/entity_labels_extra.csv": {
+   "sha256": "c3c774336336d81a0e489ac9248592c8a6613312cc36d6efa1117f0993abe750",
+   "unchanged": true
+  },
+  "maps/entity_labels_onchain.csv": {
+   "sha256": "85d4952a12c1649eda230e95f0439e4799b079e8d7435b81a07ddc6f8563d5e2",
+   "unchanged": true
+  },
+  "maps/feature_policy.csv": {
+   "sha256": "17e79a8caf842a042283683719c7f07a160588cb103416cb1abf2cf711546439",
+   "unchanged": true
+  },
+  "maps/method_groups_seed.csv": {
+   "sha256": "a60b0bb5f8c4634a15ae41a663e2f34f5e3f820379c3b475aa0a5766b0a24bee",
+   "unchanged": true
+  },
+  "maps/token_whitelist.csv": {
+   "sha256": "49612141d435d1d18a9656506e0256679e9861a531cdc754c8e1fc66b6cc874e",
+   "unchanged": true
+  },
+  "maps/token_whitelist_extra.csv": {
+   "sha256": "074d89f1cdd1c47aafc21d17f43f97b5ea419be55c6e37e902b04dd3ff48297c",
+   "unchanged": true
+  },
+  "maps/token_whitelist_extra_additions.csv": {
+   "sha256": "f02e60caebb8f373af7f83a6c3cdce3593e96f159a882d8d55afbdcb00d25292",
+   "unchanged": true
+  }
+ },
+ "maps_after_stage_c": {
+  "maps/method_groups.csv": "f5baaae22387c6792862b596e67006d144a7a2f6364989214f8fb36439304352",
+  "maps/contract_clusters.csv": "2401ca90f04d25ad2b70efa485c8d2af524553682f03ba15c7fe0b1aa129077b"
+ }
+}

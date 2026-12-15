@@ -29,3 +29,6 @@ __pycache__/
 /raw/FraudGT_ETH/eth_transactions_all.csv
 /raw/FraudGT_ETH/eth.zip
 /raw/MulDiGraph/MulDiGraph.pkl
+
+# graph export (Step 9, ~136 GB, kept local only)
+/EthHG/graph/

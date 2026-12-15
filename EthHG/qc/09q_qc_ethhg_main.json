@@ -1,0 +1,209 @@
+[
+ {
+  "n_edges": 518955328,
+  "n_edges_clean": 513324872,
+  "q1_bad_edge_addr": 0,
+  "q2_ts_out_of_window": 0,
+  "q3_dup_edge_id": 0,
+  "q3_dup_keys": 0,
+  "q9_etype_clean": [
+   {
+    "etype": "erc20_transfer",
+    "n": 201879759,
+    "share": 0.3933
+   },
+   {
+    "etype": "internal",
+    "n": 125215340,
+    "share": 0.2439
+   },
+   {
+    "etype": "call_swap",
+    "n": 43630025,
+    "share": 0.085
+   },
+   {
+    "etype": "call_transfer",
+    "n": 36784800,
+    "share": 0.0717
+   },
+   {
+    "etype": "call_other",
+    "n": 31234193,
+    "share": 0.0608
+   },
+   {
+    "etype": "call_approve_permit",
+    "n": 21760877,
+    "share": 0.0424
+   },
+   {
+    "etype": "eth_transfer",
+    "n": 20650927,
+    "share": 0.0402
+   },
+   {
+    "etype": "nft_transfer",
+    "n": 15687426,
+    "share": 0.0306
+   },
+   {
+    "etype": "call_nft_ops",
+    "n": 11122952,
+    "share": 0.0217
+   },
+   {
+    "etype": "call_deposit_withdraw",
+    "n": 5226470,
+    "share": 0.0102
+   },
+   {
+    "etype": "create",
+    "n": 132103,
+    "share": 0.0003
+   }
+  ],
+  "q9_max_etype_share": 0.393278740251651,
+  "q12_junk_reason": [
+   {
+    "junk_reason": "clean",
+    "n": 513324872,
+    "share": 0.9892
+   },
+   {
+    "junk_reason": "mass_airdrop",
+    "n": 3019141,
+    "share": 0.0058
+   },
+   {
+    "junk_reason": "zero_value_token",
+    "n": 1195381,
+    "share": 0.0023
+   },
+   {
+    "junk_reason": "zero_eth",
+    "n": 515433,
+    "share": 0.001
+   },
+   {
+    "junk_reason": "impersonation_token",
+    "n": 414512,
+    "share": 0.0008
+   },
+   {
+    "junk_reason": "fake_token",
+    "n": 299626,
+    "share": 0.0006
+   },
+   {
+    "junk_reason": "poison_lookalike",
+    "n": 132215,
+    "share": 0.0003
+   },
+   {
+    "junk_reason": "dust_eth",
+    "n": 54148,
+    "share": 0.0001
+   }
+  ],
+  "q5_nodes": 2671855,
+  "q1_bad_node_addr": 0,
+  "n_contracts": 223093,
+  "q6_contract_other_share": 0.2724,
+  "q11_eip7702": 0,
+  "q19_fsg_null": 0,
+  "q19_fsg_after_window": 0,
+  "q22_seed_out_of_cohort": 0,
+  "q20_hub_seeds": 56,
+  "q20_hub_sample_nodes": 18367,
+  "r7_unresolved_proxies": 32239,
+  "q9_ntype_dist": [
+   {
+    "ntype": "eoa",
+    "n": 2448384
+   },
+   {
+    "ntype": "dex",
+    "n": 68596
+   },
+   {
+    "ntype": "erc20",
+    "n": 63017
+   },
+   {
+    "ntype": "contract_other",
+    "n": 60769
+   },
+   {
+    "ntype": "nft",
+    "n": 29476
+   },
+   {
+    "ntype": "spam_token",
+    "n": 1044
+   },
+   {
+    "ntype": "exchange",
+    "n": 321
+   },
+   {
+    "ntype": "bridge",
+    "n": 126
+   },
+   {
+    "ntype": "infra",
+    "n": 54
+   },
+   {
+    "ntype": "smart_wallet",
+    "n": 43
+   },
+   {
+    "ntype": "service",
+    "n": 13
+   },
+   {
+    "ntype": "mixer",
+    "n": 12
+   }
+  ],
+  "q10_isolated_nodes": 909,
+  "q10_isolated_seeds": 909,
+  "q10_isolated_pos_seeds": 7,
+  "q7_pos_seeds": 2531,
+  "q7_unlabeled_seeds": 253100,
+  "q23_age_days_q_pos": [
+   7,
+   196,
+   279,
+   346,
+   729
+  ],
+  "q23_age_days_q_unlabeled": [
+   0,
+   107,
+   216,
+   333,
+   729
+  ],
+  "deg_window_q_pos": [
+   1,
+   6,
+   34,
+   155,
+   34579
+  ],
+  "deg_window_q_unlabeled": [
+   1,
+   2,
+   3,
+   7,
+   56879
+  ],
+  "pos_seeds_listed_before_t0": 317,
+  "pos_hub_seeds": 10,
+  "q22_pos_legacy": 0,
+  "q15_method_coverage": 0.9003,
+  "unindexed_tokens_without_contract_info": 0
+ }
+]
