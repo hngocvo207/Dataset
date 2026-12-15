@@ -2,7 +2,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| Trạng thái | **Nháp, chờ mentor duyệt.** Bản train đã xong; bốn bản mô tả (Mục 5) đang chạy |
+| Trạng thái | **Nháp, chờ mentor duyệt.** Cả năm bản đã chạy xong (15/12) |
 | Ngày | 15/12/2026 |
 | Dữ liệu | Cạnh sạch có `ts` ≤ t\* của train (30/05/2023); nhãn của 1.753 seed phish và 112.629 seed không nhãn |
 | Công cụ | `../compute_stats.py`, 100 lần bootstrap, 49–99 lần hoán vị nhãn |
@@ -68,13 +68,19 @@ lift₊ = tỉ lệ láng giềng phish của một phisher, chia cho tỉ lệ 
 - Cần báo riêng kết quả trên 95 phish của test không dùng chung hạ tầng với train.
 - Kết quả theo `call_*` là tạm thời: 75 trong 307 methodId còn chờ soát.
 
-## 5. Phần đang chạy
+## 5. Các bản mô tả và kiểm tra độ nhạy
 
-Các bản này chỉ để mô tả hoặc kiểm tra độ nhạy, không dùng để chọn kiến trúc vì chứa nhãn của val và test.
+Chạy xong 15/12. Các bản này chứa nhãn của val và test, nên chỉ dùng để mô tả, **không** dùng để chọn kiến trúc. Số đo trên đồ thị bỏ kiểu; ngoặc vuông là CI 95%.
 
-| Bản | Mục đích |
-|---|---|
-| `EthHG_full` | Cả cửa sổ 2023, mọi seed |
-| `EthHG_homo` | Bỏ kiểu, để so với MulDiGraph và B4E |
-| `EthHG_allphish` | Thêm phish ngoài seed, xem mức tăng giả |
-| `EthHG_junk` | Thêm cạnh rác (ablation) |
+| Bản | Nội dung | H_adj seed–seed (thô) | lift₊ chỉ seed | H_adj, node khác là âm | lift₊, node khác là âm |
+|---|---|---|---|---|---|
+| `EthHG_train` | Cạnh ≤ t\* train, seed train | 0,357 | 2,34 [2,16; 2,50] | 0,987 | 34,3 [28,9; 39,5] |
+| `EthHG_full` | Cả cửa sổ 2023, mọi seed | 0,301 | 2,93 [2,78; 3,09] | 0,987 [0,985; 0,988] | 58,5 [52,8; 66,3] |
+| `EthHG_allphish` | Như full, thêm 187 phish ngoài seed | 0,364 | 2,74 [2,64; 2,84] | — | — |
+| `EthHG_junk` | Như full, thêm cạnh rác | 0,300 | 2,97 [2,84; 3,14] | — | — |
+
+- **Cả cửa sổ cho cùng kết luận với train:** các meta-relation khác nhau rõ, và có quan hệ gom phisher ở cả hai cận (`graph/v1/g0/stats_full/g0_summary.md`).
+- **Cạnh rác gần như không đổi số đo.** Lọc rác không tạo ra hay xoá tín hiệu dị nhãn.
+- **Thêm phish ngoài seed không làm lift tăng** (2,74 so với 2,93). Dự đoán ban đầu là sẽ tăng giả, vì các node này vào đồ thị nhờ kề seed; dữ liệu không ủng hộ dự đoán đó. Bản chính vẫn chỉ dùng nhãn seed để định nghĩa nhất quán.
+- **`EthHG_homo`** (bỏ kiểu): H² trên đồ thị 2 bước là 0,910, chỉ ở cận seed–seed nên chưa so được với MulDiGraph (0,999) và B4E (1,002), vốn đo theo cách coi node khác là âm. Ở cách đo so được (cột thứ năm), EthHG là 0,987, so với MulDiGraph 0,998 và B4E 1,012.
+- **Chưa làm:** đo riêng theo `source_group` (SOP Mục 10, mục 7). MulDiGraph/B4E chỉ có 34 seed phish, nên khó cho kết quả ổn định.

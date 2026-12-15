@@ -7,8 +7,8 @@ Các bản (thư mục graph/v1/g0/<tên>/):
   EthHG_train      cạnh ts <= t*_train, nhãn = seed tập train. Bản DUY NHẤT được dùng để chọn kiến trúc.
   EthHG_full       cả cửa sổ, nhãn = mọi seed. Chỉ để mô tả.
   EthHG_homo       như full nhưng bỏ kiểu, để so với MulDiGraph/B4E.
-  EthHG_allphish   như full, cộng phish ngoài seed. Các node này vào đồ thị VÌ kề seed nên làm lift
-                   tăng giả; chỉ dùng xem độ nhạy.
+  EthHG_allphish   như full, cộng phish ngoài seed. Các node này vào đồ thị VÌ kề seed nên dự kiến
+                   làm lift tăng giả; kết quả 15/12: không tăng (g0_report.md Mục 5). Chỉ để xem độ nhạy.
   EthHG_junk       như full, cộng cạnh rác (ablation).
 Nhãn: 1 = phish, 0 = seed chưa gán nhãn (PU, không phải âm tính thật), -1 = node khác.
 """
