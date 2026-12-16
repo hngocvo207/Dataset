@@ -1,0 +1,16 @@
+{
+ "seeds_with_events": 909,
+ "seeds_with_clean_other": 0,
+ "seeds_only_zero_or_self": 909,
+ "seeds_no_clean_partner": 0,
+ "ev_clean_zero": 2234,
+ "ev_clean_zero_token": 2227,
+ "ev_clean_self": 0,
+ "ev_clean_other": 0,
+ "ev_junk": 160,
+ "examples_clean_other": [],
+ "n_seeds": 909,
+ "n_pos": 7,
+ "job_id": "0c5006af-ef25-4bfe-a08c-33f514feca5f",
+ "gb_billed": 180.12
+}

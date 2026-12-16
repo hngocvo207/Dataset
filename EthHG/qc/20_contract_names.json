@@ -1,0 +1,1317 @@
+{
+ "0x73eaecc8021527a3acafca7edaf69fba4f311ac8": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x4d18548932c7564ec40889e9fd7bd44203c99558": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xe510040a279588726256aa49afadaeb4f28b6104": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x03f7724180aa6b939894b5ca4314783b0b36b329": {
+  "name": "UniswapV2Router02",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x2ec705d306b51e486b1bc0d6ebee708e0661add1": {
+  "name": "UniswapV2Router02",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x11a2e73bada26f184e3d508186085c72217dc014": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000000adf684e05b0e33f8724fff2e9ce8cc6248": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000000d40b595b94918a28b27d1e2c66f43a51d3": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x8d98164f9f39efe6d02a9dbe51b91f292cc20e63": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xed12310d5a37326e6506209c4838146950166760": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x36c72892fcc72b52fa3b82ed3bb2a467d9079b9a": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xb85eeb713b876a25f16604887cc6b8997ef1b9dd": {
+  "name": "LoveClaim",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xe785e2f276db9f2f5c89579cfc92dae5eb4e132b": {
+  "name": "Claimer",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x100b6b92339b37da72abbf62408046352a7f9d09": {
+  "name": "CnpPrince",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xb517850510997a34b4ddc8c3797b4f83fad510c4": {
+  "name": "ERC1967Proxy",
+  "proxy": "1",
+  "implementation": "0x5165E05EDd080b2Cce8dc35D28169E9D1dc860d4"
+ },
+ "0x80a64c6d7f12c47b7c66c5b4e20e72bc1fcd5d9e": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xaff19f821cf93fe10af0f84ff1cd208ccb6b5f23": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x6000da47483062a0d734ba3dc7576ce6a0b645c4": {
+  "name": "ExclusiveDutchOrderReactor",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x3b9260a928d30f2a069572805fbb6880fc719a19": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x6287625854cfe1c27cf13a1763c745cf74669ccd": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x4bd25d58869327446ee3a73d6021f51a4eb055dd": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xede60dc204dc707678a1904e6f1d039c895a8656": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x39ec6b278a06bd95783a29849e7c0223958182bb": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x2d2a7d56773ae7d5c7b9f1b57f7be05039447b4d": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x4870525eae23fceb31df613d179ef6275e1b93a9": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x58df81babdf15276e761808e872a3838cbecbcf9": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x2c5a7c677cd084537188ddf9c772475b8193caa9": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x67981a396852ea0cba2a687b427fa71f7739d1cf": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1fb421310ceacd0afb2a429bbb4682e522b38ecb": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00000000000000adc04c56bf30ac9d3c0aaf14dc": {
+  "name": "Seaport",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00000000000001ad428e4906ae43d8f9852d0dd6": {
+  "name": "Seaport",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x429cf888dae41d589d57f6dc685707bec755fe63": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x253553366da8546fc250f225fe3d25d0c782303b": {
+  "name": "ETHRegistrarController",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x6d901bfee3cc870bd086aedf0c38be2a28cd3f2a": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x77edae6a5f332605720688c7fda7476476e8f83f": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x5528c41f671Bfd1f9de52AFBf6F76F6bB2D91D8D"
+ },
+ "0x208522a06e4420092df8cb05a6823e6c5b81882f": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x5954ab967bc958940b7eb73ee84797dc8a2afbb9": {
+  "name": "ApeCoinStaking",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x8967ba97f39334c9e6f8e34b8a3d7556306af568": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x4c60051384bd2d3c01bfc845cf5f4b44bcbe9de5": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x3f6328669a86bef431dc6f9201a5b90f7975a023": {
+  "name": "UniversalRouter",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x26d6c3e7aefce970fe3be5d589dbabfd30026924": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1c1f27b0fd5e2c75b338e2622d81938af25c2a19": {
+  "name": "XRC20",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xc7f8309622bf1167eb5430d131ba137770479556": {
+  "name": "YootGods",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0000c84206a971ba91b6ca790636cff1640d0000": {
+  "name": "MultiFunctionContract",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xa35c38f2c6d7c9fe2483cf7cd4e3e22d8a3a554b": {
+  "name": "MultiFunctionContract",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0000bdf9df069b009f79f075b50e0d86b8880000": {
+  "name": "MultiFunctionContract",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x98c3d3183c4b8a650614ad179a1a98be0a8d6b8e": {
+  "name": "MevBot",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xc758d5718147c8c5bc440098d623cf8d96b95b83": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x797a05dd6a8bfc1e1eaaa62e744d3aff197c46b1": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x8385c093657503aebd55bac4a9bb0df5d3528835": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x63756a3c3bf677baab9d9e06457402ed05be8570": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x445947140f5e1b742439f6ee24a7690d077bbb89": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xa24787320ede4cc19d800bf87b41ab9539c4da9d": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x5f6ae08b8aeb7078cf2f96afb089d7c9f51da47d": {
+  "name": "ERC1967Proxy",
+  "proxy": "1",
+  "implementation": "0x0bD88b59D580549285f0A207Db5F06bf24a8e561"
+ },
+ "0x19450d2188c3eb6f493ee1d02208672eb317e07a": {
+  "name": "TipPool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xebc0013648cea82785f5939160952c6db71b5a06": {
+  "name": "SafuuXSacrificeETHonly",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x3e34eabf5858a126cb583107e643080cee20ca64": {
+  "name": "Linq",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xec8daff690638f45595ae5d9e30c8eb9fecb2522": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xfb071837728455c581f370704b225ac9eabdfa4a": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x14eDaBeD2762EeE7ED65Bd57226078b68C63F200"
+ },
+ "0xcb31a3d26a8e346fd0e6c8cf0dbb4b9e775f1a92": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xdb67ad20e4a131ccea0b4e560ef8cd7ab266905b": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xdc13700db7f7cda382e10dba643574abded4fd5b": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xc36442b4a4522e871399cd717abdd847ab11fe88": {
+  "name": "NonfungiblePositionManager",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1d2b04f5008295918ba9c78b1e664fee8b444007": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x231b0ee14048e9dccd1d247744d114a4eb5e8e63": {
+  "name": "PublicResolver",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x5e0d808afc0f8a70ee7b3f51379b8107a3b574d8": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x283af0b28c62c092c9727f1ee09c02ca627eb7f5": {
+  "name": "ETHRegistrarController",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x7d311ccb3b4f5006a1215418bfc45961fc5609e4": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1d6552e8f46fd509f3918a174fe62c34b42564ae": {
+  "name": "ETHBulkRegistrarV1",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1e071380e7d0d6e16e0e6a2a8c990b45b13c8f90": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x4701fe4d6613eb77998f3d7d2a4ef90b6cb48726": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x237614c6289f283f5f9ccdd84e9001d4f6bc518b": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x08f2894b9d599780791f07ae339e1d33dac408e4": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x70423fc4400c3dc01168ebe23f68d0f3ee9a0123": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x3328f7f4a1d1c57c35df56bbf0c9dcafca309c49": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x35fC556d6f8675B26fDF1542e6E894100155B34E"
+ },
+ "0xf2d15c0a89428c9251d71a0e29b39ff1e86bce25": {
+  "name": "BlurAirdrop",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x08c7676680f187a31241e83e6d44c03a98adab05": {
+  "name": "Airdrop",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x15c796d5575bfc8e8d7e285208c7ed4359507036": {
+  "name": "WENAirdrop",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xd4315668aa1d88b4c581ec6fa902e131286dd0ab": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x8b0320cb8732b43e2f00a60991d107c4858229bc": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x49b31a0ceb174b08989337a0fca985cf295f7ad7": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x165bd6e2ae984d9c13d94808e9a6ba2b7348c800": {
+  "name": "ShreddingSassy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x33edfa311fd59942bdc7713a6e45feece9c459c8": {
+  "name": "DropERC721",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xc9a6d49776ce2178301baa32951565ed5e15cd0f": {
+  "name": "DropERC721",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xd1742b3c4fbb096990c8950fa635aec75b30781a": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x01372be9616ff00469d3e509b77d6960af757180": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x6f1cdbbb4d53d226cf4b917bf768b94acbab6168": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x7623e9dc0da6ff821ddb9ebaba794054e078f8c4": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xcf6689206b4dd14f52182a52d4a93f129c4c7307": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x843cf91f0d1ab65c0857bC05CF812c22b5B1CF3B"
+ },
+ "0x06450dee7fd2fb8e39061434babcfc05599a6fb8": {
+  "name": "XENCrypto",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x59b72fdb45b3182c8502cc297167fe4f821f332d": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x7561deaf4ecf96dc9f0d50b4136046979acdad3e": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xf30a9cd4cd1fd9ea3270afcecde5fece34bc4aca": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x123641751a9ba1502522ef8936a18e101ca6acd5": {
+  "name": "Robobots",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x85da3727b0be6096654691d26939f62526ad7ffe": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xed20be8fd0addbc4af850a3309893b3b499f802a": {
+  "name": "ArtistProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x7e0905d9ca2d1a8f654402eb3a2409a9d7a6992e": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x2ef3216e95e2b7c8e378ae64534100e69598f955": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xc2c862322e9c97d6244a3506655da95f05246fd8": {
+  "name": "ReservoirV6_0_1",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x178a86d36d89c7fdebea90b739605da7b131ff6a": {
+  "name": "ReservoirV6_0_0",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x82b7c46503a494f5b5fcb77deecbfa3b11d5e1af": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x323ff0dda1d42f5fe68a9493929a04fac6e74547": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x3819f64f282bf135d62168c1e513280daf905e06": {
+  "name": "Hedron",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000000000000ad05ccc4f10045630fb830b95127": {
+  "name": "ERC1967Proxy",
+  "proxy": "1",
+  "implementation": "0x983e96c26782a8dB500a6FB8Ab47a52E1b44862D"
+ },
+ "0xe545c3cd397be0243475af52bcff8c64e9ead5d7": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0b202c10bc6a9a3d3602711cc5e3b935f634f35d": {
+  "name": "ERC1967Proxy",
+  "proxy": "1",
+  "implementation": "0x94F04A210701D710b803B2133a7E16e57AF385A2"
+ },
+ "0x000000000dfde7deaf24138722987c9a6991e2d4": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xdcdbf71a870cc60c6f9b621e28a7d3ffd6dd4965": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0000000895cb182e6f983eb4d8b4e0aa0b31ae4c": {
+  "name": "Platform",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x76caeb9d8503e6b82677927b99f07795d8d206af": {
+  "name": "Influencooors",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x3f64bced4cc5e47f2262791d4e1caedabac59bb9": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x2ecba91da63c29ea80fbe7b52632ca2d1f8e5be0": {
+  "name": "Inscription",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xf88b3f543055aa8746383252ead672cee96a9b51": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xe9d5ecdaf2797e84ef21743521b39b400554a8f9": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xa3c66393049fab4830c330dfe658f94a4de0a122": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000000000005af2ddc1a93a03e9b7014064d3b8d": {
+  "name": "HardcodedProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xe008e45935ab51db7e7d3d673d82b6d81200a0c2": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xf1a0b1dcda71826f507fb22a5419a9d97ef9e238": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x6af422f2f375f3a43182a1b743e72e608fe0b1d4": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xcdbab0eb5325ac82bb684a185ba84dbdc8d5e4d3": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xa79882a5bcd455c6e582dad43f3f3f2c9c8264eb": {
+  "name": "NineInchRouter",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x7de8063e9fb43321d2100e8ddae5167f56a50060": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0xad3b67bca8935cb510c8d18bd45f0b94f54a968f": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x1a228A23D25d05a517Ae115F023c5b8C7a90C366"
+ },
+ "0xcb13e91f957de7fb5f77a7e933fe04bc464f895d": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0004cd8474e882278e32e584699090be496f410e": {
+  "name": "UniswapV3Pool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000c0d31f6b7cecde4645eef0c4ec6a492659d62": {
+  "name": "UniswapV3Pool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0010bffc197aa49b5d0414b5cb283f4958f54846": {
+  "name": "GALNEORT",
+  "proxy": "1",
+  "implementation": "0x6bf5ed59dE0E19999d264746843FF931c0133090"
+ },
+ "0x002103f0447cba84e72674fc4a2db47300d3cba5": {
+  "name": "DUOE",
+  "proxy": "1",
+  "implementation": "0x6bf5ed59dE0E19999d264746843FF931c0133090"
+ },
+ "0x0000000000771a79d0fc7f3b7fe270eb4498f20b": {
+  "name": "MctXenft",
+  "proxy": "1",
+  "implementation": "0xB94D339E26A931d27c2E8Cd8009bC83F49261CC2"
+ },
+ "0x00000000af8c17ac329ffb474466261338cfbd10": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x88c5b5d4fEe40F67F0B24F7947491AfEc5590b24"
+ },
+ "0x0031156111fde79ea014c8ceaa324b03cd027e90": {
+  "name": "BeaconProxy",
+  "proxy": "1",
+  "implementation": "0xD3de1104Cf61d1f1Dc418f9fc93c15F196A6d1c5"
+ },
+ "0x02238a23b109851fb9d7a34461c2562c64d1cb19": {
+  "name": "BeaconProxy",
+  "proxy": "1",
+  "implementation": "0x0E4ed51aBca0EfDC6ed4aE10F4782797329DA48f"
+ },
+ "0x00589e035a3b4649cafc80a3da25d5585526b515": {
+  "name": "Proxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x008da051cdad0cb3e2d5391a6b8fa330d4bfe55a": {
+  "name": "Proxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x001e5ef3739fa8e51cc667afa57d925d85bbf92d": {
+  "name": "Forwarder",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x006a4a6ba0aa24c7696af7f04f4df0ffda10eb68": {
+  "name": "Forwarder",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00cc97279d5807b5a8b3be6da628166673174e26": {
+  "name": "Forwarder",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x01ef11213fdf059a8acb9dfb3e8bb76e31d14029": {
+  "name": "Forwarder",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x014b205cd61efdd441756e5898e1a76e7e4c55fa": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x029dbc4810b76b4b1b46a581a11098c541eed071": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x002a63381bc758f0674a27426c53a52917c353be": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x016c0670dd7c344735421f6b1d0b5bb3a9cfbd4e": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x006b06a54c83c32cc0def03493807715398973ef": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00d10bcdaa42b67aab4cbf044c5bf36ca0cf05b2": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x02d0e0baddce84807e0c598a2a7655875efe212d": {
+  "name": "Fintoch",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x03e71f9b8ea8221c08cc6ef2f921546dbd08f698": {
+  "name": "Fintoch",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x02d9fb3906b4244eba904d4f18bd6769f04641d5": {
+  "name": "OwnableDelegateProxy",
+  "proxy": "1",
+  "implementation": "0xfc48255bfF44906c8Ab25CCFdB15e2FED953084A"
+ },
+ "0x037c6c6f907193c5fb10238fbee961757c1d98fb": {
+  "name": "OwnableDelegateProxy",
+  "proxy": "1",
+  "implementation": "0x987411B73708d5746De2C412cC234Da90B1245A7"
+ },
+ "0x000042ce27f2a2f45396f35622da3a8c2085944a": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x90B0beBE7A92d1aE2982C7b47F949E61443F1803"
+ },
+ "0x00b6fbe04a57fb36468be94d7f5012a7b5dc1d7a": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0xCA3143878A96108C0f42d6298d7914030F895D87"
+ },
+ "0x000000000c77f66edd4f5fbfa11441b1abddf030": {
+  "name": "RocketMinipool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x01c568a7f9c3eb4e293226dc17e45e2a95a5ce6d": {
+  "name": "RocketMinipool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00377f288085b8f113abcb619d1405cae4d668ab": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x05db908e095662745595ee42c9c90aadc5d51c98": {
+  "name": "AdminUpgradeabilityProxy",
+  "proxy": "1",
+  "implementation": "0x587b63d2f073285416F4dC45223A494e69a3628C"
+ },
+ "0x03b1a9e8bc6cbe4beaeeac277a042a584fe0af59": {
+  "name": "BeaconProxy",
+  "proxy": "1",
+  "implementation": "0x0Fa0Fd98727C443Dd5275774c44D27cFf9d279ed"
+ },
+ "0x03e611209ec199457c10f7889669510fc88d8245": {
+  "name": "BeaconProxy",
+  "proxy": "1",
+  "implementation": "0x0Fa0Fd98727C443Dd5275774c44D27cFf9d279ed"
+ },
+ "0x01638be3a481efc87a8495e65ae3cf8cd5ebb85b": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0305d8fe8290724d1ef25bfe3134b69336a1506f": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x01b131b098fe974c88843c0ea3208a4d7b1db2d4": {
+  "name": "DSProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x024b84e6f214ce7b56cd20742c54cc352d11298c": {
+  "name": "DSProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00907f9921424583e7ffbfedf84f92b7b2be4977": {
+  "name": "InitializableImmutableAdminUpgradeabilityProxy",
+  "proxy": "1",
+  "implementation": "0xadC45Df3cf1584624C97338BEF33363BF5b97AdA"
+ },
+ "0x018008bfb33d285247a21d44e50697654f754e63": {
+  "name": "InitializableImmutableAdminUpgradeabilityProxy",
+  "proxy": "1",
+  "implementation": "0xadC45Df3cf1584624C97338BEF33363BF5b97AdA"
+ },
+ "0x018cc525a039d8441a66fbb346a72df40c6c1144": {
+  "name": "UniswapFrontrunBot",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0457921389c3e33ae4042b67305eeca2287c26fb": {
+  "name": "UniswapFrontrunBot",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00fccfdfcf1122a6b23869ae18aed41c88b0eec2": {
+  "name": "UserWallet",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x010cc609a6cf13991287257a381f2542b279c205": {
+  "name": "UserWallet",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x07f6a1cca6e24484b2e926351f78f4f9d82df472": {
+  "name": "WalletSimple",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x094a430a5e2f633e841180bae30d9eb82001765b": {
+  "name": "WalletSimple",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x018b428fa7b9db72fd23591d9b57ca9e6da1384c": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x09edc85897722678b5761b962c88fa213a3842a9": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x01cc1b8e68487f8b36b31473c4b0e8a1be186385": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0256dbd8d8b48abd026463230d5cbb47f68f7ff5": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0035081c2790d061ccb400b9750257adc991cdbf": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x004c9d43eea0757c789a5cb247f05aa71c01cfda": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x045e802386b26c55d36bf8ead3079628840bfd42": {
+  "name": "InitializedProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0c7060bf06a78aaaab3fac76941318a52a3f4613": {
+  "name": "InitializedProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0234a75f5c715d61a716db37c0b56f3a2223ccef": {
+  "name": "BatchTransfer",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0bd7a73e50e407d0ec2a49f82598130e4fcf2ec1": {
+  "name": "BatchTransfer",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000000733fedfa69689b34ec2c1883d9a0d90000": {
+  "name": "MultiFunctionContract",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0000054b8d26122809dad2119b33fe3b67260000": {
+  "name": "MultiFunctionContract",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x06defc4891a6929b85bfaca305f1d46b41f52c00": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x07738774a564d759b38bb22b73be55c1fee78096": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00039fc9e54a042a0bdc85a0baf3a0274c3564dc": {
+  "name": "RaribleUserToken",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0066504c088c8696f37bd938e1b63ca5f88512e8": {
+  "name": "RaribleUserToken",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0098af0ceac1238bfa1eb43652a700d1fcd379f0": {
+  "name": "ValidatorShareProxy",
+  "proxy": "1",
+  "implementation": "0x053FA9b934b83E1E0ffc7e98a41aAdc3640bB462"
+ },
+ "0x072e1d65026ea5be3c2c70845c515c51ce85b7de": {
+  "name": "ValidatorShareProxy",
+  "proxy": "1",
+  "implementation": "0x053FA9b934b83E1E0ffc7e98a41aAdc3640bB462"
+ },
+ "0x010fe691f0e12248e71f6e8c96043fe334cfaa54": {
+  "name": "ClaimRewards",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0195ef7f6e4d28ab2ba1ce340cad60fbfd3a78be": {
+  "name": "ClaimRewards",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1cfb252575abbb30262b4f8ab7519c111d419964": {
+  "name": "DenizensOfZenAcademy",
+  "proxy": "1",
+  "implementation": "0xC1e97d3FC2810577289EE35E895a4f0E59481700"
+ },
+ "0x2347a534e5772d5317cbf599c1814ef94fbc342e": {
+  "name": "BROISER",
+  "proxy": "1",
+  "implementation": "0xC1e97d3FC2810577289EE35E895a4f0E59481700"
+ },
+ "0x0080d49d4a4921df0f3853c5e4533462a51fbb29": {
+  "name": "ConvexRewardPool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0392321e86f42c2f94fbb0c6853052487db521f0": {
+  "name": "ConvexRewardPool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00962954b787174fd56e9761360c04a7f44e7c73": {
+  "name": "CircleDeposit1",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x017087c3d5229c68bb99a12b9dd34568ae28fb70": {
+  "name": "CircleDeposit1",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x02b4643567989137a15bea0d033311c280a754e6": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0811e983e78edb0d221393cd3d0332138f7c982c": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x013f41f7b9b0c022b40f850abcf03106d1456570": {
+  "name": "Sweeper",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x017deff0034fc1248f5b68eec2d0cf26f3d945f1": {
+  "name": "Sweeper",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x012245db1919bbb6d727b9ce787c3169f963a898": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0737f7042d44ab28b5759a490d03e1a0572458d7": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x03975d68634d9db4721a943b81bd33d1860f602d": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x07a534f18ba77bbb75663fa9711779cc0e87841f": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x026442bb169a06b6c611f90b1d177ac3f7596360": {
+  "name": "OptimizedTransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x23114Cf31D3A9132401c2df5A36f00b05877165A"
+ },
+ "0x0539e82c07db79a81ca0ed36fcbbed0f095ed7d5": {
+  "name": "OptimizedTransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0xcC275531A1A18Ee232538DB3C293B2F26718E9c0"
+ },
+ "0x01d3b5950722b89f43287aeef3ae9dac557336c6": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x038acfbfede5f8e8e1f6b6a75130bf02be207690": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x04c8577958ccc170eb3d2cca76f9d51bc6e42d8f": {
+  "name": "PancakeV3Pool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x069535e4f9a6f603daedda51fbeb30d19fced89c": {
+  "name": "PancakeV3Pool",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x01b72dc90e3e9b4f061f359bfa242a1d8c6a2001": {
+  "name": "SmartAccountProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0fd7a6cc420b41c98812375bd13c13c02bc8b680": {
+  "name": "SmartAccountProxy",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x072dd0aaa1db2f09bcb69b604d1c70fabcd6cb4d": {
+  "name": "SecurityUpdates",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0cb54d0b1c31bbade402f93ffe5917b3080040e8": {
+  "name": "SecurityUpdates",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x09668bb274ebe0b06698e4211dd360ec88399751": {
+  "name": "SolidlyChildProxy",
+  "proxy": "1",
+  "implementation": "0x36F060Aeadfb0C4a241669312662cb1B39b43D18"
+ },
+ "0x0df99e55fd9f829a2a57097da4469925e90ab8c3": {
+  "name": "SolidlyChildProxy",
+  "proxy": "1",
+  "implementation": "0x60f5a27DB4d7Fa8d88E2429B04d60459b6c87698"
+ },
+ "0x0eae044f00b0af300500f090ea00027097d03000": {
+  "name": "Bot",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x11a109f0a70ab70abd6b20721a9238644ae3d659": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0xbC4b69C28DDeCC20e9DFAEeF1aB9975a75864c55"
+ },
+ "0x12715a66773bd9c54534a01abf01d05f6b4bd35e": {
+  "name": "TransparentUpgradeableProxy",
+  "proxy": "1",
+  "implementation": "0x60Efd4462b3c79dA42167C1b01126e5089D4D0d2"
+ },
+ "0x02a6035eff929d9ef4394336bb0f0631e322d898": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x046eef405f6309cd39563ad3ed14823d358bd956": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000f542361c66a14f889d099ea19e2c4404d0000": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1f8dcdecbba9ed3af4605b805d361b800a741581": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0149f69817d200173fce18d1e17fdb6d89d80482": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x06a4ef39e077471214e4a8bfa0cbbe34e88849a2": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x177e4a80139f2789445cd8c64897c4401b9f644a": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x19752dcbbb8c8b92c37e9a792891e5111b5d84f3": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x010d40fe58600c1c259c0a91f00fcd7af92eb07d": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x14a987f1864367605f2d6ea1207644695ac3ff60": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x000000086f86a665381d1b22b6d93695752daad2": {
+  "name": "securityaudit",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0000429aa63c05d3113641d5161b22707bebff68": {
+  "name": "ClaimAirdrops",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0fe7664cf17533801de2b80c29d03f47f4326d5c": {
+  "name": "Presale01",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x37dbf57791180e164b9fbc1481cac122441d3a2b": {
+  "name": "Presale01",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x02e591665b785cda7404e005c323c262667d6f54": {
+  "name": "Holographer",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x052790f7f5b15f9a2fa684fd3ecd657e3cd9029c": {
+  "name": "Holographer",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x075bf45cc39379e22fa1e30d7a2b9fc80427cfd8": {
+  "name": "ProxyAdmin",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0e4e1fbd43d8087bc8d0cd08edcde2dc0333b825": {
+  "name": "ProxyAdmin",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x277dd4adec4a8312dbbb7d30b265005a29a16e57": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x2879e9c6c1e7b93491faf53537b7cff3fcebea80": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x05b99319ce1623c2bfcf8695677e9e5f07a0ba2a": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0b6a05a4c237926e0ba9c5686038d0ca49806be3": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00287ab9aca50040cd09bb86c0a0c7a593328309": {
+  "name": "InitializableImmutableAdminUpgradeabilityProxy",
+  "proxy": "1",
+  "implementation": "0x2C337F74a52005EdBFb931f82Ba7743189fC8024"
+ },
+ "0x19a7ec180d492a2bf3b7216a873bcb65ac148d98": {
+  "name": "InitializableImmutableAdminUpgradeabilityProxy",
+  "proxy": "1",
+  "implementation": "0xde7d2D3Bd10f5af8481Afe1b9Ff11379ca2D000D"
+ },
+ "0x15d7782e8f92e926b86a42afa960a25399fb6e95": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x21a57e815920777b23360514ba7fb485512dc1ea": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x050e978e655e3b7f69d6f9fd431cb50dbcb5d850": {
+  "name": "TokenProxy",
+  "proxy": "1",
+  "implementation": "0xA1077a294dDE1B09bB078844df40758a5D0f9a27"
+ },
+ "0x12d9fe4c9494dc363c6290bfdbb2bd9ed6358c13": {
+  "name": "TokenProxy",
+  "proxy": "1",
+  "implementation": "0xA1077a294dDE1B09bB078844df40758a5D0f9a27"
+ },
+ "0x117b45d2e735e5e25884b03e9c121050396db7e3": {
+  "name": "Vesting",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x22b5b51834bf3417ade217cd798e40e359e754cb": {
+  "name": "Vesting",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x01d3348601968ab85b4bb028979006eac235a588": {
+  "name": "InitializableAdminUpgradeabilityProxy",
+  "proxy": "1",
+  "implementation": "0xFE1d5439625a9524a80F66670733129E80E0C112"
+ },
+ "0x0fd10b9899882a6f2fcb5c371e17e70fdee00c38": {
+  "name": "PUNDIXTokenProxy",
+  "proxy": "1",
+  "implementation": "0x2d66B3B2d210D6Bc744FC3e84aC179C1Bd1975Bb"
+ },
+ "0x0f298e2a64f0eb2ae53b304eb1eb61608e36db7e": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x367b5d92dd7d5c90ef9376fc52ae264ec2063632": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0711770102b194497b5738d861e5e0967021b796": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x09a3fa560e9a39185a96b2db40dced20fa23d5da": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x06588a87485b11ad55b2db8bf7345a165e19e3c8": {
+  "name": "GenerativeSeries",
+  "proxy": "1",
+  "implementation": "0x66cCdD047d23d17887331BAf500FccDFAc1EB8b9"
+ },
+ "0x077f36080d208831dd3d489726b25bd793dfc6b2": {
+  "name": "Series",
+  "proxy": "1",
+  "implementation": "0x8d67B6ACE3fC4d90b8c276e1d70646ec705b0C9b"
+ },
+ "0x0698cb141b684f8286e9b9a1a5f2188d7819a44b": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x097004eb45b9a091acf641b88c0494393395b21b": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00387969b45fa8a0ed20da1e11e885419f5d33d7": {
+  "name": "ClaimReward",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x03ef84bd26fc6bac00c705c1bfdd0d314f2700d3": {
+  "name": "ClaimReward",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x0b4ea566d5acac427f35e8164c644b81eb8a6d5a": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x1ae310bc86c35e48062916b5d0bcabef14b47be6": {
+  "name": "",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x00b2849f4bdb572858ac144f83340a3f472830b9": {
+  "name": "TokenVestingStaking",
+  "proxy": "0",
+  "implementation": ""
+ },
+ "0x04805263da365cc5284fcce29e1fdf7966454d27": {
+  "name": "TokenVestingStaking",
+  "proxy": "0",
+  "implementation": ""
+ }
+}

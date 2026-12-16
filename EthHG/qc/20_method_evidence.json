@@ -1,0 +1,2660 @@
+[
+ {
+  "method_id": "0x16b01148",
+  "calls_in_graph": 30442,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x73eaecc8021527a3acafca7edaf69fba4f311ac8",
+    "n": 12780,
+    "n_src": 396,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x4d18548932c7564ec40889e9fd7bd44203c99558",
+    "n": 10215,
+    "n_src": 355,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe510040a279588726256aa49afadaeb4f28b6104",
+    "n": 4150,
+    "n_src": 213,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x5f9c91cb674ea077a94200a82786503c807b2028",
+    "n": 3297,
+    "n_src": 188,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x4a25d94a",
+  "calls_in_graph": 28411,
+  "n_dst": 39,
+  "top": [
+   {
+    "dst": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "n": 15420,
+    "n_src": 2738,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V2: Router 2"
+   },
+   {
+    "dst": "0x03f7724180aa6b939894b5ca4314783b0b36b329",
+    "n": 4889,
+    "n_src": 1339,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x2ec705d306b51e486b1bc0d6ebee708e0661add1",
+    "n": 2909,
+    "n_src": 687,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x11a2e73bada26f184e3d508186085c72217dc014",
+    "n": 2033,
+    "n_src": 438,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xd9e1ce17f2641f24ae83637ab66a2cca9c378b9f",
+    "n": 1318,
+    "n_src": 487,
+    "ntype": "dex",
+    "ntype_rule": "label:sushiswap",
+    "entity_type": "dex",
+    "name": "SushiSwap: Router"
+   }
+  ]
+ },
+ {
+  "method_id": "0x4ded60db",
+  "calls_in_graph": 66398,
+  "n_dst": 3,
+  "top": [
+   {
+    "dst": "0x000000adf684e05b0e33f8724fff2e9ce8cc6248",
+    "n": 56955,
+    "n_src": 6,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x000000d40b595b94918a28b27d1e2c66f43a51d3",
+    "n": 9437,
+    "n_src": 6,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x8d98164f9f39efe6d02a9dbe51b91f292cc20e63",
+    "n": 6,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x263fd4a1",
+  "calls_in_graph": 46726,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0xed12310d5a37326e6506209c4838146950166760",
+    "n": 46726,
+    "n_src": 1228,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xc725e054",
+  "calls_in_graph": 23183,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x36c72892fcc72b52fa3b82ed3bb2a467d9079b9a",
+    "n": 23183,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xae0b51df",
+  "calls_in_graph": 33032,
+  "n_dst": 17,
+  "top": [
+   {
+    "dst": "0xb85eeb713b876a25f16604887cc6b8997ef1b9dd",
+    "n": 25205,
+    "n_src": 24980,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe785e2f276db9f2f5c89579cfc92dae5eb4e132b",
+    "n": 5016,
+    "n_src": 4984,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x100b6b92339b37da72abbf62408046352a7f9d09",
+    "n": 1021,
+    "n_src": 978,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x800e48366b3dc4d93114246d52b98adb48ad83cb",
+    "n": 928,
+    "n_src": 916,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xbe9064ec3331f7fc9e10dd9074cc23c411e7ee00",
+    "n": 211,
+    "n_src": 209,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x7822d813",
+  "calls_in_graph": 165868,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0xb517850510997a34b4ddc8c3797b4f83fad510c4",
+    "n": 165867,
+    "n_src": 8963,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x68a634d1ebfc1049b0473bb82f17612598c834a7",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xfb3bdb41",
+  "calls_in_graph": 1316617,
+  "n_dst": 90,
+  "top": [
+   {
+    "dst": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "n": 1251365,
+    "n_src": 47999,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V2: Router 2"
+   },
+   {
+    "dst": "0x80a64c6d7f12c47b7c66c5b4e20e72bc1fcd5d9e",
+    "n": 34457,
+    "n_src": 5348,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x03f7724180aa6b939894b5ca4314783b0b36b329",
+    "n": 12735,
+    "n_src": 3650,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xd9e1ce17f2641f24ae83637ab66a2cca9c378b9f",
+    "n": 7664,
+    "n_src": 2461,
+    "ntype": "dex",
+    "ntype_rule": "label:sushiswap",
+    "entity_type": "dex",
+    "name": "SushiSwap: Router"
+   },
+   {
+    "dst": "0xaff19f821cf93fe10af0f84ff1cd208ccb6b5f23",
+    "n": 2210,
+    "n_src": 310,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x3f62192e",
+  "calls_in_graph": 59217,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x6000da47483062a0d734ba3dc7576ce6a0b645c4",
+    "n": 28856,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x3b9260a928d30f2a069572805fbb6880fc719a19",
+    "n": 25968,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x6287625854cfe1c27cf13a1763c745cf74669ccd",
+    "n": 3828,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xc8a00ce5a675de4a3017e79121809ede78d5d5a8",
+    "n": 565,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x8fe965b3",
+  "calls_in_graph": 39664,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0xb517850510997a34b4ddc8c3797b4f83fad510c4",
+    "n": 39664,
+    "n_src": 2744,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xfaa25213",
+  "calls_in_graph": 30223,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x4bd25d58869327446ee3a73d6021f51a4eb055dd",
+    "n": 14152,
+    "n_src": 760,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xede60dc204dc707678a1904e6f1d039c895a8656",
+    "n": 12725,
+    "n_src": 688,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x39ec6b278a06bd95783a29849e7c0223958182bb",
+    "n": 2698,
+    "n_src": 353,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x74bd03e0985728b8fedf8c59fead898ef5e4da8c",
+    "n": 648,
+    "n_src": 220,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x00020d80",
+  "calls_in_graph": 45371,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x2d2a7d56773ae7d5c7b9f1b57f7be05039447b4d",
+    "n": 23584,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x4870525eae23fceb31df613d179ef6275e1b93a9",
+    "n": 21787,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x27b19eee",
+  "calls_in_graph": 107870,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x58df81babdf15276e761808e872a3838cbecbcf9",
+    "n": 102625,
+    "n_src": 5062,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x2c5a7c677cd084537188ddf9c772475b8193caa9",
+    "n": 3380,
+    "n_src": 821,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x67981a396852ea0cba2a687b427fa71f7739d1cf",
+    "n": 1817,
+    "n_src": 610,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x610d9b6bd6a0f50d9c7d589001f47cd86938df5d",
+    "n": 48,
+    "n_src": 38,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x2ad33c59",
+  "calls_in_graph": 46140,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x1fb421310ceacd0afb2a429bbb4682e522b38ecb",
+    "n": 46140,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x00000000",
+  "calls_in_graph": 1294232,
+  "n_dst": 161,
+  "top": [
+   {
+    "dst": "0x00000000000000adc04c56bf30ac9d3c0aaf14dc",
+    "n": 719708,
+    "n_src": 131591,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x00000000000001ad428e4906ae43d8f9852d0dd6",
+    "n": 506483,
+    "n_src": 110465,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x429cf888dae41d589d57f6dc685707bec755fe63",
+    "n": 19237,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x539ea5d6ec0093ff6401dbcd14d049c37a77151b",
+    "n": 10071,
+    "n_src": 4738,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe27baebd7b14602de3797974db9f5f4f8dcb6679",
+    "n": 6550,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x3536d204",
+  "calls_in_graph": 23393,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x1fb421310ceacd0afb2a429bbb4682e522b38ecb",
+    "n": 23393,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x74694a2b",
+  "calls_in_graph": 53575,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x253553366da8546fc250f225fe3d25d0c782303b",
+    "n": 53551,
+    "n_src": 34883,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x6d901bfee3cc870bd086aedf0c38be2a28cd3f2a",
+    "n": 24,
+    "n_src": 9,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x0938b20b",
+  "calls_in_graph": 183811,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x77edae6a5f332605720688c7fda7476476e8f83f",
+    "n": 170927,
+    "n_src": 4564,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x208522a06e4420092df8cb05a6823e6c5b81882f",
+    "n": 12884,
+    "n_src": 928,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x20a325d0",
+  "calls_in_graph": 44761,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x5954ab967bc958940b7eb73ee84797dc8a2afbb9",
+    "n": 44761,
+    "n_src": 1661,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x3111c54f",
+  "calls_in_graph": 59938,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x8967ba97f39334c9e6f8e34b8a3d7556306af568",
+    "n": 59937,
+    "n_src": 3847,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x0b00d651ca70b3c082ff5274a4df5462ea431060",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x24856bc3",
+  "calls_in_graph": 649978,
+  "n_dst": 5,
+  "top": [
+   {
+    "dst": "0x3fc91a3afd70395cd496c647d5a6cc9d4b2b7fad",
+    "n": 582511,
+    "n_src": 21601,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap: Universal Router"
+   },
+   {
+    "dst": "0xef1c6e67703c7bd7107eed8303fbe6ec2554bf6b",
+    "n": 66961,
+    "n_src": 8254,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap: Old Universal Router"
+   },
+   {
+    "dst": "0x4c60051384bd2d3c01bfc845cf5f4b44bcbe9de5",
+    "n": 504,
+    "n_src": 324,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x3f6328669a86bef431dc6f9201a5b90f7975a023",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe592427a0aece92de3edee1f18e0157c05861564",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V3: Router"
+   }
+  ]
+ },
+ {
+  "method_id": "0xa0712d68",
+  "calls_in_graph": 1448395,
+  "n_dst": 3868,
+  "top": [
+   {
+    "dst": "0x26d6c3e7aefce970fe3be5d589dbabfd30026924",
+    "n": 10562,
+    "n_src": 10527,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x1c1f27b0fd5e2c75b338e2622d81938af25c2a19",
+    "n": 8924,
+    "n_src": 1954,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x3eab8c509bd916ba622bd5e0b7fa7f180d3d7e8b",
+    "n": 6166,
+    "n_src": 558,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xc7f8309622bf1167eb5430d131ba137770479556",
+    "n": 5828,
+    "n_src": 5665,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xab1f752ce7147ae2202928525ff22a6bb8bbac14",
+    "n": 5478,
+    "n_src": 5253,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xcaa5c23f",
+  "calls_in_graph": 26792,
+  "n_dst": 231,
+  "top": [
+   {
+    "dst": "0x0000c84206a971ba91b6ca790636cff1640d0000",
+    "n": 2382,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xa35c38f2c6d7c9fe2483cf7cd4e3e22d8a3a554b",
+    "n": 1413,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x0000bdf9df069b009f79f075b50e0d86b8880000",
+    "n": 1343,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xaf87e9ca3e70911980d5ea2f39c1a2c98ae7e29f",
+    "n": 1289,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x00004fd598eacfda276553cdf9f1be668eab0000",
+    "n": 1246,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xce2e62ff",
+  "calls_in_graph": 337066,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x98c3d3183c4b8a650614ad179a1a98be0a8d6b8e",
+    "n": 269109,
+    "n_src": 6,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xc758d5718147c8c5bc440098d623cf8d96b95b83",
+    "n": 44958,
+    "n_src": 6,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x797a05dd6a8bfc1e1eaaa62e744d3aff197c46b1",
+    "n": 16779,
+    "n_src": 2,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xbc54cb8f702f6f404aa83d986ee793db5c4e5359",
+    "n": 6220,
+    "n_src": 2,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xbba64976",
+  "calls_in_graph": 73658,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x8385c093657503aebd55bac4a9bb0df5d3528835",
+    "n": 38354,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x63756a3c3bf677baab9d9e06457402ed05be8570",
+    "n": 24635,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x445947140f5e1b742439f6ee24a7690d077bbb89",
+    "n": 10668,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x00000000000030e5959659622cb7eb50aa20ee52",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xc658695c",
+  "calls_in_graph": 573135,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0xa24787320ede4cc19d800bf87b41ab9539c4da9d",
+    "n": 573135,
+    "n_src": 108,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xf6326fb3",
+  "calls_in_graph": 49751,
+  "n_dst": 21,
+  "top": [
+   {
+    "dst": "0x5f6ae08b8aeb7078cf2f96afb089d7c9f51da47d",
+    "n": 46198,
+    "n_src": 33313,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x19450d2188c3eb6f493ee1d02208672eb317e07a",
+    "n": 1643,
+    "n_src": 1350,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xebc0013648cea82785f5939160952c6db71b5a06",
+    "n": 677,
+    "n_src": 421,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x5cf1027f03f589ed26b984f12c1b76f71c21524b",
+    "n": 384,
+    "n_src": 375,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x64fbe85b1d8ef3c9970b14c1c6d57a04cc673ed5",
+    "n": 347,
+    "n_src": 334,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x46e44847",
+  "calls_in_graph": 29077,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0xb517850510997a34b4ddc8c3797b4f83fad510c4",
+    "n": 29077,
+    "n_src": 3021,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xb089fef4",
+  "calls_in_graph": 104693,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x84d99aa569d93a9ca187d83734c8c4a519c4e9b1",
+    "n": 104693,
+    "n_src": 1,
+    "ntype": "dex",
+    "ntype_rule": "label:1inch|label:dex",
+    "entity_type": "dex",
+    "name": "1inch: Labs Resolver"
+   }
+  ]
+ },
+ {
+  "method_id": "0x4e71d92d",
+  "calls_in_graph": 206942,
+  "n_dst": 1308,
+  "top": [
+   {
+    "dst": "0x3e34eabf5858a126cb583107e643080cee20ca64",
+    "n": 7938,
+    "n_src": 1483,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xec8daff690638f45595ae5d9e30c8eb9fecb2522",
+    "n": 7286,
+    "n_src": 1885,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xfb071837728455c581f370704b225ac9eabdfa4a",
+    "n": 6535,
+    "n_src": 6131,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xcf6efe6cad0f9428f2b5f95cff90122dcd3bb4bc",
+    "n": 5710,
+    "n_src": 4667,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x0c48250eb1f29491f1efbeec0261eb556f0973c7",
+    "n": 4017,
+    "n_src": 1323,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x6be550a8",
+  "calls_in_graph": 44392,
+  "n_dst": 12,
+  "top": [
+   {
+    "dst": "0xcb31a3d26a8e346fd0e6c8cf0dbb4b9e775f1a92",
+    "n": 12649,
+    "n_src": 1197,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xdb67ad20e4a131ccea0b4e560ef8cd7ab266905b",
+    "n": 10485,
+    "n_src": 886,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xdc13700db7f7cda382e10dba643574abded4fd5b",
+    "n": 9999,
+    "n_src": 1311,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x1e071380e7d0d6e16e0e6a2a8c990b45b13c8f90",
+    "n": 9949,
+    "n_src": 588,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x77ee54d9c485172438d0ac149be372a7c0e4309c",
+    "n": 644,
+    "n_src": 71,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xac9650d8",
+  "calls_in_graph": 524368,
+  "n_dst": 711,
+  "top": [
+   {
+    "dst": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+    "n": 267892,
+    "n_src": 19421,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe592427a0aece92de3edee1f18e0157c05861564",
+    "n": 73762,
+    "n_src": 9319,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V3: Router"
+   },
+   {
+    "dst": "0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45",
+    "n": 56942,
+    "n_src": 5535,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V3: Router 2"
+   },
+   {
+    "dst": "0x1d2b04f5008295918ba9c78b1e664fee8b444007",
+    "n": 22031,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x231b0ee14048e9dccd1d247744d114a4eb5e8e63",
+    "n": 14383,
+    "n_src": 6835,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x7b227022",
+  "calls_in_graph": 24013,
+  "n_dst": 1733,
+  "top": [
+   {
+    "dst": "0x5e0d808afc0f8a70ee7b3f51379b8107a3b574d8",
+    "n": 7515,
+    "n_src": 885,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xc9b77e5217992ad61124022f66a17b3b88888888",
+    "n": 1000,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe4d70fc7af37db7c5144ab005056b8b493dfae24",
+    "n": 710,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x2ec31068d6451510841578981081124a0f75cc64",
+    "n": 613,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x6704706304fb523c0be009303bf9cc52320ac706",
+    "n": 501,
+    "n_src": 162,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xf14fcbc8",
+  "calls_in_graph": 136885,
+  "n_dst": 26,
+  "top": [
+   {
+    "dst": "0x283af0b28c62c092c9727f1ee09c02ca627eb7f5",
+    "n": 69331,
+    "n_src": 30835,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x253553366da8546fc250f225fe3d25d0c782303b",
+    "n": 60753,
+    "n_src": 36732,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x7d311ccb3b4f5006a1215418bfc45961fc5609e4",
+    "n": 4972,
+    "n_src": 1210,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x344d42ad12bd2f7dc70dc3dc850ba233918044b7",
+    "n": 596,
+    "n_src": 100,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x56146633c6c9d3536eebbf0bcb1d5f20a788b82a",
+    "n": 412,
+    "n_src": 62,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xf7a16963",
+  "calls_in_graph": 68092,
+  "n_dst": 7,
+  "top": [
+   {
+    "dst": "0x283af0b28c62c092c9727f1ee09c02ca627eb7f5",
+    "n": 62966,
+    "n_src": 29238,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x7d311ccb3b4f5006a1215418bfc45961fc5609e4",
+    "n": 3977,
+    "n_src": 1019,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x1d6552e8f46fd509f3918a174fe62c34b42564ae",
+    "n": 600,
+    "n_src": 532,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x705bfbcfccde554e11df213bf6d463ea00dd57cc",
+    "n": 531,
+    "n_src": 468,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x2ca0969e10777a55b0685f164a6a3e3e94072e1b",
+    "n": 16,
+    "n_src": 15,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x5c11d795",
+  "calls_in_graph": 245051,
+  "n_dst": 41,
+  "top": [
+   {
+    "dst": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "n": 233026,
+    "n_src": 4845,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V2: Router 2"
+   },
+   {
+    "dst": "0x2ec705d306b51e486b1bc0d6ebee708e0661add1",
+    "n": 4646,
+    "n_src": 779,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xd9e1ce17f2641f24ae83637ab66a2cca9c378b9f",
+    "n": 1989,
+    "n_src": 104,
+    "ntype": "dex",
+    "ntype_rule": "label:sushiswap",
+    "entity_type": "dex",
+    "name": "SushiSwap: Router"
+   },
+   {
+    "dst": "0x03f7724180aa6b939894b5ca4314783b0b36b329",
+    "n": 1038,
+    "n_src": 316,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x11a2e73bada26f184e3d508186085c72217dc014",
+    "n": 945,
+    "n_src": 215,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x1509af71",
+  "calls_in_graph": 32929,
+  "n_dst": 7,
+  "top": [
+   {
+    "dst": "0xcb31a3d26a8e346fd0e6c8cf0dbb4b9e775f1a92",
+    "n": 9381,
+    "n_src": 960,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xdb67ad20e4a131ccea0b4e560ef8cd7ab266905b",
+    "n": 8405,
+    "n_src": 772,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x1e071380e7d0d6e16e0e6a2a8c990b45b13c8f90",
+    "n": 7629,
+    "n_src": 515,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xdc13700db7f7cda382e10dba643574abded4fd5b",
+    "n": 7254,
+    "n_src": 1076,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xdf3960c296dcac32fcddeed72fd00b373dd9f17f",
+    "n": 162,
+    "n_src": 29,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x05710966",
+  "calls_in_graph": 28901,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x4701fe4d6613eb77998f3d7d2a4ef90b6cb48726",
+    "n": 16958,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x237614c6289f283f5f9ccdd84e9001d4f6bc518b",
+    "n": 9182,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x08f2894b9d599780791f07ae339e1d33dac408e4",
+    "n": 2207,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x6b92b87db78200654d335699eaf2320aa9d3f23b",
+    "n": 554,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x5b6baa0d",
+  "calls_in_graph": 23378,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x70423fc4400c3dc01168ebe23f68d0f3ee9a0123",
+    "n": 23378,
+    "n_src": 842,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x75713a08",
+  "calls_in_graph": 72733,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x3328f7f4a1d1c57c35df56bbf0c9dcafca309c49",
+    "n": 72733,
+    "n_src": 6622,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x3d13f874",
+  "calls_in_graph": 102208,
+  "n_dst": 39,
+  "top": [
+   {
+    "dst": "0xf2d15c0a89428c9251d71a0e29b39ff1e86bce25",
+    "n": 80292,
+    "n_src": 79592,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x08c7676680f187a31241e83e6d44c03a98adab05",
+    "n": 14206,
+    "n_src": 13843,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x15c796d5575bfc8e8d7e285208c7ed4359507036",
+    "n": 1311,
+    "n_src": 1290,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x3b14e5c73e0a56d607a8688098326fd4b4292135",
+    "n": 820,
+    "n_src": 478,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x1687d6c8b66a3ba2c0dfa08067fba2cafd6d370f",
+    "n": 685,
+    "n_src": 575,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x49c36c07",
+  "calls_in_graph": 241734,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0x98c3d3183c4b8a650614ad179a1a98be0a8d6b8e",
+    "n": 211356,
+    "n_src": 6,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xc758d5718147c8c5bc440098d623cf8d96b95b83",
+    "n": 18533,
+    "n_src": 6,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x797a05dd6a8bfc1e1eaaa62e744d3aff197c46b1",
+    "n": 7985,
+    "n_src": 2,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xbc54cb8f702f6f404aa83d986ee793db5c4e5359",
+    "n": 3860,
+    "n_src": 2,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x9013ffa2",
+  "calls_in_graph": 44145,
+  "n_dst": 3,
+  "top": [
+   {
+    "dst": "0xd4315668aa1d88b4c581ec6fa902e131286dd0ab",
+    "n": 44029,
+    "n_src": 3,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x8b0320cb8732b43e2f00a60991d107c4858229bc",
+    "n": 81,
+    "n_src": 2,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x49b31a0ceb174b08989337a0fca985cf295f7ad7",
+    "n": 35,
+    "n_src": 2,
+    "ntype": "dex",
+    "ntype_rule": "rule3b:iface_univ2_pair",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x84bb1e42",
+  "calls_in_graph": 133848,
+  "n_dst": 550,
+  "top": [
+   {
+    "dst": "0x165bd6e2ae984d9c13d94808e9a6ba2b7348c800",
+    "n": 4931,
+    "n_src": 4570,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x33edfa311fd59942bdc7713a6e45feece9c459c8",
+    "n": 4926,
+    "n_src": 4572,
+    "ntype": "nft",
+    "ntype_rule": "rule5:transfer_4topic",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xc9a6d49776ce2178301baa32951565ed5e15cd0f",
+    "n": 3953,
+    "n_src": 3486,
+    "ntype": "nft",
+    "ntype_rule": "rule5:transfer_4topic",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe4afaeb75e2e33fe708639cf72b4f835eebb8d18",
+    "n": 3310,
+    "n_src": 3051,
+    "ntype": "nft",
+    "ntype_rule": "rule5:transfer_4topic",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xa6e421a14f5068a07a8cb8c29e37dd72d919fbbd",
+    "n": 2640,
+    "n_src": 1925,
+    "ntype": "nft",
+    "ntype_rule": "rule5:transfer_4topic",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x00020c80",
+  "calls_in_graph": 27072,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x2d2a7d56773ae7d5c7b9f1b57f7be05039447b4d",
+    "n": 15872,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x4870525eae23fceb31df613d179ef6275e1b93a9",
+    "n": 11200,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x381b4682",
+  "calls_in_graph": 61817,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x5954ab967bc958940b7eb73ee84797dc8a2afbb9",
+    "n": 61817,
+    "n_src": 3263,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xe0347e4f",
+  "calls_in_graph": 23736,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x5954ab967bc958940b7eb73ee84797dc8a2afbb9",
+    "n": 23736,
+    "n_src": 1573,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x020965d0",
+  "calls_in_graph": 25152,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0xd1742b3c4fbb096990c8950fa635aec75b30781a",
+    "n": 24946,
+    "n_src": 3,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x01372be9616ff00469d3e509b77d6960af757180",
+    "n": 206,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x741143fb",
+  "calls_in_graph": 25751,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x6f1cdbbb4d53d226cf4b917bf768b94acbab6168",
+    "n": 25751,
+    "n_src": 26,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x3ccfd60b",
+  "calls_in_graph": 45596,
+  "n_dst": 4134,
+  "top": [
+   {
+    "dst": "0x7623e9dc0da6ff821ddb9ebaba794054e078f8c4",
+    "n": 5918,
+    "n_src": 5508,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xcf6689206b4dd14f52182a52d4a93f129c4c7307",
+    "n": 2886,
+    "n_src": 2509,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x06450dee7fd2fb8e39061434babcfc05599a6fb8",
+    "n": 2368,
+    "n_src": 1508,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x0e42acbd23faee03249daff896b78d7e79fbd58e",
+    "n": 1747,
+    "n_src": 1546,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb",
+    "n": 1497,
+    "n_src": 531,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:transfer_3topic",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x6ba4c138",
+  "calls_in_graph": 32781,
+  "n_dst": 108,
+  "top": [
+   {
+    "dst": "0x59b72fdb45b3182c8502cc297167fe4f821f332d",
+    "n": 10049,
+    "n_src": 2820,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x7561deaf4ecf96dc9f0d50b4136046979acdad3e",
+    "n": 4582,
+    "n_src": 780,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xf30a9cd4cd1fd9ea3270afcecde5fece34bc4aca",
+    "n": 1914,
+    "n_src": 922,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x5946aeaab44e65eb370ffaa6a7ef2218cff9b47d",
+    "n": 1441,
+    "n_src": 1320,
+    "ntype": "nft",
+    "ntype_rule": "rule5:transfer_4topic",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x36e5913bf48ccbd361875d09c0a20a4c144da896",
+    "n": 1052,
+    "n_src": 466,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x00640061",
+  "calls_in_graph": 41999,
+  "n_dst": 3592,
+  "top": [
+   {
+    "dst": "0x600c421496ef62069545bde1abbf5964a4ef6618",
+    "n": 731,
+    "n_src": 5,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x1ca002b0ca47d27504fd533d64088d207c1bb2e0",
+    "n": 566,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x25f1125417aa9d9366630a62db3c75581dd657dd",
+    "n": 547,
+    "n_src": 6,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x899d074dce6a34de94b0ecbbe903525902dc5a1c",
+    "n": 507,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x369615bc57975b06c418f42d3fda3754a385b97b",
+    "n": 432,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x00020000",
+  "calls_in_graph": 32509,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x4870525eae23fceb31df613d179ef6275e1b93a9",
+    "n": 17279,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x2d2a7d56773ae7d5c7b9f1b57f7be05039447b4d",
+    "n": 15230,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x40c10f19",
+  "calls_in_graph": 46256,
+  "n_dst": 366,
+  "top": [
+   {
+    "dst": "0x123641751a9ba1502522ef8936a18e101ca6acd5",
+    "n": 10440,
+    "n_src": 2821,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x85da3727b0be6096654691d26939f62526ad7ffe",
+    "n": 4378,
+    "n_src": 3118,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xed20be8fd0addbc4af850a3309893b3b499f802a",
+    "n": 2737,
+    "n_src": 2304,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x6480db35ae283a54659879d77b2197bb206eeb3e",
+    "n": 1887,
+    "n_src": 1,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xa10483cb6e30763725bf8bb4343e29222bb9ce07",
+    "n": 1708,
+    "n_src": 871,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x521da65d",
+  "calls_in_graph": 42098,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x7e0905d9ca2d1a8f654402eb3a2409a9d7a6992e",
+    "n": 42041,
+    "n_src": 169,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x2ef3216e95e2b7c8e378ae64534100e69598f955",
+    "n": 57,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x760f2a0b",
+  "calls_in_graph": 35396,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0xc2c862322e9c97d6244a3506655da95f05246fd8",
+    "n": 19972,
+    "n_src": 10942,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x178a86d36d89c7fdebea90b739605da7b131ff6a",
+    "n": 15424,
+    "n_src": 3854,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xb6f9de95",
+  "calls_in_graph": 5325507,
+  "n_dst": 72,
+  "top": [
+   {
+    "dst": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "n": 4500270,
+    "n_src": 88244,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V2: Router 2"
+   },
+   {
+    "dst": "0x80a64c6d7f12c47b7c66c5b4e20e72bc1fcd5d9e",
+    "n": 785498,
+    "n_src": 23673,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xaff19f821cf93fe10af0f84ff1cd208ccb6b5f23",
+    "n": 14481,
+    "n_src": 703,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x03f7724180aa6b939894b5ca4314783b0b36b329",
+    "n": 7908,
+    "n_src": 2861,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x38a868000000a600a300867c596d400d79970500",
+    "n": 6187,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x76f892b7",
+  "calls_in_graph": 86529,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0x82b7c46503a494f5b5fcb77deecbfa3b11d5e1af",
+    "n": 62485,
+    "n_src": 154,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x323ff0dda1d42f5fe68a9493929a04fac6e74547",
+    "n": 24044,
+    "n_src": 53,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xf812b9a4",
+  "calls_in_graph": 39016,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x3819f64f282bf135d62168c1e513280daf905e06",
+    "n": 39016,
+    "n_src": 2476,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x791ac947",
+  "calls_in_graph": 5053552,
+  "n_dst": 79,
+  "top": [
+   {
+    "dst": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "n": 4312671,
+    "n_src": 104331,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V2: Router 2"
+   },
+   {
+    "dst": "0x80a64c6d7f12c47b7c66c5b4e20e72bc1fcd5d9e",
+    "n": 595380,
+    "n_src": 22446,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x2ec705d306b51e486b1bc0d6ebee708e0661add1",
+    "n": 77565,
+    "n_src": 4897,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x11a2e73bada26f184e3d508186085c72217dc014",
+    "n": 16440,
+    "n_src": 1876,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xaff19f821cf93fe10af0f84ff1cd208ccb6b5f23",
+    "n": 12493,
+    "n_src": 684,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x9a1fc3a7",
+  "calls_in_graph": 747089,
+  "n_dst": 12,
+  "top": [
+   {
+    "dst": "0x000000000000ad05ccc4f10045630fb830b95127",
+    "n": 745249,
+    "n_src": 101153,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe545c3cd397be0243475af52bcff8c64e9ead5d7",
+    "n": 1723,
+    "n_src": 35,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x0b202c10bc6a9a3d3602711cc5e3b935f634f35d",
+    "n": 59,
+    "n_src": 21,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x1ec6a42f4b9b67cc4e8f6efe079cfa286e12ce11",
+    "n": 33,
+    "n_src": 4,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x000000000000000000000000000000000000dead",
+    "n": 7,
+    "n_src": 7,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xc18a84bc",
+  "calls_in_graph": 44299,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x000000000dfde7deaf24138722987c9a6991e2d4",
+    "n": 44299,
+    "n_src": 6,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x8279e760",
+  "calls_in_graph": 34486,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x5954ab967bc958940b7eb73ee84797dc8a2afbb9",
+    "n": 34486,
+    "n_src": 4352,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x52bbbe29",
+  "calls_in_graph": 25458,
+  "n_dst": 3,
+  "top": [
+   {
+    "dst": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+    "n": 25403,
+    "n_src": 8752,
+    "ntype": "dex",
+    "ntype_rule": "label:balancer",
+    "entity_type": "dex",
+    "name": "Balancer: Vault"
+   },
+   {
+    "dst": "0xdcdbf71a870cc60c6f9b621e28a7d3ffd6dd4965",
+    "n": 53,
+    "n_src": 42,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "n": 2,
+    "n_src": 1,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V2: Router 2"
+   }
+  ]
+ },
+ {
+  "method_id": "0x379607f5",
+  "calls_in_graph": 34051,
+  "n_dst": 147,
+  "top": [
+   {
+    "dst": "0x0000000895cb182e6f983eb4d8b4e0aa0b31ae4c",
+    "n": 3761,
+    "n_src": 215,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x76caeb9d8503e6b82677927b99f07795d8d206af",
+    "n": 2176,
+    "n_src": 2144,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x3f64bced4cc5e47f2262791d4e1caedabac59bb9",
+    "n": 1918,
+    "n_src": 1887,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x42aa6f8a7402871f7c1b9458b8289782d5380fa9",
+    "n": 1481,
+    "n_src": 937,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x3d320286e014c3e1ce99af6d6b00f0c1d63e3000",
+    "n": 1432,
+    "n_src": 1235,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x6a627842",
+  "calls_in_graph": 65331,
+  "n_dst": 110,
+  "top": [
+   {
+    "dst": "0x2ecba91da63c29ea80fbe7b52632ca2d1f8e5be0",
+    "n": 6669,
+    "n_src": 2745,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xf88b3f543055aa8746383252ead672cee96a9b51",
+    "n": 5983,
+    "n_src": 3470,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xe9d5ecdaf2797e84ef21743521b39b400554a8f9",
+    "n": 5415,
+    "n_src": 4949,
+    "ntype": "nft",
+    "ntype_rule": "rule5:is_erc721",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x37bab2bede1c8941865c1ad82234a05435c90627",
+    "n": 5177,
+    "n_src": 542,
+    "ntype": "erc20",
+    "ntype_rule": "rule6:is_erc20",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x99027c41f74b38862f53bda999881d8389fc6a92",
+    "n": 5141,
+    "n_src": 1381,
+    "ntype": "nft",
+    "ntype_rule": "rule4:erc1155_events",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x65746801",
+  "calls_in_graph": 29579,
+  "n_dst": 10,
+  "top": [
+   {
+    "dst": "0xa3c66393049fab4830c330dfe658f94a4de0a122",
+    "n": 29561,
+    "n_src": 4933,
+    "ntype": "nft",
+    "ntype_rule": "rule5:transfer_4topic",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xcbe80c1faf915cde4c685b7116a68b47a25da326",
+    "n": 10,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x959b4dfc1b0c8ab26aca4600acb87a6d982256e4",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x02bccc500dd3425b96edbbee5e121da7d4b422bc",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x7eb5ea7ca064545ce24e9338b9065a5e837a3e43",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x3a127029",
+  "calls_in_graph": 49518,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x000000000005af2ddc1a93a03e9b7014064d3b8d",
+    "n": 49518,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x5b1f763f",
+  "calls_in_graph": 33305,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0xe008e45935ab51db7e7d3d673d82b6d81200a0c2",
+    "n": 33305,
+    "n_src": 1,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x66b210ac",
+  "calls_in_graph": 225757,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0xb517850510997a34b4ddc8c3797b4f83fad510c4",
+    "n": 225756,
+    "n_src": 7871,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xc529ac81cac6b02b7b321ed5b6cd8744a7a0ab98",
+    "n": 1,
+    "n_src": 1,
+    "ntype": "eoa",
+    "ntype_rule": "rule2:no_contract",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x8b886bf2",
+  "calls_in_graph": 30403,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0xdaf1695c41327b61b9b9965ac6a5843a3198cf07",
+    "n": 30403,
+    "n_src": 22116,
+    "ntype": "bridge",
+    "ntype_rule": "label:bridge",
+    "entity_type": "bridge",
+    "name": "Manta Pacific: New Paradigm Bridge"
+   }
+  ]
+ },
+ {
+  "method_id": "0x21938f75",
+  "calls_in_graph": 50176,
+  "n_dst": 1,
+  "top": [
+   {
+    "dst": "0x8967ba97f39334c9e6f8e34b8a3d7556306af568",
+    "n": 50176,
+    "n_src": 3519,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xc032dc30",
+  "calls_in_graph": 29028,
+  "n_dst": 4,
+  "top": [
+   {
+    "dst": "0xf1a0b1dcda71826f507fb22a5419a9d97ef9e238",
+    "n": 20138,
+    "n_src": 340,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x6af422f2f375f3a43182a1b743e72e608fe0b1d4",
+    "n": 6026,
+    "n_src": 298,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xcdbab0eb5325ac82bb684a185ba84dbdc8d5e4d3",
+    "n": 2093,
+    "n_src": 183,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x657c86d5b8c7af851ffdc347320b97ae712ed9a2",
+    "n": 771,
+    "n_src": 107,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0xded9382a",
+  "calls_in_graph": 30129,
+  "n_dst": 30,
+  "top": [
+   {
+    "dst": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+    "n": 26736,
+    "n_src": 16175,
+    "ntype": "dex",
+    "ntype_rule": "label:dex",
+    "entity_type": "dex",
+    "name": "Uniswap V2: Router 2"
+   },
+   {
+    "dst": "0xd9e1ce17f2641f24ae83637ab66a2cca9c378b9f",
+    "n": 1902,
+    "n_src": 1142,
+    "ntype": "dex",
+    "ntype_rule": "label:sushiswap",
+    "entity_type": "dex",
+    "name": "SushiSwap: Router"
+   },
+   {
+    "dst": "0x03f7724180aa6b939894b5ca4314783b0b36b329",
+    "n": 782,
+    "n_src": 531,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xa79882a5bcd455c6e582dad43f3f3f2c9c8264eb",
+    "n": 204,
+    "n_src": 142,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0x7de8063e9fb43321d2100e8ddae5167f56a50060",
+    "n": 127,
+    "n_src": 31,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ },
+ {
+  "method_id": "0x06bb5402",
+  "calls_in_graph": 56935,
+  "n_dst": 2,
+  "top": [
+   {
+    "dst": "0xad3b67bca8935cb510c8d18bd45f0b94f54a968f",
+    "n": 55229,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   },
+   {
+    "dst": "0xcb13e91f957de7fb5f77a7e933fe04bc464f895d",
+    "n": 1706,
+    "n_src": 2,
+    "ntype": "contract_other",
+    "ntype_rule": "rule9:other",
+    "entity_type": null,
+    "name": null
+   }
+  ]
+ }
+]

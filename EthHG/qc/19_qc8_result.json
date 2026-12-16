@@ -1,0 +1,42 @@
+{
+ "source": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api",
+ "block_range": [
+  16308190,
+  18908894
+ ],
+ "threshold_missing": 0.2,
+ "by_family": {
+  "erc20_transfer": {
+   "explorer_in_nodeset": 1534,
+   "found": 1534,
+   "explorer_all": 1551,
+   "missing_share": 0.0,
+   "pass": true
+  },
+  "internal": {
+   "explorer_in_nodeset": 627,
+   "found": 627,
+   "explorer_all": 627,
+   "missing_share": 0.0,
+   "pass": true
+  },
+  "nft_transfer": {
+   "explorer_in_nodeset": 296,
+   "found": 296,
+   "explorer_all": 297,
+   "missing_share": 0.0,
+   "pass": true
+  },
+  "tx": {
+   "explorer_in_nodeset": 2322,
+   "found": 2322,
+   "explorer_all": 2322,
+   "missing_share": 0.0,
+   "pass": true
+  }
+ },
+ "graph_edges_total": 4790,
+ "graph_not_in_explorer_total": 11,
+ "ok": true,
+ "missing_examples": {}
+}

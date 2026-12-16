@@ -1,0 +1,710 @@
+[
+ {
+  "sighash_cluster": "4f9f15f57ddd6f768000473be4f54d909b3da139adf53749c007ec4cf24c3368",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 2244
+ },
+ {
+  "sighash_cluster": "f02bb1ce89427e338c3d7b9d09db831b776246e61ec672273670e1bfd69ffc26",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 508
+ },
+ {
+  "sighash_cluster": "419a65a2aff72ac9fd2d4f46f039543544e938c5e70de7ce855b8db56941fc47",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 208
+ },
+ {
+  "sighash_cluster": "f65c977259bf30c29d8dc631327b3425e7791fcdaa0d8cd3459d3dac0f1496f1",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 105
+ },
+ {
+  "sighash_cluster": "7d129c79f1743916ad223dc785783ef2ad0affaac0ecdd268a5fdc187aff901b",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 23
+ },
+ {
+  "sighash_cluster": "e80f40273e80df9c702a5d8e8c23b252416734e61de34a8874920800831a5375",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 117
+ },
+ {
+  "sighash_cluster": "55e01d1821956c067fd10fb621f6c0232ad2c041c266043a9bcfa812d407d847",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 69
+ },
+ {
+  "sighash_cluster": "840db78ec389a7f2f0be811d2457d4527bf8a29a1a44c8a60a7149dd7ba4d61c",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 88
+ },
+ {
+  "sighash_cluster": "99518e0602b40b9234ceb49b3034e601a9cab9df4ecc802999817ce932fa0624",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 15
+ },
+ {
+  "sighash_cluster": "9465a6667475a34ff8c9057eb3dbd6560abaa2fddee778c8fe4e936d38230394",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 165
+ },
+ {
+  "sighash_cluster": "0c45e4a86b5749ed52855a6f63ee200cc26200e8c80c897463f94855e1004cb0",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 22
+ },
+ {
+  "sighash_cluster": "58ca1fd06d40eef539eb17a7b7e00aec718a6b1aabb8d7efe8b72092bd65b273",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 79
+ },
+ {
+  "sighash_cluster": "4f9f15f57ddd6f768000473be4f54d909b3da139adf53749c007ec4cf24c3368",
+  "rule": "rule3",
+  "ntype": "spam_token",
+  "n": 29
+ },
+ {
+  "sighash_cluster": "b0332be6ad62141d7801798ae6138c686d11535df474ce27610f81eaca8f59f7",
+  "rule": "rule3b",
+  "ntype": "dex",
+  "n": 44
+ },
+ {
+  "sighash_cluster": "7c0f7eeaa6a3712793c0435d36e75ba048f5762f61d8c1fe1990bbf6ece39be4",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 9
+ },
+ {
+  "sighash_cluster": "6c7c0c456a6035b6ca83e955bbadfabee361d107ee14d141d582cf2dd8759716",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 8
+ },
+ {
+  "sighash_cluster": "6af8f5121a3409f4e948e540589e3a79f7be608e92db136964fef6ddec7f4645",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 2
+ },
+ {
+  "sighash_cluster": "a549bcc583c6857729ebea557a033acbae312c7d7335b1d43a8b73ad13ab7328",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 30
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "label",
+  "ntype": "dex",
+  "n": 2
+ },
+ {
+  "sighash_cluster": "9465a6667475a34ff8c9057eb3dbd6560abaa2fddee778c8fe4e936d38230394",
+  "rule": "rule3",
+  "ntype": "spam_token",
+  "n": 9
+ },
+ {
+  "sighash_cluster": "4f9f15f57ddd6f768000473be4f54d909b3da139adf53749c007ec4cf24c3368",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 1
+ },
+ {
+  "sighash_cluster": "55e01d1821956c067fd10fb621f6c0232ad2c041c266043a9bcfa812d407d847",
+  "rule": "rule3",
+  "ntype": "spam_token",
+  "n": 1
+ },
+ {
+  "sighash_cluster": "6af8f5121a3409f4e948e540589e3a79f7be608e92db136964fef6ddec7f4645",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 4
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "label",
+  "ntype": "bridge",
+  "n": 17
+ },
+ {
+  "sighash_cluster": "cd71376e26c45b402b7496a73fd27f7c9a9d6c0a1727f1f2574a0ce2a4041765",
+  "rule": "label",
+  "ntype": "bridge",
+  "n": 1
+ },
+ {
+  "sighash_cluster": "8755cf766a3d431df2cd81685dbc6ad36f546b29c7c0cda14377cdf5083d5546",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 6
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 804
+ },
+ {
+  "sighash_cluster": "dc4ccd057eb36a99cedcc285820c7a7e93b8076e4b501d2182b724999152a6c1",
+  "rule": "rule3b",
+  "ntype": "dex",
+  "n": 4215
+ },
+ {
+  "sighash_cluster": "dd555e9a7115f681b97092ce6a747a3361ed613806f79f15e1cd0fa964c2a487",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 13
+ },
+ {
+  "sighash_cluster": "77937630b31e3a5ff4f8d532273b262401ed3b35624b01b011f82f0a7dc87dea",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 56
+ },
+ {
+  "sighash_cluster": "682ad3dad43a719e7a18ea43875484a8ac53e26692d317453942a6ef5d230608",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 20
+ },
+ {
+  "sighash_cluster": "912b5c807d321208a2cd69728933c8678f4929f8b443fd45eb9c84ddf1b9036d",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 29
+ },
+ {
+  "sighash_cluster": "7c4373cb984785c4b71cfd00cf7d239db9deea92a6f65ec443a33c59ef6ee787",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 135
+ },
+ {
+  "sighash_cluster": "4dc9de2baf40d3f414072119e94f3561a78df5726ce9069af3d3bc83a62e52ca",
+  "rule": "label",
+  "ntype": "exchange",
+  "n": 3
+ },
+ {
+  "sighash_cluster": "419a65a2aff72ac9fd2d4f46f039543544e938c5e70de7ce855b8db56941fc47",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 334
+ },
+ {
+  "sighash_cluster": "37343cd5a0aae375d42044ec794ec858109dbf9d36ffa041ddad79f5485875d0",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 26
+ },
+ {
+  "sighash_cluster": "9e4386982eac689301fed0a6e80cb625b4274c3cc3d69fffa85cc3761ce0245d",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 49
+ },
+ {
+  "sighash_cluster": "e80f40273e80df9c702a5d8e8c23b252416734e61de34a8874920800831a5375",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 54
+ },
+ {
+  "sighash_cluster": "97eb69d194acb907760f4afa606369a8feca7d4cbf256dba01062d3ef8e38573",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 47
+ },
+ {
+  "sighash_cluster": "3ef0323713b9593a947dac17a7621c2a3dda44dc1806d9d8b367565b20df6014",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 67
+ },
+ {
+  "sighash_cluster": "99b6f301e4567bc2334f8ad8962313caedb0256128aeac277553bd1a73c2fa54",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 101
+ },
+ {
+  "sighash_cluster": "3d9b9e82fb63e3fb019ad3186df03357e1a8f7c2a35a162af4bdca59ff13e49e",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 24
+ },
+ {
+  "sighash_cluster": "70f21be9cbc19857bb008b0f265fb34f2a73bcd90d7ace8b6ea8a05a0ee401c1",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 78
+ },
+ {
+  "sighash_cluster": "bafbc3c0a7d507dfba733bc696826d00105d28d01e929e5f1bd559a760f8f265",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 67
+ },
+ {
+  "sighash_cluster": "2c1b58200f892231c6fb3a7cd220bedeb6c8536dddecc08aafa69f07ffa4d2e8",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 44
+ },
+ {
+  "sighash_cluster": "41d624dad9c1a596c1f6aee24f16165f9e85776c2200706abb4737c4980ba023",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 20
+ },
+ {
+  "sighash_cluster": "84347e4f6096fc18f0ecf6be5684ab81674b3a8beb8d39b031d31f64d85d93dc",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 21
+ },
+ {
+  "sighash_cluster": "cd71376e26c45b402b7496a73fd27f7c9a9d6c0a1727f1f2574a0ce2a4041765",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 64
+ },
+ {
+  "sighash_cluster": "1298bebab868ac1f1f36d6d428e9879aaa9037212dbe238fc84f9d92c6f505b1",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 22
+ },
+ {
+  "sighash_cluster": "0485852aea152b5f752dda335bd897dec005cfab19d460250c29bc4db67834f2",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 30
+ },
+ {
+  "sighash_cluster": "7c0f7eeaa6a3712793c0435d36e75ba048f5762f61d8c1fe1990bbf6ece39be4",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 4
+ },
+ {
+  "sighash_cluster": "4187f6195f346ce8bfaae9b770725bfdb4b29f37c1052ffb337048ceff931428",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 13
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "label",
+  "ntype": "mixer",
+  "n": 1
+ },
+ {
+  "sighash_cluster": "5f3daabaa70941c9ef8165bddd330d395b9f4d68f13c9b15a7d8a7d04aa29ff7",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 97
+ },
+ {
+  "sighash_cluster": "965c3c5069e6abdee6feea2a26eda9595f4679e7a55e174a7d1702485afc5d1b",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 357
+ },
+ {
+  "sighash_cluster": "4f9f15f57ddd6f768000473be4f54d909b3da139adf53749c007ec4cf24c3368",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 212
+ },
+ {
+  "sighash_cluster": "99b6f301e4567bc2334f8ad8962313caedb0256128aeac277553bd1a73c2fa54",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 581
+ },
+ {
+  "sighash_cluster": "65eb5306d62b2b372747bfed774f241b8197402f3fed932d4519a34361a395f4",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 40
+ },
+ {
+  "sighash_cluster": "068b51e543282ed24f880ca416ab9b863a69f300ef36a06ae607889f22fac39b",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 78
+ },
+ {
+  "sighash_cluster": "2a232b6be015e584d88c954c15f6bfafd6e3bdcf1c6faaef6a67e5d2a06b57b6",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 109
+ },
+ {
+  "sighash_cluster": "419a65a2aff72ac9fd2d4f46f039543544e938c5e70de7ce855b8db56941fc47",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 149
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 478
+ },
+ {
+  "sighash_cluster": "e615513513750c45e18fdfa4d99a7798fa43ca237f9fa8ae539433148a95bd50",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 169
+ },
+ {
+  "sighash_cluster": "55e01d1821956c067fd10fb621f6c0232ad2c041c266043a9bcfa812d407d847",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 14
+ },
+ {
+  "sighash_cluster": "83b0632a9bbb7d6b85a97e928a960939ad3d6db54307e66c68653cb63d82c33e",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 38
+ },
+ {
+  "sighash_cluster": "846fffc60dae2f64940052b36bfc677f402cbdabf332f2e3f51dc2fa613d6bcd",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 210
+ },
+ {
+  "sighash_cluster": "6c7c0c456a6035b6ca83e955bbadfabee361d107ee14d141d582cf2dd8759716",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 4
+ },
+ {
+  "sighash_cluster": "a1c42e82fb4ca99aafa1ccc6d8bb538970b8000dfe828edea001bcb75a3fb564",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 47
+ },
+ {
+  "sighash_cluster": "e69021456140287163dfc9b403cfa35d43c9c37145b4ff3af8a82602a25d098c",
+  "rule": "rule3",
+  "ntype": "spam_token",
+  "n": 5
+ },
+ {
+  "sighash_cluster": "7c0f7eeaa6a3712793c0435d36e75ba048f5762f61d8c1fe1990bbf6ece39be4",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 22
+ },
+ {
+  "sighash_cluster": "419a65a2aff72ac9fd2d4f46f039543544e938c5e70de7ce855b8db56941fc47",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 28
+ },
+ {
+  "sighash_cluster": "5e6dbe6fed69d6dd41df13241a33cd50c0b65ce94379ec0948de66ffcdc451bb",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 25
+ },
+ {
+  "sighash_cluster": "a70a8e6e0db7dcd2dae5b6cc7bcbb80e9420f6c3c38b51f0ca88ff1d3e18d3af",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 21
+ },
+ {
+  "sighash_cluster": "6c674f9f9c4ba7d64d991bfbd4209edd65b2eda988f596588e8e4f15ee5d151d",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 27
+ },
+ {
+  "sighash_cluster": "e80f40273e80df9c702a5d8e8c23b252416734e61de34a8874920800831a5375",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 27
+ },
+ {
+  "sighash_cluster": "6af8f5121a3409f4e948e540589e3a79f7be608e92db136964fef6ddec7f4645",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 26
+ },
+ {
+  "sighash_cluster": "8755cf766a3d431df2cd81685dbc6ad36f546b29c7c0cda14377cdf5083d5546",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 23
+ },
+ {
+  "sighash_cluster": "57e928f7e3326afd51dbcbe481cb0128ac3a30a4a6cbbdd2f5e413a3e800f41b",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 23
+ },
+ {
+  "sighash_cluster": "99518e0602b40b9234ceb49b3034e601a9cab9df4ecc802999817ce932fa0624",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 25
+ },
+ {
+  "sighash_cluster": "e80f40273e80df9c702a5d8e8c23b252416734e61de34a8874920800831a5375",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 14
+ },
+ {
+  "sighash_cluster": "e69021456140287163dfc9b403cfa35d43c9c37145b4ff3af8a82602a25d098c",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 17
+ },
+ {
+  "sighash_cluster": "1e0cb98cc8d57ce214a52c2a215f2d269d7d2df17af738e8472aa892787ef4a5",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 20
+ },
+ {
+  "sighash_cluster": "dd555e9a7115f681b97092ce6a747a3361ed613806f79f15e1cd0fa964c2a487",
+  "rule": "label",
+  "ntype": "bridge",
+  "n": 1
+ },
+ {
+  "sighash_cluster": "0485852aea152b5f752dda335bd897dec005cfab19d460250c29bc4db67834f2",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 4
+ },
+ {
+  "sighash_cluster": "4187f6195f346ce8bfaae9b770725bfdb4b29f37c1052ffb337048ceff931428",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 12
+ },
+ {
+  "sighash_cluster": "9465a6667475a34ff8c9057eb3dbd6560abaa2fddee778c8fe4e936d38230394",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 1
+ },
+ {
+  "sighash_cluster": "cd71376e26c45b402b7496a73fd27f7c9a9d6c0a1727f1f2574a0ce2a4041765",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 10
+ },
+ {
+  "sighash_cluster": "7c0f7eeaa6a3712793c0435d36e75ba048f5762f61d8c1fe1990bbf6ece39be4",
+  "rule": "label",
+  "ntype": "exchange",
+  "n": 1
+ },
+ {
+  "sighash_cluster": "419a65a2aff72ac9fd2d4f46f039543544e938c5e70de7ce855b8db56941fc47",
+  "rule": "rule3",
+  "ntype": "spam_token",
+  "n": 4
+ },
+ {
+  "sighash_cluster": "7c0f7eeaa6a3712793c0435d36e75ba048f5762f61d8c1fe1990bbf6ece39be4",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 2
+ },
+ {
+  "sighash_cluster": "0ec9d0b3b2d27ef93d83ff38d14fea1d292d5eaa6817734362a145fd6b0b188e",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 320
+ },
+ {
+  "sighash_cluster": "1e07c78cb2f6a83b24182ee63a005d0575e088635d5c2133e3a86281c26c4f35",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 559
+ },
+ {
+  "sighash_cluster": "80d596a53e11b117894c2cd8f7e72d4876588cda103953bf0f42899b186af499",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 99
+ },
+ {
+  "sighash_cluster": "4f9f15f57ddd6f768000473be4f54d909b3da139adf53749c007ec4cf24c3368",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 1514
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 246
+ },
+ {
+  "sighash_cluster": "5794a208f602db30da7773f1aa6cd0b6768ce5b2d27da95b942c49e787a5dd36",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 350
+ },
+ {
+  "sighash_cluster": "0556966c1fb2252ee9f2a655b81c6b1091c7e35e9ba33e097abefaf7301fc40a",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 49
+ },
+ {
+  "sighash_cluster": "631ba54cd66addb0a637aa2d7c84a2831f5d298765b14976cac4f16fe06c3a3a",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 298
+ },
+ {
+  "sighash_cluster": "de7a49ed4bc1474a17a95cb223b654624ef1171f03d826d07bcc46a405d41f96",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 21
+ },
+ {
+  "sighash_cluster": "cd71376e26c45b402b7496a73fd27f7c9a9d6c0a1727f1f2574a0ce2a4041765",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 111
+ },
+ {
+  "sighash_cluster": "efb9108f61894c6aa547d856e5aa9a76c60dbbae00063f5e5f08800e3459b232",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 360
+ },
+ {
+  "sighash_cluster": "4187f6195f346ce8bfaae9b770725bfdb4b29f37c1052ffb337048ceff931428",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 101
+ },
+ {
+  "sighash_cluster": "fbafe1d3dac06a133420682f8d08c9c7ccba921379bebea4f7e9a2af0bb36754",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 33
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 69
+ },
+ {
+  "sighash_cluster": "de040f335dc685f4345a01dd838744acd2f3a87c42fbaefc79cfaf53a050f76d",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 56
+ },
+ {
+  "sighash_cluster": "2c4904269149f8f3f56d9205b6b8f3d72054103f860c04763ecd732d83793f1c",
+  "rule": "rule3",
+  "ntype": "spam_token",
+  "n": 7
+ },
+ {
+  "sighash_cluster": "8b84284c79574a665bc690e56a3175bc55cba6cdab8b328d3b080b54deb78ff7",
+  "rule": "rule8",
+  "ntype": "smart_wallet",
+  "n": 43
+ },
+ {
+  "sighash_cluster": "6c7c0c456a6035b6ca83e955bbadfabee361d107ee14d141d582cf2dd8759716",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 10
+ },
+ {
+  "sighash_cluster": "9665d797006174723b542dd516fabb838a2a2714fc14556d1c031c5698f66dc7",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 52
+ },
+ {
+  "sighash_cluster": "cd71376e26c45b402b7496a73fd27f7c9a9d6c0a1727f1f2574a0ce2a4041765",
+  "rule": "rule4",
+  "ntype": "nft",
+  "n": 5
+ },
+ {
+  "sighash_cluster": "4dc9de2baf40d3f414072119e94f3561a78df5726ce9069af3d3bc83a62e52ca",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 105
+ },
+ {
+  "sighash_cluster": "3e2ad2f2e2dabf44b4431b930a5fa198ce3ac3f04fc92bebe7e893b7ee8e673c",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 66
+ },
+ {
+  "sighash_cluster": "6af8f5121a3409f4e948e540589e3a79f7be608e92db136964fef6ddec7f4645",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 12
+ },
+ {
+  "sighash_cluster": "0485852aea152b5f752dda335bd897dec005cfab19d460250c29bc4db67834f2",
+  "rule": "rule6",
+  "ntype": "erc20",
+  "n": 5
+ },
+ {
+  "sighash_cluster": "877381740376629a4722a15462153f340588cf0da02bce81724c5a0d57e25d92",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 21
+ },
+ {
+  "sighash_cluster": "dd555e9a7115f681b97092ce6a747a3361ed613806f79f15e1cd0fa964c2a487",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 8
+ },
+ {
+  "sighash_cluster": "bafbc3c0a7d507dfba733bc696826d00105d28d01e929e5f1bd559a760f8f265",
+  "rule": "rule9",
+  "ntype": "contract_other",
+  "n": 5
+ },
+ {
+  "sighash_cluster": "8755cf766a3d431df2cd81685dbc6ad36f546b29c7c0cda14377cdf5083d5546",
+  "rule": "rule5",
+  "ntype": "nft",
+  "n": 10
+ }
+]
