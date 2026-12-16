@@ -1,0 +1,24 @@
+{
+ "methods_reviewed": 75,
+ "methods_changed": 9,
+ "edges_changing_etype": 1210150,
+ "share_of_call_edges": 0.0081,
+ "share_of_clean_edges": 0.00236,
+ "moves": {
+  "call_swap->call_nft_ops": 782485,
+  "call_other->call_nft_ops": 133848,
+  "call_other->call_swap": 177426,
+  "call_swap->call_other": 86262,
+  "call_approve_permit->call_deposit_withdraw": 30129
+ },
+ "clusters_reviewed": 70,
+ "clusters_named": 12,
+ "nodes_changing_ntype": 1875,
+ "rule9_nodes_in_clusters": 6628,
+ "renamed_to": {
+  "dex": 0,
+  "smart_wallet": 1870,
+  "nft": 5
+ },
+ "note": "Đồ thị v1 dựng bằng map trước soát; số liệu là ảnh hưởng nếu dựng lại từ 09d. Cạnh tính trên e_tx (mọi cạnh, gồm rác)."
+}

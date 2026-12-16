@@ -2,7 +2,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| Ngày | 15/12/2026 |
+| Ngày | 15/12/2026; cập nhật 16/12/2026 |
 | SOP | `SOP_crawl_EthHG_v0.5-bq.md`, thứ tự chạy theo `RUNBOOK_v0.5.md` |
 | Thời gian thực hiện | 03/11/2026 – 15/12/2026 |
 | Nhánh git | `g0-prep` (đã push, **chưa gộp** vào `main`) |
@@ -13,11 +13,10 @@
 **Phần kỹ thuật thì xong, nhưng theo SOP thì chưa thể coi là hoàn tất.**
 
 - **Đã xong:** toàn bộ Bước 0–9 của SOP trên BigQuery, xuất và tải đồ thị về server, `manifest.json`, `qc_report.md`. Ngoài phạm vi SOP, đã làm thêm phần chuẩn bị cho bước sau: chia tập, tính đặc trưng tại t\*, đo dị nhãn (cổng G0).
-- **Theo SOP, còn thiếu bốn điều kiện:**
+- **Theo SOP, còn thiếu hai điều kiện** (cập nhật 16/12):
   1. Mentor chưa duyệt `qc_report.md`. SOP Mục 7 yêu cầu duyệt trước khi bàn giao.
-  2. QC #8 (đối chiếu tay 20 địa chỉ trên Etherscan) chưa làm.
-  3. Còn 75 methodId và 70 cụm contract ở trạng thái `needs_review`.
-  4. Nhiều quyết định do Claude đóng vai mentor đưa ra, cần mentor thật ký lại (Mục 8).
+  2. Nhiều quyết định do Claude đóng vai mentor đưa ra, cần mentor thật ký lại (Mục 8).
+- **Đã xong ngày 16/12:** QC #8 đạt (thiếu 0 cạnh trên 4.779 mục explorer); soát xong 75 methodId và 70 cụm contract (9 methodId đổi nhóm, 12 cụm có tên; áp dụng ở lần dựng sau, xem `qc_report.md` Mục 5); nguyên nhân 909 seed cô lập đã xác nhận bằng BigQuery.
 - **Có chủ ý không làm:** Bước 10 (cửa sổ OOT 2024) tạm hoãn theo quyết định ngày 04/11, vì danh sách ScamSniffer không thêm địa chỉ nào sau 02/12/2023.
 
 ### Trạng thái theo bước của SOP
@@ -131,11 +130,11 @@ Mỗi đặc trưng có hai phạm vi: `tx_*` (chỉ giao dịch ngoài, so đư
 
 ### Kiểm tra chất lượng (28 mục, chi tiết ở `qc_report.md`)
 
-- **Đạt hoặc chỉ cần báo cáo:** 23 mục.
+- **Đạt hoặc chỉ cần báo cáo:** 24 mục, gồm #8 (làm ngày 16/12).
 - **Không đạt (3 mục), đều đã có cách xử lý:**
   - #10 và #25: 909 seed không còn cạnh sạch nào, đã loại khỏi các tập (Mục 6.8).
   - #26: không đủ tài khoản không nhãn có cùng bậc để ghép cặp với phish; đã chuyển sang AUROC phân tầng theo bậc (D11).
-- **Chưa làm:** #8. **Không áp dụng:** #17 (OOT).
+- **Không áp dụng:** #17 (OOT).
 
 **Độ chính xác của lọc rác (7f vòng 3):**
 - Token mạo danh: 97/100 cạnh đúng là rác (cận dưới 95%: 0,915).
@@ -160,6 +159,8 @@ Phần lớn tín hiệu vẫn giữ khi bỏ 5 node trung gian lớn nhất. Ri
 |---|---|
 | BigQuery | 135 lần chạy qua `run_sql.py`, 17.031 GB tính phí, khoảng $96,8 theo giá niêm yết $6,25/TiB |
 | Tải đồ thị về (egress) | Khoảng $16, người dùng đã duyệt |
+| BigQuery, 16/12 (QC #8, #10/#25, soát bảng ánh xạ) | 3 truy vấn, 197 GB, nằm trong 1 TiB miễn phí của tháng 12 |
+| Tổng theo `INFORMATION_SCHEMA` | Tháng 11: 259 job, 18.123 GB (khoảng $103 theo giá niêm yết); tính cả truy vấn kiểm tra chạy ngoài `run_sql.py` |
 
 Chưa trừ 1 TiB miễn phí mỗi tháng và tín dụng dùng thử, cũng chưa đối chiếu với trang billing. Gói dùng thử hết hạn 02/2027.
 
@@ -209,7 +210,7 @@ Bản SOP sửa ngày 11/11 được dựng từ một bản v0.4 cũ hơn bản
 
 ### 6.8. 909 seed cô lập (phát hiện muộn)
 
-- **Nguyên nhân:** `06a`/`06b` loại địa chỉ `0x0`, nên các seed chỉ có giao dịch mint/burn mất hết cạnh. Kết luận suy ra từ SQL, chưa xác nhận bằng truy vấn BigQuery.
+- **Nguyên nhân:** `06a`/`06b` loại địa chỉ `0x0`, nên các seed chỉ có giao dịch mint/burn mất hết cạnh. Ngày 16/12 đã xác nhận bằng BigQuery: cả 909 seed có 0 sự kiện sạch với địa chỉ nào khác `0x0` (`qc/19_qc10_isolated_cause.json`).
 - **Xử lý:** loại 909 seed (7 phish) khỏi các tập, không chạy lại BigQuery.
 - **Hệ quả cần ghi trong bài báo:** cạnh mint/burn với `0x0` vắng ở mọi node.
 - **Lỗi báo cáo:** báo cáo ngày 27/11 (#56) ghi QC sạch mà bỏ sót lỗi này. Đã đính chính ở #57 và trong `qc_report.md`.
@@ -276,8 +277,8 @@ Các quyết định sau do Claude đóng vai mentor theo yêu cầu người d�
 **Để đóng bước xây dựng dữ liệu:**
 
 1. Mentor duyệt `qc_report.md` và `g0_report.md`, ký các quyết định ở Mục 8.
-2. Đối chiếu tay 20 địa chỉ trên Etherscan (QC #8; mẫu ở `qc/09q_manual_sample_ethhg_main.json`).
-3. Soát 75 methodId và 70 cụm contract `needs_review`. Kết quả theo từng loại `call_*` là tạm thời cho đến khi soát xong.
+2. ~~Đối chiếu 20 địa chỉ (QC #8)~~: xong 16/12, đạt.
+3. ~~Soát 75 methodId và 70 cụm contract~~: xong 16/12. Còn chờ mentor chọn thời điểm áp dụng: dựng lại từ `09d` ngay, hoặc gộp vào lần dựng sau (đề xuất). Ảnh hưởng: 0,24% cạnh sạch đổi `etype`, 1.875 node đổi `ntype`.
 4. Xem lại địa chỉ `0x4e5b…972f`: đang là EOA thường nhưng gửi ETH tới 8.438 tài khoản, nhiều khả năng là ví dịch vụ.
 5. Gộp nhánh `v0.5-phase-c-run` và `g0-prep` vào `main`.
 
@@ -287,7 +288,7 @@ Các quyết định sau do Claude đóng vai mentor theo yêu cầu người d�
 7. Xoá tài khoản dịch vụ `claude-ethhg` (vẫn còn tồn tại).
 8. Xoá bảng `ethhg_shared.labels_bak_v04` khi không cần nữa.
 9. Quyết định giữ hay xoá bản xuất trong bucket GCS (tốn phí lưu trữ hằng tháng), trước khi gói dùng thử hết hạn 02/2027.
-10. Cập nhật phần Tóm tắt, Việc còn lại và Chi phí của `PROCESS_LOG_EthHG.md`, cùng bảng Phụ lục của SOP. Các phần này vẫn ghi trạng thái tháng 11.
+10. ~~Cập nhật phần Tóm tắt, Việc còn lại và Chi phí của `PROCESS_LOG_EthHG.md`~~: xong 16/12. Bảng Phụ lục của SOP vẫn ghi trạng thái tháng 11.
 
 **Giấy phép khi công bố:** dữ liệu poisoning cấm bản phái sinh (CC BY-NC-ND 4.0), ScamSniffer là GPL-3.0, nhãn thực thể lấy từ Etherscan chưa xác minh điều khoản. Nên công bố script tái tạo thay vì danh sách địa chỉ đã xử lý.
 

@@ -1,0 +1,76 @@
+method_id,signature,group_auto,group_reviewed,changed,calls_in_graph,n_dst,top_dst,top_dst_share,top_dst_name,reason
+0xb6f9de95,"swapExactETHForTokensSupportingFeeOnTransferTokens(uint256,address[],address,uint256)",swap,swap,False,5325507,72,0x7a250d5630b4cf539739df2c5dacb4c659f2488d,0.845,Uniswap V2: Router 2,"Uniswap V2 Router 2 chiếm 85%; còn lại router bot (Maestro, bản sao UniswapV2Router02)"
+0x791ac947,"swapExactTokensForETHSupportingFeeOnTransferTokens(uint256,uint256,address[],address,uint256)",swap,swap,False,5053552,79,0x7a250d5630b4cf539739df2c5dacb4c659f2488d,0.853,Uniswap V2: Router 2,Uniswap V2 Router 2 chiếm 85%
+0xa0712d68,mint(uint256),nft_ops,nft_ops,False,1448395,3868,0x26d6c3e7aefce970fe3be5d589dbabfd30026924,0.007,,mint tới contract NFT/ERC-20; nhóm nft_ops gồm mint theo quy tắc 9a
+0xfb3bdb41,"swapETHForExactTokens(uint256,address[],address,uint256)",swap,swap,False,1316617,90,0x7a250d5630b4cf539739df2c5dacb4c659f2488d,0.95,Uniswap V2: Router 2,Uniswap V2 Router 2 chiếm 95%
+0x00000000,"fulfillBasicOrder_efficient_6GL6yc((address,uint256,uint256,address,address,address,uint256,uint256,uint8,uint256,uint256,bytes32,uint256,bytes32,bytes32,uint256,(uint256,address)[],bytes))",nft_ops,nft_ops,False,1294232,161,0x00000000000000adc04c56bf30ac9d3c0aaf14dc,0.556,Seaport,Seaport 1.5 và 1.4 chiếm 95%
+0x9a1fc3a7,"execute(((address,uint8,address,address,uint256,uint256,address,uint256,uint256,uint256,(uint16,address)[],uint256,bytes),uint8,bytes32,bytes32,bytes,uint8,uint256),((address,uint8,address,address,uint256,uint256,address,uint256,uint256,uint256,(uint16,address)[],uint256,bytes),uint8,bytes32,bytes32,bytes,uint8,uint256))",swap,nft_ops,True,747089,12,0x000000000000ad05ccc4f10045630fb830b95127,0.998,ERC1967Proxy,"99,8% lượt gọi tới Blur.io: Marketplace (BlurExchange qua ERC1967Proxy)"
+0x24856bc3,"execute(bytes,bytes[])",swap,swap,False,649978,5,0x3fc91a3afd70395cd496c647d5a6cc9d4b2b7fad,0.896,Uniswap: Universal Router,"Uniswap Universal Router chiếm 99,9%"
+0xc658695c,,other,other,False,573135,1,0xa24787320ede4cc19d800bf87b41ab9539c4da9d,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xac9650d8,multicall(bytes[]),swap,swap,False,524368,711,0xc36442b4a4522e871399cd717abdd847ab11fe88,0.511,NonfungiblePositionManager,"51% NonfungiblePositionManager (quản lý vị thế LP), 25% Uniswap V3 Router/Router 2: vẫn là thao tác DEX, giữ swap"
+0xce2e62ff,yeetExactTokensForTokens1107459129(),other,other,False,337066,4,0x98c3d3183c4b8a650614ad179a1a98be0a8d6b8e,0.798,MevBot,"bot MEV gọi contract giả interface cặp V2 (MevBot), 6 người gửi"
+0x5c11d795,"swapExactTokensForTokensSupportingFeeOnTransferTokens(uint256,uint256,address[],address,uint256)",swap,swap,False,245051,41,0x7a250d5630b4cf539739df2c5dacb4c659f2488d,0.951,Uniswap V2: Router 2,Uniswap V2 Router 2 chiếm 95%
+0x49c36c07,initiateApeBreedingByOwner6538289081(),other,other,False,241734,4,0x98c3d3183c4b8a650614ad179a1a98be0a8d6b8e,0.874,MevBot,cùng bot MEV như 0xce2e62ff
+0x66b210ac,,other,other,False,225757,2,0xb517850510997a34b4ddc8c3797b4f83fad510c4,1.0,ERC1967Proxy,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x4e71d92d,claim(),other,other,False,206942,1308,0x3e34eabf5858a126cb583107e643080cee20ca64,0.038,Linq,claim() rải rác 1.308 contract
+0x0938b20b,,other,other,False,183811,2,0x77edae6a5f332605720688c7fda7476476e8f83f,0.93,TransparentUpgradeableProxy,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x7822d813,,other,other,False,165868,2,0xb517850510997a34b4ddc8c3797b4f83fad510c4,1.0,ERC1967Proxy,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xf14fcbc8,commit(bytes32),other,other,False,136885,26,0x283af0b28c62c092c9727f1ee09c02ca627eb7f5,0.506,ETHRegistrarController,ENS ETHRegistrarController
+0x84bb1e42,"claim(address,uint256,address,uint256,(bytes32[],uint256,uint256,address),bytes)",other,nft_ops,True,133848,550,0x165bd6e2ae984d9c13d94808e9a6ba2b7348c800,0.037,ShreddingSassy,claim của thirdweb DropERC721: thực chất là mint NFT; đích top đều là contract NFT
+0x27b19eee,,other,other,False,107870,4,0x58df81babdf15276e761808e872a3838cbecbcf9,0.951,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xb089fef4,,other,swap,True,104693,1,0x84d99aa569d93a9ca187d83734c8c4a519c4e9b1,1.0,1inch: Labs Resolver,100% tới 1inch: Labs Resolver (khớp lệnh swap)
+0x3d13f874,"claim(address,uint256,bytes32[])",other,other,False,102208,39,0xf2d15c0a89428c9251d71a0e29b39ff1e86bce25,0.786,BlurAirdrop,"nhận airdrop (BlurAirdrop, Airdrop, WENAirdrop)"
+0x76f892b7,,other,other,False,86529,2,0x82b7c46503a494f5b5fcb77deecbfa3b11d5e1af,0.722,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xbba64976,,other,other,False,73658,4,0x8385c093657503aebd55bac4a9bb0df5d3528835,0.521,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x75713a08,,other,swap,True,72733,1,0x3328f7f4a1d1c57c35df56bbf0c9dcafca309c49,1.0,TransparentUpgradeableProxy,100% tới Banana Gun: Router 2 (bot giao dịch Telegram)
+0xf7a16963,"registerWithConfig(string,address,uint256,bytes32,address,address)",other,other,False,68092,7,0x283af0b28c62c092c9727f1ee09c02ca627eb7f5,0.925,ETHRegistrarController,ENS ETHRegistrarController
+0x4ded60db,,other,other,False,66398,3,0x000000adf684e05b0e33f8724fff2e9ce8cc6248,0.858,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x6a627842,mint(address),nft_ops,nft_ops,False,65331,110,0x2ecba91da63c29ea80fbe7b52632ca2d1f8e5be0,0.102,Inscription,mint tới contract NFT/ERC-20
+0x381b4682,claimSelfMAYC(uint256[]),other,other,False,61817,1,0x5954ab967bc958940b7eb73ee84797dc8a2afbb9,1.0,ApeCoinStaking,ApeCoinStaking: nhận thưởng staking
+0x3111c54f,,other,other,False,59938,2,0x8967ba97f39334c9e6f8e34b8a3d7556306af568,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x3f62192e,"execute((bytes,bytes))",swap,swap,False,59217,4,0x6000da47483062a0d734ba3dc7576ce6a0b645c4,0.487,ExclusiveDutchOrderReactor,UniswapX ExclusiveDutchOrderReactor (khớp lệnh swap)
+0x06bb5402,,other,other,False,56935,2,0xad3b67bca8935cb510c8d18bd45f0b94f54a968f,0.97,TransparentUpgradeableProxy,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x74694a2b,"register(string,address,uint256,bytes32,address,bytes[],bool,uint16)",other,other,False,53575,2,0x253553366da8546fc250f225fe3d25d0c782303b,1.0,ETHRegistrarController,ENS ETHRegistrarController
+0x21938f75,,other,other,False,50176,1,0x8967ba97f39334c9e6f8e34b8a3d7556306af568,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xf6326fb3,depositETH(),deposit_withdraw,deposit_withdraw,False,49751,21,0x5f6ae08b8aeb7078cf2f96afb089d7c9f51da47d,0.929,ERC1967Proxy,Blast: Deposit chiếm 93%
+0x3a127029,,other,other,False,49518,1,0x000000000005af2ddc1a93a03e9b7014064d3b8d,1.0,HardcodedProxy,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x263fd4a1,,other,other,False,46726,1,0xed12310d5a37326e6506209c4838146950166760,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x40c10f19,"mint(address,uint256)",nft_ops,nft_ops,False,46256,366,0x123641751a9ba1502522ef8936a18e101ca6acd5,0.226,Robobots,mint tới contract NFT
+0x2ad33c59,,other,other,False,46140,1,0x1fb421310ceacd0afb2a429bbb4682e522b38ecb,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x3ccfd60b,withdraw(),deposit_withdraw,deposit_withdraw,False,45596,4134,0x7623e9dc0da6ff821ddb9ebaba794054e078f8c4,0.13,,"withdraw tới staking/early-adopter (Ether.fi, WSM Staking)"
+0x00020d80,,other,other,False,45371,2,0x2d2a7d56773ae7d5c7b9f1b57f7be05039447b4d,0.52,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x20a325d0,claimSelfBAYC(uint256[]),other,other,False,44761,1,0x5954ab967bc958940b7eb73ee84797dc8a2afbb9,1.0,ApeCoinStaking,ApeCoinStaking
+0x6be550a8,,other,other,False,44392,12,0xcb31a3d26a8e346fd0e6c8cf0dbb4b9e775f1a92,0.285,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xc18a84bc,,other,other,False,44299,1,0x000000000dfde7deaf24138722987c9a6991e2d4,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x9013ffa2,,other,other,False,44145,3,0xd4315668aa1d88b4c581ec6fa902e131286dd0ab,0.997,,"bot MEV, 3 người gửi"
+0x521da65d,,other,other,False,42098,2,0x7e0905d9ca2d1a8f654402eb3a2409a9d7a6992e,0.999,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x00640061,,other,other,False,41999,3592,0x600c421496ef62069545bde1abbf5964a4ef6618,0.017,,"dữ liệu gửi tới EOA (inscription), không phải lời gọi hàm"
+0x8fe965b3,,other,other,False,39664,1,0xb517850510997a34b4ddc8c3797b4f83fad510c4,1.0,ERC1967Proxy,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xf812b9a4,"PrizeTaken(address,uint256,uint256)",other,other,False,39016,1,0x3819f64f282bf135d62168c1e513280daf905e06,1.0,Hedron,"gọi contract Hedron (ERC-20); chữ ký trùng selector, không đủ căn cứ đổi nhóm"
+0x760f2a0b,"execute((address,bytes,uint256)[])",swap,nft_ops,True,35396,2,0xc2c862322e9c97d6244a3506655da95f05246fd8,0.564,ReservoirV6_0_1,"100% tới ReservoirV6_0_0/6_0_1, router tổng hợp sàn NFT"
+0x8279e760,claimSelfApeCoin(),other,other,False,34486,1,0x5954ab967bc958940b7eb73ee84797dc8a2afbb9,1.0,ApeCoinStaking,ApeCoinStaking
+0x379607f5,claim(uint256),other,other,False,34051,147,0x0000000895cb182e6f983eb4d8b4e0aa0b31ae4c,0.11,Platform,claim rải rác 147 contract
+0x5b1f763f,,other,other,False,33305,1,0xe008e45935ab51db7e7d3d673d82b6d81200a0c2,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xae0b51df,"claim(uint256,uint256,bytes32[])",other,other,False,33032,17,0xb85eeb713b876a25f16604887cc6b8997ef1b9dd,0.763,LoveClaim,"claim (LoveClaim, Claimer)"
+0x1509af71,,other,other,False,32929,7,0xcb31a3d26a8e346fd0e6c8cf0dbb4b9e775f1a92,0.285,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x6ba4c138,claim(uint256[]),other,other,False,32781,108,0x59b72fdb45b3182c8502cc297167fe4f821f332d,0.307,,claim rải rác 108 contract
+0x00020000,,other,other,False,32509,2,0x4870525eae23fceb31df613d179ef6275e1b93a9,0.532,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x16b01148,"multicall(uint256,address)",swap,other,True,30442,4,0x73eaecc8021527a3acafca7edaf69fba4f311ac8,0.42,,"multicall chung; 4 contract đích chưa verify, không có name tag; chữ ký có thể là trùng selector"
+0x8b886bf2,"bridgeTo(uint256,bytes,uint256)",deposit_withdraw,deposit_withdraw,False,30403,1,0xdaf1695c41327b61b9b9965ac6a5843a3198cf07,1.0,Manta Pacific: New Paradigm Bridge,Manta Pacific bridge
+0xfaa25213,,other,other,False,30223,4,0x4bd25d58869327446ee3a73d6021f51a4eb055dd,0.468,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xded9382a,"removeLiquidityETHWithPermit(address,uint256,uint256,uint256,address,uint256,bool,uint8,bytes32,bytes32)",approve_permit,deposit_withdraw,True,30129,30,0x7a250d5630b4cf539739df2c5dacb4c659f2488d,0.887,Uniswap V2: Router 2,"rút thanh khoản tại UniswapV2Router02/SushiSwap; permit chỉ cấp cho router, không phải ủy quyền cho bên thứ ba"
+0x65746801,,other,other,False,29579,10,0xa3c66393049fab4830c330dfe658f94a4de0a122,0.999,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x46e44847,,other,other,False,29077,1,0xb517850510997a34b4ddc8c3797b4f83fad510c4,1.0,ERC1967Proxy,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xc032dc30,"execute(uint256,address)",swap,other,True,29028,4,0xf1a0b1dcda71826f507fb22a5419a9d97ef9e238,0.694,,"execute chung; 4 contract đích chưa verify, không có name tag"
+0x05710966,,other,other,False,28901,4,0x4701fe4d6613eb77998f3d7d2a4ef90b6cb48726,0.587,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x4a25d94a,"swapTokensForExactETH(uint256,uint256,address[],address,uint256)",swap,swap,False,28411,39,0x7a250d5630b4cf539739df2c5dacb4c659f2488d,0.543,Uniswap V2: Router 2,Uniswap V2 Router 2 và bản sao UniswapV2Router02
+0x00020c80,,other,other,False,27072,2,0x2d2a7d56773ae7d5c7b9f1b57f7be05039447b4d,0.586,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xcaa5c23f,"multicall((address,bytes)[])",swap,other,True,26792,231,0x0000c84206a971ba91b6ca790636cff1640d0000,0.089,MultiFunctionContract,"multicall chung; đích là MultiFunctionContract của bot, 1 người gửi mỗi contract, không xác định là DEX"
+0x741143fb,,other,other,False,25751,1,0x6f1cdbbb4d53d226cf4b917bf768b94acbab6168,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x52bbbe29,"swap((bytes32,uint8,address,address,uint256,bytes),(address,bool,address,bool),uint256,uint256)",swap,swap,False,25458,3,0xba12222222228d8ba445958a75a0704d566bf2c8,0.998,Balancer: Vault,"Balancer Vault chiếm 99,8%"
+0x020965d0,,other,other,False,25152,2,0xd1742b3c4fbb096990c8950fa635aec75b30781a,0.992,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x7b227022,,other,other,False,24013,1733,0x5e0d808afc0f8a70ee7b3f51379b8107a3b574d8,0.313,,"dữ liệu JSON '{""p' gửi tới EOA/ERC-20 (inscription)"
+0xe0347e4f,"claimSelfBAKC((uint128,uint128)[],(uint128,uint128)[])",other,other,False,23736,1,0x5954ab967bc958940b7eb73ee84797dc8a2afbb9,1.0,ApeCoinStaking,ApeCoinStaking
+0x3536d204,,other,other,False,23393,1,0x1fb421310ceacd0afb2a429bbb4682e522b38ecb,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0x5b6baa0d,,other,other,False,23378,1,0x70423fc4400c3dc01168ebe23f68d0f3ee9a0123,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"
+0xc725e054,,other,other,False,23183,1,0x36c72892fcc72b52fa3b82ed3bb2a467d9079b9a,1.0,,"chưa tra được chữ ký; đích là contract chưa verify, không có name tag (thường là bot 1–6 người gửi), giữ other"

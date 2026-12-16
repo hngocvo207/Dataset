@@ -2,25 +2,25 @@
 
 | Mục | Nội dung |
 |---|---|
-| Cập nhật | 15/12/2026 |
+| Cập nhật | 16/12/2026 |
 | SOP hiện hành | `SOP_crawl_EthHG_v0.5-bq.md` (thứ tự chạy: `RUNBOOK_v0.5.md`) |
 | Project | `project-f616f6ea-ee60-4853-ab8` (gói dùng thử, location US) |
-| Trạng thái | Giai đoạn A, B, C xong (#54, #56). Đã chia tập, tính đặc trưng, đo G0 bản train (#57). Chờ mentor duyệt `qc_report.md` và `g0_report.md` |
+| Trạng thái | Giai đoạn A, B, C xong (#54, #56). Đã chia tập, tính đặc trưng, đo G0 bản train (#57). QC #8 đạt, nguyên nhân 909 seed cô lập đã xác nhận, soát xong `method_groups`/`contract_clusters` (#58). Chờ mentor duyệt `qc_report.md` và `g0_report.md` |
 
 ## 1. Tóm tắt
 
-**Việc tiếp theo (12/11):** vòng 2 xong (#51): `impersonation_token` đạt, `mass_airdrop` chưa đạt → vòng 3 với `03d` v3 (#52), chờ duyệt chi phí. Hai điểm còn mở đã được Claude (đóng vai mentor) quyết định ở #44. Trước đó (04/11): đưa `token_whitelist_extra_additions.csv` lên server, tạo lại whitelist và chạy lại Bước 3a theo quy tắc mới, rồi chạy tiếp Bước 3–5 cho năm 2023. `ethhg_main`, `ethhg_oot2024` và bucket hiện vẫn trống, nên chưa có đồ thị EthHG.
+**Trạng thái 16/12/2026.** Bước 0–9 của SOP v0.5 đã chạy xong trên BigQuery (#54, #56); đồ thị `graph/v1/main` (2.671.855 node, 518.955.328 cạnh) đã tải về và khớp BigQuery (`09h` ok). Sau đó đã có `manifest.json`, `qc_report.md`, chia tập, đặc trưng tại t\*, G0 bản train (#57), rồi QC #8 và soát hai bảng ánh xạ (#58). Toàn bộ 28 mục QC đã có kết quả: #10, #25, #26 không đạt nhưng đã có cách xử lý, #17 không áp dụng.
+
+**Việc tiếp theo:** mentor duyệt `qc_report.md` (Mục 6) và `g0_report.md`, ký các quyết định Claude đóng vai mentor (danh sách ở `BAO_CAO_TONG_KET_EthHG.md` Mục 8), chọn thời điểm áp dụng bảng ánh xạ đã soát. Danh sách đầy đủ ở Mục 8 bên dưới.
 
 | Đã có | Chưa có |
 |---|---|
-| Nhãn: 10.262 `phish`, 6.492.214 `poisoning` | Nhãn SPN (chờ tác giả cấp quyền) |
-| Cửa sổ chính đã chốt: 01–12/2023 | Bảng cạnh, seed, `node_set` của cả năm |
-| Whitelist 6.149 token; `fake_tokens` trên BigQuery vẫn là danh sách cũ 97.896 token | `fake_tokens` theo quy tắc mới |
-| `entity_labels.csv`: 10.371 địa chỉ | `method_groups.csv`, `contract_clusters.csv`, script Bước 9 |
-| 49 file SQL, chạy thử một ngày đạt từ Bước 3 đến 8a | `08b` và xuất dữ liệu mới dry-run |
-| | `manifest.json`, `qc_report.md` |
+| Nhãn: 10.262 `phish`, 6.492.214 `poisoning`; seed 2.531 phish, 253.100 không nhãn | Nhãn SPN (chờ tác giả cấp quyền) |
+| Đồ thị `graph/v1/main` (129 GB trên máy, chưa có bản sao ngoài server) | Cửa sổ OOT 2024 (tạm hoãn) |
+| `manifest.json`, `qc_report.md` (nháp), `split/`, `features/`, `g0_report.md` | Mentor duyệt QC và G0 |
+| `maps/method_groups.csv`, `maps/contract_clusters.csv` đã soát xong (16/12) | Đồ thị dựng lại với bảng ánh xạ đã soát |
 
-Đã quét **326,9 GB qua 81 job** trong tháng 11/2026, dưới mức miễn phí 1 TB/tháng. Chưa đối chiếu trên trang billing.
+BigQuery đã tính phí **18.123 GB qua 259 job trong tháng 11** và **197 GB qua 3 job tới 16/12** (theo `INFORMATION_SCHEMA`, xem Mục 7). Chưa đối chiếu trên trang billing.
 
 **Quyết định đã chốt (04/11/2026):** cửa sổ 01–12/2023; OOT 2024 tạm hoãn; điền `entity_labels.csv` trước Bước 5.
 
@@ -110,6 +110,7 @@
 | 55 | Kiểm chứng giai đoạn B và soát tay 7f vòng 3 (27/11, Claude vai mentor, từ GitHub). **Đối chiếu QC:** seed dương 2.531, `N_NEG` 253.100 = 100 × 2.531; `nodes_total` 2.671.855 < 3.000.000; cạnh token rác 10,88% (khớp `03q`); tuổi mới: phish 3 rời cohort, 0 vào; unlabeled có mốc cũ là nhận token 15,4% so với 5,3% ở phish (nhiễu tuổi lệch lớp, D1 đúng hướng); seed hub 10 dương / 46 không nhãn (tỉ lệ ở dương cao gấp ~22 lần, D2 cần thiết); 317 seed dương (12,5%) đã bị ScamSniffer gắn cờ trước T0, 30 trong 01–08/01/2023; mốc độ chín tính lại với tuổi mới vẫn **L = hết 08/2023** (trung vị 01–06/2023 = 11,18, ngưỡng 5,59). **7f vòng 3** (`qc/07f_sample_r3_review_1127.csv`, `qc/07f_r3_result_1127.json`): 65 cạnh soát trên Etherscan, 17 cạnh có `from` là hợp đồng nổi tiếng (USDC, DAI, WBTC, stETH, Uniswap, EthDev, Beacon deposit, Blur…) nên là event giả mạo, 88 cạnh dùng lại verdict cấp token của vòng 2 hoặc cùng token trong vòng 3. `impersonation_token` gộp **97/100** (CP 95% dưới 0,915; tính chặt swap thật của meme coin sao chép là sai: r3 43/50, gộp 92/100); `mass_airdrop` v3 top-10 **40/40**, đuôi **77/80** (CP dưới 0,894), có trọng số 0,965 (1 sai: deployer phát NFT qua Bulksender; 2 mơ hồ: NFT GORJS Dream, RLB Mysterybox) | **7f đạt** theo quy tắc đăng ký trước → `CLEAN_KEEP_REASONS` giữ `''`; **đóng băng ngưỡng** (`qc/freeze_v1_hashes.txt`). **D11 (sửa D6):** pool khớp bậc không đạt 0,9 ở cả ba mức (tháng 0,80; quý 0,79; quý × bin đôi 0,86; hụt ở bin bậc ≥ 2^9). Không thêm seed. Bước 10 dùng **AUROC phân tầng** theo ô quý × bin đôi (mọi dương có ≥ 1 không nhãn cùng ô) làm thước đo kiểm soát bậc chính; AUPRC tập khớp lấy k = min(5, số có trong ô), báo số dương thiếu đủ 5. Sửa `09q_pos_shared_nb` (CTE `pos` → `pos_seeds`). Cho phép chạy giai đoạn C |
 | 56 | Chạy giai đoạn C (C1–C16) trên server (27/11, Claude Code trên server theo yêu cầu người dùng). Trước khi chạy: `sha256sum -c` của `qc/freeze_v1_hashes.txt` ra 10/10 OK, sau giai đoạn C kiểm lại vẫn OK. C1–C3 `08a`, `08e`, `08b`, `09a_method_rank`; C4 `09a_method_groups.py` (openchain, 4byte); C5 nạp `ethhg_shared.method_groups`; C6 `09b_contract_clusters`; C7 `09b_name_clusters.py`; C8 nạp `ethhg_shared.contract_clusters`; C9–C11 `09c`–`09f`, `09q_qc`, `09q_manual_sample`, `09q_pos_shared_nb`; C12 `10_infra_groups.py`; C13–C14 xuất `09g_*` và `08d_export_shared_*` lên GCS. Tổng BigQuery ≈ **895 GB** (runbook ước tính 0,9 TB). **C15:** đồ thị xuất ra **136,2 GB** (`edges_clean` 134,9 GB, 500 file), runbook không ước tính phần này; người dùng duyệt tải về (egress ≈ $16). Lệnh `gcloud storage cp -r … ./graph/v1/main` của runbook lỗi vì thư mục đích phải có sẵn; lần tải thứ hai bị dừng khi phiên kết thúc, nên phần còn lại tải bằng `gcloud storage rsync -r`. `/EthHG/graph/` được thêm vào `.gitignore`; ổ đĩa server còn 89 GB (90%) | `method_groups`: 307 methodId phủ 90,0% lượt gọi, **75 `needs_review`**, 37 không tra được. `contract_clusters`: 70 cụm (17.577 contract), tự đặt tên 1 cụm (`smart_wallet`, 43 contract), **70 `needs_review`**. `09q_qc`: q1 (địa chỉ cạnh lỗi), q2 (ts ngoài cửa sổ), q3 (trùng `edge_id` và khoá) đều = 0; etype lớn nhất `erc20_transfer` 39,3%. Nhóm hạ tầng: 1.948 dương trong 70 nhóm, **nhóm lớn nhất 1.765** (nên xem láng giềng chung nào nối gần hết dương trước khi dùng cho báo cáo). **C16 `09h_verify_parquet`: `"ok": true`**: 2.671.855 node, 518.955.328 cạnh (513.324.872 sạch + 5.630.456 rác), 274.722 nhãn; khớp BigQuery; 0 `node_id` trùng, 0 đầu mút thiếu, đủ cột theo `feature_policy`. Chờ: soát `needs_review`, `qc_report.md`, `manifest.json`, sao lưu ngoài server |
 | 57 | Chuẩn bị cổng G0 (14–15/12, Claude Code trên server, nhánh `g0-prep`; không tốn BigQuery). `11_manifest.py`, `qc_report.md` nháp, `12_split.py`, `13_to_npz.py` + `../compute_stats.py` (thêm cờ `--step0-per-middle`, mặc định tắt), `14_features18.py`, `15_centrality_bench.py`, `16`–`18`. **Đính chính #56:** QC có 909 seed cô lập (7 phish), #10 và #25 không đạt; nguyên nhân suy từ SQL: `06a`/`06b` loại `0x0` nên seed chỉ mint/burn mất hết cạnh. Đã loại khỏi các tập, không chạy lại BigQuery | Tập (phish/không nhãn): train 1.795/127.293, val 169/18.272, test 359/36.524, test_late 201/70.109; t\* là mốc chung của từng tập; rò rỉ thời gian = 0. 18 đặc trưng khớp hàm gốc (9.600 giá trị, 0 lệch). **8 centrality theo đồ thị con 2 bước không khả thi** (trung vị 290 nghìn node mỗi phish, khoảng 8 phút một ca, Katz không hội tụ) → theo quyết định của người dùng, tính Katz, eigenvector, hệ số cụm và số láng giềng một lần trên toàn đồ thị tại mỗi t\*, bỏ betweenness và closeness (`17_centrality.py`). G0 bản train: H1 không bị bác bỏ, xem `g0_report.md`, chờ mentor duyệt |
+| 58 | Đóng các mục còn mở của `qc_report.md` (16/12, Claude Code trên server, nhánh `g0-prep`). (1) **QC #8**: `scripts/19_qc8_crosscheck.py` lấy cạnh của 20 địa chỉ mẫu từ parquet cục bộ và lấy giao dịch trong cửa sổ từ API tương thích Etherscan của Routescan (Etherscan web không lọc được theo cửa sổ; Blockscout giới hạn 10 lượt gọi mỗi ~20 phút nên bỏ). (2) **Xác nhận #10/#25**: `scripts/19_qc10_isolated_cause.py` (BigQuery 180 GB). (3) **Soát bảng ánh xạ**: `scripts/20_review_evidence.py` (BigQuery 17,2 GB) lấy contract đích của 75 methodId và loại node của 70 cụm; `scripts/20_contract_names.py` tra tên contract đã verify; name tag lấy từ Etherscan web; `scripts/20_apply_review.py` ghi quyết định vào `maps/` | **#8 đạt:** 4.779 mục explorer có đối tác trong `node_set`, thiếu 0 ở cả 4 loại; 11 cạnh đồ thị không có ở Routescan là chỗ Routescan bỏ sót (đã đối chiếu một giao dịch trên Etherscan web). **#10/#25:** cả 909 seed chỉ có sự kiện sạch với `0x0` (2.234 sự kiện, 2.227 là mint/burn token), 0 với địa chỉ khác, nên nguyên nhân ở #57 là đúng. **methodId:** 9/75 đổi nhóm (Blur, Reservoir → `nft_ops`; 1inch Resolver, Banana Gun → `swap`; `removeLiquidityETHWithPermit` → `deposit_withdraw`; 3 hàm điều phối chung của bot → `other`); nếu dựng lại, 1.210.150 cạnh (0,24% cạnh sạch) đổi `etype`. **Cụm:** 12/70 có tên (9 `smart_wallet`, 2 `dex`, 1 `nft`); 1.875 node đổi `ntype`, `contract_other` từ 27,24% xuống 26,40%. Đồ thị v1 **chưa** dựng lại; đề xuất gộp vào lần dựng sau, chờ mentor. File: `qc/19_*`, `qc/20_*`, `qc_report.md` Mục 3–6 |
 
 **Đối soát cohort 02e ↔ 05a (12/11/2026, #38).** 02e đếm 2.620 EOA (115 cũ) và 2.499 seed (mới, có giao dịch có giá trị). 05a đếm 2.653 EOA (123 cũ) và 2.530 seed. Hai bên khác nhau ở **định nghĩa**: 02e chỉ nhìn giao dịch thường; 05a nhìn cạnh sạch (tx, internal, token) trong `addr_activity` và lịch sử trước cửa sổ của `04c` (gồm cả nhận token, internal và lời gọi có `receipt_gas_used > 21000`). Mọi chênh lệch đều nằm ở ba nhóm:
 
@@ -238,6 +239,15 @@ Chạy từ Bước 3 đến 8a trên dataset tạm, 81 GB, sau đó đã xoá d
 
 ## 7. Chi phí
 
+**Tổng theo `INFORMATION_SCHEMA.JOBS_BY_PROJECT` (truy vấn ngày 16/12/2026):**
+
+| Tháng | Job | GB tính phí | Theo giá niêm yết $6,25/TiB |
+|---|---:|---:|---:|
+| 11/2026 | 259 | 18.122,8 | $103,02 |
+| 12/2026 (tới 16/12) | 3 | 197,4 | $1,12 (nằm trong 1 TiB miễn phí của tháng) |
+
+Chưa trừ 1 TiB miễn phí mỗi tháng và tín dụng dùng thử. Phí tải đồ thị về (egress) khoảng $16. Bảng dưới đây là chi tiết lúc 04/11, giữ để đối chiếu.
+
 | Hạng mục | Job | GB tính phí |
 |---|---:|---:|
 | Kiểm tra độ đầy đủ (`00b`, `00c`) | 2 | 14,1 |
@@ -256,21 +266,20 @@ Chạy từ Bước 3 đến 8a trên dataset tạm, 81 GB, sau đó đã xoá d
 
 ## 8. Việc còn lại
 
-| # | Việc | Người làm | Điều kiện |
-|---|---|---|---|
-| 1 | Đưa `token_whitelist_extra_additions.csv` và `fake_top_review_reviewed.csv` lên server; chạy lại Bước 3a (128,7 GB) | Người dùng đưa file, Claude chạy | Mentor quyết định 14 token mạo danh trước `03c` |
-| 2 | Xác nhận ngày hết hạn gói dùng thử và budget alert | Người dùng | — |
-| 3 | Gửi yêu cầu xin SPN | Người dùng | — |
-| 4 | Chạy Bước 3b–5 cho năm 2023 | Claude | Sau việc 1 |
-| 5 | Chạy Bước 6 rồi dừng ở cổng quy mô | Claude, mentor duyệt | Sau việc 4 |
-| 6 | Chạy Bước 7; hiệu chỉnh ngưỡng cạnh rác 7f | Claude và người dùng, mentor duyệt | Sau việc 5 |
-| 7 | Chạy Bước 8, tải dữ liệu về máy | Claude | Sau việc 6; trước hạn gói dùng thử ít nhất 2 tuần |
-| 8 | Viết script Bước 9, gán tay `method_groups`, `contract_clusters` | Claude và người dùng | Sau việc 7 |
-| 9 | QC, `manifest.json`, `qc_report.md` | Claude, mentor duyệt | Sau việc 8 |
-| 10 | Phân tích AUPRC theo tháng và so sánh heterophily | Bước sau | Sau việc 9 |
-| 11 | Xem lại OOT khi có nguồn nhãn mới của 2024 | Mentor | — |
+Cập nhật 16/12/2026; bảng cũ ngày 04/11 đã xong hết trừ việc 3 (SPN) và 11 (OOT).
 
-### Rủi ro còn mở
+| # | Việc | Người làm | Ghi chú |
+|---|---|---|---|
+| 1 | Duyệt `qc_report.md` (Mục 6) và `g0_report.md`; ký D1, D2, D5, D6/D11, #44, #50, #52 và các quyết định 14–15/12 | Mentor | Điều kiện bàn giao theo SOP Mục 7 |
+| 2 | Chọn thời điểm áp dụng `method_groups`/`contract_clusters` đã soát: dựng lại từ `09d` ngay hay gộp vào lần dựng sau | Mentor | Đề xuất gộp; ảnh hưởng 0,24% cạnh sạch |
+| 3 | Xem lại `0x4e5b…972f`: EOA thường nhưng gửi ETH tới 8.438 tài khoản | Người dùng hoặc mentor | Nhiều khả năng là ví dịch vụ |
+| 4 | Gộp `v0.5-phase-c-run` và `g0-prep` vào `main` | Người dùng | |
+| 5 | Sao lưu `graph/v1/main` (129 GB) ra ngoài server | Người dùng | Server chỉ có một ổ đĩa |
+| 6 | Xoá tài khoản dịch vụ `claude-ethhg`, bảng `ethhg_shared.labels_bak_v04`; quyết định giữ hay xoá bản xuất trên GCS | Người dùng | Trước khi gói dùng thử hết hạn 02/2027 |
+| 7 | Cập nhật bảng Phụ lục của SOP | Claude | Vẫn ghi trạng thái tháng 11 |
+| 8 | Xin quyền SPN; xem lại OOT khi có nguồn nhãn 2024 | Người dùng, mentor | |
+
+### Rủi ro còn mở (ghi ngày 04/11, một phần đã xử lý)
 
 - **Nhãn thực thể chưa đủ:** top 5.000 EOA chỉ có 137 địa chỉ có nhãn, phủ 32% hoạt động. Hub lớn chưa có nhãn nằm ở `qc/05q_unlabeled_hubs_ethhg_main.json`.
 - **Giấy phép:** nhãn thực thể lấy gốc từ Etherscan, chưa xác minh điều khoản; ScamSniffer là GPL-3.0; bộ poisoning cấm bản phái sinh. Chỉ nên công bố script tái tạo.
