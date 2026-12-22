@@ -36,3 +36,6 @@ __pycache__/
 
 # Danh sách DaaS (blocksecteam/DaaS_dataset): chưa có giấy phép phát hành lại, không đưa lên repo công khai (RUNBOOK_paper Mục 2)
 /DaaS_dataset/
+
+# P4 audit batches mix in DaaS addresses; the answer key lives outside the repo
+/EthHG/audit/

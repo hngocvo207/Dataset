@@ -265,7 +265,7 @@ Hướng dẫn cho người soát là tài liệu *Hướng dẫn gán nhãn đ�
 | P3a Chọn cửa sổ 2024 → G3 | 19/12 | Claude | ◐ | Thử Routescan trên 100 địa chỉ DaaS: 100/100 thành công, 0 lần thử lại, ước 13,8 giờ cho 6.143 địa chỉ; 11/11 khớp `first_seen_global` tới phút (`qc/25a_routescan_probe.json`). Chưa chạy BigQuery |
 | P3b Dựng và tải cửa sổ 2024 | 27/12 | Claude, USER duyệt chi phí | ☐ | |
 | P3c Chấm điểm trên 2024 | 30/12 | Claude | ☐ | |
-| P4 Soát nhãn → G4 | 04/01 | **USER**, người thứ hai | ☐ | |
+| P4 Soát nhãn → G4 | 04/01 | **USER**, người thứ hai | ◐ | 23/12: đợt 1 sẵn sàng, 211 ví / 9 lô trong `audit/`; đợt 2 (50 ví điểm cao) chờ P2b |
 | P5 Phát hành, DOI | 05/01 | Claude chuẩn bị, USER công bố | ☐ | |
 | P6 Viết bài | 17/01 | **USER**, Claude hỗ trợ | ☐ | |
 | Nộp | 18–22/01 | **USER** | ☐ | |
