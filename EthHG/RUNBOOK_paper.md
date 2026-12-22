@@ -260,7 +260,7 @@ Hướng dẫn cho người soát là tài liệu *Hướng dẫn gán nhãn đ�
 |---|---|---|---|---|
 | P0 Chuẩn bị, chốt ngưỡng | 17/12 | Claude + USER | ◐ | 22/12: `qc/22_prereg.json` bản CHỐT đã commit (USER trả lời 6 mục). Còn chờ mentor: khoảng tham số câu 10, ngưỡng G3 câu 15. Chưa có bản sao lưu ngoài server |
 | P1 Tách DaaS, nhóm 107 ví → G1 | 18/12 | Claude | ☑ | 22/12: G1 = 0,356 (sage_SS, 101 DaaS ở L2, nền U2) → **đi tiếp** theo ngưỡng chốt trước; CI theo băng [0,073; 0,447], theo operator [0,233; 0,429]; recall TB theo băng 0,158. Phân tích sau: 61/101 ví nằm trong một băng có 770 phish train (recall 0,49), ngoài băng đó 6/40 = 0,15 (chưa kết luận). `qc/22_disjoint.*` |
-| P2a Phát hiện sớm → G2 | 22/12 | Claude | ☐ | |
+| P2a Phát hiện sớm → G2 | 22/12 | Claude | ☑ | 23/12: G2 **đi tiếp**: mốc 1 ngày GraphSAGE − chỉ-bậc = 0,392 AUROC, CI theo băng [0,349; 0,485] (val). DaaS: 30/132 ví bị phát hiện trước giao dịch chia tiền đầu tiên. `qc/23_early.*` |
 | P2b Baseline và ablation | 24/12 | Claude | ◐ | Bậc và tuổi trên split chính thức: `qc/24a_baselines_min.*` (bậc: AUROC test 0,718) |
 | P3a Chọn cửa sổ 2024 → G3 | 19/12 | Claude | ◐ | Thử Routescan trên 100 địa chỉ DaaS: 100/100 thành công, 0 lần thử lại, ước 13,8 giờ cho 6.143 địa chỉ; 11/11 khớp `first_seen_global` tới phút (`qc/25a_routescan_probe.json`). Chưa chạy BigQuery |
 | P3b Dựng và tải cửa sổ 2024 | 27/12 | Claude, USER duyệt chi phí | ☐ | |
