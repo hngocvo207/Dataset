@@ -76,7 +76,7 @@
    "gia_tri": "báo riêng FPR trên nạn nhân DaaS, vì bộ lọc kề ở L1 loại phần lớn nạn nhân khỏi nhóm nền",
    "nguon": "USER 22/12b (mục 1)",
    "dinh_nghia": "ví loại eoa, không thuộc danh sách DaaS, là đầu gửi (src) của ít nhất một cạnh sạch trong một giao dịch chia tiền DaaS có ts <= t*(test); lấy những ví đang ở nền U1 hoặc U2 khoảng test",
-   "phep_do": "tỉ lệ nạn nhân có sage_DA vượt ngưỡng FPR 1% của nền U2 mức L2 (cùng ngưỡng dùng cho G1); tính trên mọi nạn nhân, không lọc L1/L2; ghi thêm số nạn nhân còn lại ở L1 và L2",
+   "phep_do": "tỉ lệ nạn nhân có sage_SS vượt ngưỡng FPR 1% của nền U2 mức L2 (cùng ngưỡng dùng cho G1); tính trên mọi nạn nhân, không lọc L1/L2; ghi thêm số nạn nhân còn lại ở L1 và L2",
    "so_luong": {
     "U1": 12,
     "U2": 43,
@@ -156,8 +156,9 @@
  },
  "thu_tu_quyet_dinh": "L1, L2, quy tắc mốc thời gian và quần thể chấm được chọn SAU KHI đã xem số ví còn lại ở các phương án, nhưng TRƯỚC KHI xem recall hay bất kỳ số đo hiệu năng nào trên các tập đã lọc.",
  "G1_phep_cham": {
-  "gia_tri": "GraphSAGE (điểm sage_DA trong graph/v1/xsource/scores.parquet, không train lại), phish DaaS ở mức L2, nền U2 cùng mức L2. Quyết định G1 dùng ƯỚC LƯỢNG ĐIỂM của recall ở FPR 1% so với ngưỡng (ĐX v2 §5); khoảng tin cậy 95% báo kèm, không dùng để quyết định.",
-  "nguon": "USER 22/12b"
+  "gia_tri": "GraphSAGE học từ ScamSniffer (cột sage_SS trong graph/v1/xsource/scores.parquet, tức 'SS->DA|U2' của script 21; không train lại), chấm phish DaaS ở mức L2 với nền U2 cùng mức L2. Quyết định G1 dùng ƯỚC LƯỢNG ĐIỂM của recall ở FPR 1% so với ngưỡng (ĐX v2 §5, RQ2/H2); khoảng tin cậy 95% báo kèm, không dùng để quyết định. GraphSAGE học trên nhãn DaaS (sage_DA) chỉ báo làm tham chiếu.",
+  "nguon": "USER 22/12b",
+  "sua_loi": "22/12, trước khi tính bất kỳ số đo nào trên tập đã lọc: bản 5e86c1e ghi nhầm cột sage_DA (mô hình học trên nhãn DaaS). RQ2 của ĐX v2 hỏi mô hình học từ ScamSniffer, nên cột đúng là sage_SS."
  },
  "cac_cau_khac": {
   "cau_5": "chỉ affiliate EOA ngoài seed; operator báo riêng (USER 22/12b, theo đề xuất)",
