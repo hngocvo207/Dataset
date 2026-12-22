@@ -258,7 +258,7 @@ Hướng dẫn cho người soát là tài liệu *Hướng dẫn gán nhãn đ�
 
 | Bước | Hạn | Ai làm | Trạng thái | Kết quả chính |
 |---|---|---|---|---|
-| P0 Chuẩn bị, chốt ngưỡng | 17/12 | Claude + USER | ◐ | 22/12: `qc/22_prereg.json` bản NHÁP, còn các mục `CHO_USER` (L1, loại node L2, nền bậc 0, tập phish cho băng, nhóm operator, mốc t\* của nhóm 107) |
+| P0 Chuẩn bị, chốt ngưỡng | 17/12 | Claude + USER | ◐ | 22/12: `qc/22_prereg.json` bản CHỐT đã commit (USER trả lời 6 mục). Còn chờ mentor: khoảng tham số câu 10, ngưỡng G3 câu 15. Chưa có bản sao lưu ngoài server |
 | P1 Tách DaaS, nhóm 107 ví → G1 | 18/12 | Claude | ◐ | Quan hệ affiliate↔operator: `qc/22a_daas_relations.json`. Truy vấn của runbook cho 87 ví, không ra 107. Chưa chấm G1, chờ chốt prereg |
 | P2a Phát hiện sớm → G2 | 22/12 | Claude | ☐ | |
 | P2b Baseline và ablation | 24/12 | Claude | ◐ | Bậc và tuổi trên split chính thức: `qc/24a_baselines_min.*` (bậc: AUROC test 0,718) |
