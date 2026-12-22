@@ -266,6 +266,21 @@ def main():
                "nhom_operator_L2": g1_op,
                "doi_chieu_giu_phish_khong_canh": {"them": int(len(nz)), "recall_fpr1": recall_at_fpr(Pz, df["sage_SS"][iq], 0.01)},
                "tham_chieu_sage_DA": R["ket_qua"]["L2"]["sage_DA:DA|U2"]["recall_fpr1"]}
+    # PHÂN TÍCH SAU (không thuộc prereg, không đổi nhánh G1): phish trúng có dồn vào một băng không
+    bP = band[ip]
+    ub, cnt = np.unique(bP, return_counts=True)
+    top = ub[cnt.argmax()]
+    inb = bP == top
+    hitP = df["sage_SS"][ip] > thr
+    trp_in = c.execute(f"SELECT count(*) FROM band WHERE band = {int(top)} AND i IN (SELECT i FROM trp)").fetchone()[0]
+    R["G1"]["phan_tich_sau_theo_bang"] = {
+        "ghi_chu": "Mô tả sau khi thấy kết quả; không thuộc prereg, không dùng để đổi nhánh G1.",
+        "so_bang_trong_101": int(len(ub)),
+        "bang_lon_nhat": {"so_DaaS_L2": int(inb.sum()), "trung": int(hitP[inb].sum()), "recall": float(hitP[inb].mean()),
+                          "tong_phish_trong_bang": int(c.execute(f"SELECT count(*) FROM band WHERE band = {int(top)}").fetchone()[0]),
+                          "phish_train_trong_bang": int(trp_in)},
+        "ngoai_bang_lon_nhat": {"so_DaaS_L2": int((~inb).sum()), "trung": int(hitP[~inb].sum()),
+                                "recall": float(hitP[~inb].mean()) if (~inb).any() else None, "chua_ket_luan": int((~inb).sum()) < 50}}
     # operator DaaS báo riêng
     io = np.flatnonzero((grp == "DA_operator") & pop)
     R["DA_operator"] = {"n": int(len(io)), "vuot_nguong_G1": int((df["sage_SS"][io] > thr).sum())}
@@ -347,7 +362,8 @@ def report(R):
          f"- Nhánh theo ngưỡng chốt trước: **{g['nhanh']}** ({g['nguong_prereg']}).",
          f"- Đối chiếu giữ phish không có cạnh: thêm {g['doi_chieu_giu_phish_khong_canh']['them']} ví, recall {g['doi_chieu_giu_phish_khong_canh']['recall_fpr1']:.3f}.",
          f"- Tham chiếu GraphSAGE học trên nhãn DaaS (sage_DA): recall {g['tham_chieu_sage_DA']:.3f}.",
-         f"- Nhóm operator ở L2: {g['nhom_operator_L2']}.", "",
+         f"- Nhóm operator ở L2: {g['nhom_operator_L2']}.",
+         f"- Phân tích sau, không thuộc prereg: {g['phan_tich_sau_theo_bang']}.", "",
          "## Số ví còn lại", "", "| Mức | SS | DaaS affiliate | DaaS operator | U1 | U2 |", "|---|---:|---:|---:|---:|---:|"]
     for lv, d in R["so_vi_con_lai"].items():
         L.append(f"| {lv} | {d['SS']} | {d['DA']} | {d['DA_operator']} | {d['U1']} | {d['U2']} |")
