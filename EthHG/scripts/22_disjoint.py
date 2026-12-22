@@ -193,6 +193,16 @@ def main():
         LEFT JOIN l1_tx lt USING(i) LEFT JOIN l1_canam la USING(i) LEFT JOIN l1_canam_op lo USING(i)
         LEFT JOIN band b USING(i) LEFT JOIN op USING(i)""").fetchnumpy()
     df = {k: np.asarray(v) for k, v in df.items()}
+    # prereg (USER 22/12c, A): ví không có điểm GraphSAGE (bậc 0 sau che) nhận điểm thấp hơn mọi điểm thật, phish và nền hòa nhau
+    R["vi_khong_diem_GraphSAGE"] = {}
+    for s in ("sage_SS", "sage_DA"):
+        v = df[s].astype(float)
+        bad = np.isnan(v)
+        R["vi_khong_diem_GraphSAGE"][s] = int((bad & df["has_e"].astype(bool)).sum())
+        v[bad] = np.nanmin(v) - 1.0
+        df[s] = v
+    for s in ("bac_SS", "tuoi_SS", "lgbm_SS", "lgbm_DA"):
+        assert not np.isnan(df[s].astype(float)).any(), s
     grp = df["grp"].astype(str)
     # nhãn nhóm bootstrap: băng (phish ngoài bảng ph thì là băng lẻ theo i), operator chính (không có -> nhóm riêng)
     band = df["band"].astype(np.int64)

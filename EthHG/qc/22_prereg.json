@@ -66,7 +66,17 @@
    },
    "khac_voi_21": "script 21 bỏ mọi ví có bậc 0 sau che (deg_mask = 0) ở cả phish và nền",
    "doi_chieu": "bản giữ cả phish không có cạnh nào, gán điểm thấp hơn mọi ví nền (tính là bỏ sót)",
-   "nguon": "USER 22/12b (mục 3); số đếm Claude tính ngày 22/12 trên scores.parquet và edges_clean"
+   "nguon": "USER 22/12b (mục 3); số đếm Claude tính ngày 22/12 trên scores.parquet và edges_clean",
+   "vi_khong_co_diem_GraphSAGE": {
+    "gia_tri": "ví trong quần thể có bậc 0 sau che không có điểm GraphSAGE (script 21 không chấm); gán điểm GraphSAGE (sage_SS và sage_DA) thấp hơn mọi điểm có thật, cả phish lẫn nền hòa nhau ở mức đó. Mọi mô hình chấm trên cùng quần thể; phish không điểm tính là bỏ sót",
+    "so_vi_o_L2": {
+     "DaaS": 3,
+     "SS": 30,
+     "U1": 6817,
+     "U2": 429
+    },
+    "nguon": "USER 22/12c (chọn A); quyết định trước khi tính bất kỳ số đo hiệu năng nào trên tập đã lọc"
+   }
   },
   "vi_ngoai_nhan_nhom_hub": {
    "gia_tri": "11 ví ngoài nhãn của nhóm hub giữ là KHÔNG NHÃN khi chấm G1 (3 ví nằm trong nền U2 khoảng test), và đưa vào mẫu soát nhãn ở P4 (RUNBOOK_paper Mục 8, 4.2)",
