@@ -1,5 +1,6 @@
 venv/
 .venv/
+.venv_exp/
 __pycache__/
 *.pyc
 .cache/
@@ -32,3 +33,6 @@ __pycache__/
 
 # graph export (Step 9, ~136 GB, kept local only)
 /EthHG/graph/
+
+# Danh sách DaaS (blocksecteam/DaaS_dataset): chưa có giấy phép phát hành lại, không đưa lên repo công khai (RUNBOOK_paper Mục 2)
+/DaaS_dataset/

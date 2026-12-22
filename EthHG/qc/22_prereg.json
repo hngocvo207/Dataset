@@ -1,0 +1,55 @@
+{
+ "tai_lieu": "Đăng ký trước cho cổng G1 (RUNBOOK_paper.md Mục 3 và 4, bước P0.5; phản hồi của USER ngày 22/12/2026, mục 1). Phải commit bản CHỐT trước khi chấm G1. Mỗi mục ghi nguồn: 'USER 22/12' là USER đã quyết; 'RUNBOOK_paper' là theo runbook; 'CHO_USER' là còn chờ.",
+ "trang_thai": "NHAP — còn mục CHO_USER, chưa được chấm G1",
+ "ngay": "2026-12-22",
+ "nguong": {
+  "G1": {"phep_do": "GraphSAGE, phish DaaS ở mức L2, nền U2 cùng mức L2, recall ở FPR 1%", "di_tiep": ">= 0.30", "thu_hep": "0.10 - 0.30", "dung": "< 0.10: bỏ câu 'tìm phisher bị bỏ sót'", "nguon": "RUNBOOK_paper Mục 3; ĐX v2 §5"},
+  "G2": {"phep_do": "mô hình tốt nhất trừ chỉ-bậc ở mốc 1 ngày, AUROC, val", "di_tiep": "cận dưới 95% > 0.05", "thu_hep": "chỉ đạt ở mốc 7 ngày", "dung": "không đạt cả ở 7 ngày", "nguon": "RUNBOOK_paper Mục 3"},
+  "G3": {"phep_do": "số EOA DaaS mới trong cửa sổ 2024", "di_tiep": ">= 300", "thu_hep": "150 - 299", "dung": "< 150", "nguon": "RUNBOOK_paper Mục 3; ĐX v2 ghi cần mentor duyệt (300 hay 500)"},
+  "G4": {"phep_do": "tỉ lệ phish được USER xác nhận trong các ca có kết luận", "di_tiep": ">= 0.80", "thu_hep": "0.65 - 0.80", "dung": "< 0.65", "nguon": "RUNBOOK_paper Mục 3"},
+  "nho_hon_50_phish": "ghi 'chưa kết luận', không ghi đạt hay không đạt"
+ },
+ "doi_tuong_cham": {
+  "khoang_thoi_gian": "như scripts/21_cross_source.py: khoảng 'test' = first_seen trong (t*(train), t*(test)], t*(train) = 2023-05-30 14:24:11 UTC, t*(test) = 2023-08-31 23:59:59 UTC",
+  "phish_train": "seed ScamSniffer ở khoảng train của 21 (grp SS, win train: 1.769 ví)",
+  "DaaS": {"gia_tri": "affiliate EOA ngoài seed, chưa có nhãn khác (375 ví); 2 operator báo riêng; contract bị loại vì không phải EOA", "nguon": "đề xuất Claude (câu 5), USER chưa phản đối — CHO_USER xác nhận"},
+  "ScamSniffer": {"gia_tri": "seed ScamSniffer khoảng test (528 ví), nền U1", "nguon": "RUNBOOK_paper P1"},
+  "nen": {"U1": "seed không nhãn, bỏ 12 ví có trong DaaS", "U2": "60.000 EOA ngoài seed rút ngẫu nhiên mỗi khoảng, không nhãn, không thuộc DaaS", "nguon": "21_cross_source.py"},
+  "quy_tac_che": "như 21: chỉ giữ cạnh tới nb khi nb là seed khác, hoặc nb kề ít nhất một seed khác",
+  "vi_bac_0_sau_che": {
+   "phish": {"gia_tri": "giữ, gán điểm thấp hơn mọi ví nền (tính là bỏ sót)", "nguon": "USER 22/12 (mục 7)", "so_luong_khoang_test": {"SS": 30, "DaaS": 4}},
+   "nen": {"gia_tri": null, "lua_chon": ["A: loại như 21 (U1 6.915 ví, U2 937 ví)", "B: giữ với điểm thấp nhất, hòa với phish bậc 0"], "de_xuat_Claude": "A", "nguon": "CHO_USER"}
+  }
+ },
+ "muc_tach_ha_tang": {
+  "ten_nhom_con_lai": "chưa chung hạ tầng tại thời điểm train",
+  "quy_tac_moc_thoi_gian": {"gia_tri": "phía phish train chỉ dùng cạnh/liên kết có ts <= t*(train); phía ví đang chấm chỉ dùng cạnh/liên kết có ts <= t* của khoảng chấm", "nguon": "USER 22/12 (mục 3)", "ghi_chu": "Quyết định này được đưa ra SAU KHI đã xem số ví còn lại ở các phương án (15, 157, 331 theo cách tính giao dịch chia tiền)."},
+  "L0": "mọi ví",
+  "L1": {"gia_tri": null, "lua_chon": {
+     "a_giao_dich_chia_tien": "ví (affiliate) cùng tham gia giao dịch chia tiền với một contract/operator DaaS mà phish train cũng tham gia (scripts/22a_daas_relations.py). Chỉ chạm được ví có trong danh sách DaaS",
+     "b_ke_cung_node_DaaS": "ví và phish train cùng kề một node nằm trong danh sách contract hoặc operator DaaS (đúng chữ RUNBOOK_paper 5.1). Áp được cho cả nhóm nền",
+     "a_hop_b": "hợp của a và b"},
+   "de_xuat_Claude": "a_hop_b (trên dữ liệu hiện tại bằng b, vì a nằm trọn trong b ở nhóm DaaS)", "nguon": "CHO_USER"},
+  "L2": {"gia_tri": "bỏ thêm (cộng dồn sau L1) ví kề trực tiếp một phish train, hoặc chung với phish train một láng giềng thỏa: loại node thuộc danh sách dưới, và có <= 5.000 láng giềng khác nhau tính trên cạnh sạch có ts <= t*(test)",
+   "loai_node": null, "lua_chon_loai_node": {"runbook": ["eoa", "contract_other"], "them_nft": ["eoa", "contract_other", "nft"]},
+   "de_xuat_Claude": "runbook (eoa, contract_other); NFT báo kèm như phân tích độ nhạy", "nguon": "RUNBOOK_paper 5.1; loại node CHO_USER"},
+  "bao_kem": ["cả năm (không cắt thời gian)", "cả năm, chỉ tính operator", "theo mốc t* (bản chính)"]
+ },
+ "bang": {
+  "dinh_nghia": "nối hai phish khi chung ít nhất 2 láng giềng thỏa điều kiện L2; lấy thành phần liên thông", "nguon": "RUNBOOK_paper 5.3; ĐX v2 §6.4",
+  "phish_le": "mỗi phish không nối với ai là một băng riêng (USER 22/12, mục 4)",
+  "tap_phish_dung_bang": {"gia_tri": "mọi phish (train và đang chấm)", "nguon": "đề xuất Claude (câu 7) — CHO_USER xác nhận"},
+  "bootstrap": "1.000 lần; lấy mẫu lại phish theo băng, nền theo từng ví; hàm group_bootstrap trong scripts/eval_lib.py",
+  "bootstrap_them_cho_DaaS": {"gia_tri": "thêm một bootstrap theo operator DaaS (USER 22/12, mục 4)", "cach_gan_operator": null,
+   "lua_chon": {"operator_chinh": "mỗi affiliate gán cho operator có nhiều giao dịch chia tiền chung nhất (hòa: liên kết sớm hơn); affiliate không có operator là một nhóm riêng. Khoảng test: 11 operator (nhóm lớn nhất 116 ví), 152 ví lẻ",
+                "cum_operator": "nối các operator có chung affiliate (gần cách gom nhóm DaaS của paper §7). 19 operator gom còn 4 cụm, một cụm chứa 219/375 ví"},
+   "de_xuat_Claude": "operator_chinh; cụm operator báo kèm", "nguon": "CHO_USER"}
+ },
+ "mo_hinh_G1": {"gia_tri": "cấu hình viết tay của scripts/21_cross_source.py, không chỉnh: LightGBM lr 0.03, 31 lá, 300 vòng; GraphSAGE 2 bước, 15/8 láng giềng, ẩn 64, 15 epoch; 5 seed", "ly_do": "so được với kết quả 16/12", "nguon": "USER 22/12 (mục 5)", "ghi_chu": "Val vẫn dùng để chọn cấu hình ở P2b (câu 10)"},
+ "nhom_107_vi": {
+  "dinh_nghia": "ví kề cả 0xb613db4e13ed468dfcf88d269a0af3d7a4df1ef5 và 0x7dbffd0aaff69c5967fa04dcdce5553fbcc11ec3, cạnh sạch, t_e <= t*", "nguon": "USER 22/12 (mục 6)",
+  "moc_t_star": {"gia_tri": null, "lua_chon": ["t*(test) cho mọi ví (G1 chấm ở khoảng test)", "t* của tập chứa ví"], "de_xuat_Claude": "t*(test) cho mọi ví", "nguon": "CHO_USER"},
+  "ghi_chu": "Không tái tạo được con số 107: SQL của RUNBOOK_paper 5.2 cho 87."
+ },
+ "phan_cong": {"metric": "scripts/eval_lib.py (công thức như hàm measure của 21, đã kiểm khớp)"}
+}

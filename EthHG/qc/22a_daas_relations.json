@@ -1,0 +1,90 @@
+{
+ "giao_dich_chia_tien": {
+  "trong_danh_sach": 87077,
+  "co_canh_trong_do_thi": 26576,
+  "so_canh": 47742,
+  "co_ca_operator_va_affiliate": 8164
+ },
+ "nhieu_vai_tro": [
+  {
+   "address": "0x000b21…",
+   "vai_tro": [
+    "affiliate",
+    "contract"
+   ]
+  },
+  {
+   "address": "0x000bca…",
+   "vai_tro": [
+    "affiliate",
+    "contract"
+   ]
+  }
+ ],
+ "quan_he": {
+  "operator": {
+   "so_affiliate": 719,
+   "so_doi_tac": 19
+  },
+  "contract": {
+   "so_affiliate": 986,
+   "so_doi_tac": 131
+  }
+ },
+ "so_operator_moi_affiliate": {
+  "1": 473,
+  "2": 171,
+  "3": 59,
+  "4": 9,
+  "5": 2,
+  "6": 4,
+  "8": 1
+ },
+ "operator_nhieu_affiliate_nhat": [
+  {
+   "operator": "0x29488e…",
+   "so_affiliate": 226
+  },
+  {
+   "operator": "0x53d0e4…",
+   "so_affiliate": 208
+  },
+  {
+   "operator": "0x0000d3…",
+   "so_affiliate": 123
+  },
+  {
+   "operator": "0x412f10…",
+   "so_affiliate": 74
+  },
+  {
+   "operator": "0xab4db1…",
+   "so_affiliate": 70
+  },
+  {
+   "operator": "0x533db4…",
+   "so_affiliate": 66
+  },
+  {
+   "operator": "0x63605e…",
+   "so_affiliate": 64
+  },
+  {
+   "operator": "0x49dc14…",
+   "so_affiliate": 59
+  },
+  {
+   "operator": "0x251623…",
+   "so_affiliate": 51
+  },
+  {
+   "operator": "0x000000…",
+   "so_affiliate": 23
+  }
+ ],
+ "doi_chieu_paper": {
+  "ti_le_affiliate_chi_1_operator": 0.6579,
+  "paper_6_3": 0.604,
+  "ghi_chu": "Paper tính trên toàn bộ dữ liệu DaaS; ở đây chỉ trên phần giao dịch có trong đồ thị."
+ }
+}
