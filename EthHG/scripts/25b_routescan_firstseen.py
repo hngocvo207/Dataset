@@ -300,6 +300,7 @@ def tom_tat(c):
     res["G3_tham_khao"] = {"truoc_L1": nhanh(best["truoc_L1"]), "sau_L1": nhanh(best["sau_L1"]),
                            "ghi_chu": "Ngưỡng 300/150 chưa được mentor duyệt (câu 15). Chưa chốt dùng số trước hay sau L1 để quyết G3."}
     # đối chiếu với EthHG cho địa chỉ có trong đồ thị
+    c = c.cursor()                     # kết nối mới: tránh lỗi "unfinished result" khi register
     c.register("fs", __import__("pyarrow").Table.from_pylist([{"a": r["a"], "fs": r["fs"]} for r in ok if r["fs"] is not None]))
     cmp = c.execute("""SELECT count(*), count(*) FILTER (abs(fs.fs - epoch(n.first_seen_global)) < 60),
                        count(*) FILTER (fs.fs <= epoch(n.first_seen_global) - 60), count(*) FILTER (fs.fs >= epoch(n.first_seen_global) + 60)
