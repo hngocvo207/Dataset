@@ -1,0 +1,42 @@
+{
+ "dot": 1,
+ "salt": "ethhg-audit-2026-12",
+ "so_vi": 211,
+ "theo_nhom": {
+  "ss_test": 70,
+  "daas": 30,
+  "khong_nhan": 100,
+  "hub_ngoai_nhan": 11
+ },
+ "nguon": {
+  "ss_test": "359 phish ScamSniffer tập test chính thức, 62 băng có ví được chọn, tối đa 5 ví mỗi băng",
+  "daas": "374 DaaS affiliate dùng ở P1",
+  "khong_nhan": "36524 seed không nhãn tập test chính thức",
+  "hub_ngoai_nhan": "11 ví ngoài nhãn của nhóm hub (qc/22_prereg.json)"
+ },
+ "chua_lam": "50 ví không nhãn điểm cao nhất (cần mô hình tốt nhất trên val ở P2b): đợt 2",
+ "so_lo": 9,
+ "co_lo": 25,
+ "cot": [
+  "stt",
+  "dia_chi",
+  "ket_luan (PHISH / KHONG_PHISH / KHONG_RO)",
+  "muc_tin_cay (cao / vua / thap)",
+  "bang_chung",
+  "ghi_chu",
+  "ngay_soat"
+ ],
+ "sha256_dap_an": "9fa62714d498b1eea47033d58d51324c873a5ebfb695cb3454c2cb089e2b6af4",
+ "sha256_lo": {
+  "batch_01.csv": "b67d0dfdf50d36f0bbabcc87182f0752a8d3351fd87f63cdd61e43822d483a7e",
+  "batch_02.csv": "29d1a6e9c7e1a16c23b07d4ac76d612b24a97a3be681dd2157a89f046a9c152e",
+  "batch_03.csv": "3f140909462735a05cec81546fda4a090294fac6e4b241bb6cc21be93a8e65b9",
+  "batch_04.csv": "c22f554539b73c6c408ff3d340c57122d184855471e338b24c1f4928f41215b5",
+  "batch_05.csv": "8b63b825a33207d1c6d6322e18829bded5f81d85860beec1395ac74dd430ba9d",
+  "batch_06.csv": "2bde08a3e111f867a78efa88afa5c98976fe5face3ff5666113f862c43f64670",
+  "batch_07.csv": "812e6a69c4b0af27ab7f569b7d19042fd8440f4d5710637d20198d6a262ade32",
+  "batch_08.csv": "8fb9094947f70bf5c0008f858503601ca72ce4b796d65fbf14968a61b855c85b",
+  "batch_09.csv": "dc23cc836d23a34364d3fe56334d80c81973c01d16114f997371907178502808"
+ },
+ "ghi_chu": "File lô nằm trong audit/ (gitignore), đáp án nằm ngoài repo. Không xem đáp án trước khi soát xong."
+}

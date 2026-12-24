@@ -1,0 +1,684 @@
+{
+ "t_star": {
+  "train": 1685456651,
+  "val": 1688140607,
+  "test": 1693526399,
+  "test_late": 1704067199
+ },
+ "doi_tuong": {
+  "train": {
+   "phish": 1304,
+   "khong_nhan": 78851
+  },
+  "val": {
+   "phish": 169,
+   "khong_nhan": 18270
+  },
+  "daas_val": {
+   "phish": 133,
+   "khong_nhan": 0
+  }
+ },
+ "khong_co_canh": {
+  "train": 0,
+  "val": 0,
+  "daas_val": 0
+ },
+ "moc": {
+  "1h": {
+   "so_vi": {
+    "train_phish": 1304,
+    "train_khong_nhan": 78810,
+    "val_phish": 169,
+    "val_khong_nhan": 18239,
+    "daas_val": 133
+   },
+   "mo_hinh": {
+    "chi_bac": {
+     "n_pos": 169,
+     "n_nen": 18239,
+     "auroc": 0.45163186630119284,
+     "auroc_ci": [
+      0.4093605726586302,
+      0.4939031599437555
+     ],
+     "auprc_1_100": 0.011992404356740764,
+     "recall_fpr1": 0.029585798816568046,
+     "precision_thuc_fpr1": 0.0002143594233045563,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.043032849737754196,
+     "auroc_khop_bac": 0.4323593990563647,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.3580186016508692,
+      0.4934054233013699
+     ],
+     "so_bang": 98
+    },
+    "lgbm": {
+     "n_pos": 169,
+     "n_nen": 18239,
+     "auroc": 0.7822630224393984,
+     "auroc_ci": [
+      0.7527365218649811,
+      0.8117895230138157
+     ],
+     "auprc_1_100": 0.060703170479301995,
+     "recall_fpr1": 0.08284023668639054,
+     "precision_thuc_fpr1": 0.000599974886765454,
+     "recall_fpr01": 0.04142011834319527,
+     "precision_thuc_fpr01": 0.0029926922729968095,
+     "precision_at_100": 0.1282879697643939,
+     "auroc_khop_bac": 0.7866951429236946,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.7599147383883545,
+      0.8231228621444738
+     ],
+     "so_bang": 98
+    },
+    "lgbm_lang_gieng": {
+     "n_pos": 169,
+     "n_nen": 18239,
+     "auroc": 0.9011992638182503,
+     "auroc_ci": [
+      0.8839031042980329,
+      0.9184954233384678
+     ],
+     "auprc_1_100": 0.15507829639158352,
+     "recall_fpr1": 0.24260355029585798,
+     "precision_thuc_fpr1": 0.00175503856590234,
+     "recall_fpr01": 0.08875739644970414,
+     "precision_thuc_fpr01": 0.0063910532072222305,
+     "precision_at_100": 0.2461985671669121,
+     "auroc_khop_bac": 0.895310628599142,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.8748076443335709,
+      0.9147341707104047
+     ],
+     "so_bang": 98
+    },
+    "tham_chieu_lgbm_canh_day_du": {
+     "n_pos": 169,
+     "n_nen": 18239,
+     "auroc": 0.727967996273023,
+     "auroc_ci": [
+      0.6976047522634627,
+      0.7583312402825833
+     ],
+     "auprc_1_100": 0.019310134650323902,
+     "recall_fpr1": 0.011834319526627219,
+     "precision_thuc_fpr1": 8.575479873134351e-05,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.010783763633428898,
+     "auroc_khop_bac": 0.7351210747071948,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.7009563441951958,
+      0.7695928950135498
+     ],
+     "so_bang": 98
+    },
+    "sage": {
+     "n_pos": 169,
+     "n_nen": 18239,
+     "auroc": 0.9130345566153029,
+     "auroc_ci": [
+      0.8935220465564883,
+      0.9325470666741175
+     ],
+     "auprc_1_100": 0.18178004481738594,
+     "recall_fpr1": 0.28402366863905326,
+     "precision_thuc_fpr1": 0.0020540638154834473,
+     "recall_fpr01": 0.0650887573964497,
+     "precision_thuc_fpr01": 0.004694773564669012,
+     "precision_at_100": 0.3330423529591939,
+     "auroc_khop_bac": 0.906316896354682,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.8845856586590727,
+      0.9274348379706076
+     ],
+     "so_bang": 98
+    }
+   }
+  },
+  "1d": {
+   "so_vi": {
+    "train_phish": 1298,
+    "train_khong_nhan": 78290,
+    "val_phish": 163,
+    "val_khong_nhan": 17635,
+    "daas_val": 130
+   },
+   "mo_hinh": {
+    "chi_bac": {
+     "n_pos": 163,
+     "n_nen": 17635,
+     "auroc": 0.5673465518410996,
+     "auroc_ci": [
+      0.5142411913230076,
+      0.6204519123591916
+     ],
+     "auprc_1_100": 0.03654112218592835,
+     "recall_fpr1": 0.09815950920245399,
+     "precision_thuc_fpr1": 0.0007108466761475842,
+     "recall_fpr01": 0.018404907975460124,
+     "precision_thuc_fpr01": 0.0013320090203650858,
+     "precision_at_100": 0.09665867851389907,
+     "auroc_khop_bac": 0.4259362539938964,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.4671863274974011,
+      0.6134926515995975
+     ],
+     "so_bang": 95
+    },
+    "lgbm": {
+     "n_pos": 163,
+     "n_nen": 17635,
+     "auroc": 0.8618970918471182,
+     "auroc_ci": [
+      0.8381408924985865,
+      0.8856532911956498
+     ],
+     "auprc_1_100": 0.1276752385830716,
+     "recall_fpr1": 0.2392638036809816,
+     "precision_thuc_fpr1": 0.0017309200461401149,
+     "recall_fpr01": 0.05521472392638037,
+     "precision_thuc_fpr01": 0.003985409857335612,
+     "precision_at_100": 0.2571730650041926,
+     "auroc_khop_bac": 0.8372497787665653,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.8349452542351448,
+      0.8832496157461986
+     ],
+     "so_bang": 95
+    },
+    "lgbm_lang_gieng": {
+     "n_pos": 163,
+     "n_nen": 17635,
+     "auroc": 0.9288345297712128,
+     "auroc_ci": [
+      0.9142042902475749,
+      0.9434647692948508
+     ],
+     "auprc_1_100": 0.26906853001700265,
+     "recall_fpr1": 0.3006134969325153,
+     "precision_thuc_fpr1": 0.0021737809192608967,
+     "recall_fpr01": 0.12883435582822086,
+     "precision_thuc_fpr01": 0.0092501355585342,
+     "precision_at_100": 0.4211240138014224,
+     "auroc_khop_bac": 0.9163764115733469,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.9116938327890419,
+      0.9404470568799991
+     ],
+     "so_bang": 95
+    },
+    "tham_chieu_lgbm_canh_day_du": {
+     "n_pos": 163,
+     "n_nen": 17635,
+     "auroc": 0.815500581839308,
+     "auroc_ci": [
+      0.7868622355481847,
+      0.8441389281304312
+     ],
+     "auprc_1_100": 0.05932301154906596,
+     "recall_fpr1": 0.09202453987730061,
+     "precision_thuc_fpr1": 0.0006664483678013024,
+     "recall_fpr01": 0.024539877300613498,
+     "precision_thuc_fpr01": 0.0017752238224385626,
+     "precision_at_100": 0.1512444942691391,
+     "auroc_khop_bac": 0.7968832989134846,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.7724308425081828,
+      0.8371751013878268
+     ],
+     "so_bang": 95
+    },
+    "sage": {
+     "n_pos": 163,
+     "n_nen": 17635,
+     "auroc": 0.9593874423596412,
+     "auroc_ci": [
+      0.9473908978668443,
+      0.9713839868524382
+     ],
+     "auprc_1_100": 0.4026198681110936,
+     "recall_fpr1": 0.5030674846625767,
+     "precision_thuc_fpr1": 0.0036324380259559847,
+     "recall_fpr01": 0.22699386503067484,
+     "precision_thuc_fpr01": 0.016183798967473628,
+     "precision_at_100": 0.5300619856890041,
+     "auroc_khop_bac": 0.9528447901803615,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.940354611760974,
+      0.9687596426822397
+     ],
+     "so_bang": 95
+    }
+   }
+  },
+  "7d": {
+   "so_vi": {
+    "train_phish": 1251,
+    "train_khong_nhan": 75192,
+    "val_phish": 125,
+    "val_khong_nhan": 13874,
+    "daas_val": 102
+   },
+   "mo_hinh": {
+    "chi_bac": {
+     "n_pos": 125,
+     "n_nen": 13874,
+     "auroc": 0.7437996251982124,
+     "auroc_ci": [
+      0.6880922854320684,
+      0.7995069649643565
+     ],
+     "auprc_1_100": 0.09413174599383178,
+     "recall_fpr1": 0.2,
+     "precision_thuc_fpr1": 0.0014472827266806573,
+     "recall_fpr01": 0.024,
+     "precision_thuc_fpr01": 0.0017362367069377123,
+     "precision_at_100": 0.17624995633132298,
+     "auroc_khop_bac": 0.49632857752727116,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.5844952005941674,
+      0.8143661712983435
+     ],
+     "so_bang": 69
+    },
+    "lgbm": {
+     "n_pos": 125,
+     "n_nen": 13874,
+     "auroc": 0.9068842439094708,
+     "auroc_ci": [
+      0.8804028653284487,
+      0.9333656224904928
+     ],
+     "auprc_1_100": 0.32133779739207663,
+     "recall_fpr1": 0.448,
+     "precision_thuc_fpr1": 0.0032361056935234548,
+     "recall_fpr01": 0.152,
+     "precision_thuc_fpr01": 0.01089527632427783,
+     "precision_at_100": 0.45277290911493284,
+     "auroc_khop_bac": 0.8594979273423538,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.8404403085324861,
+      0.9357814458619191
+     ],
+     "so_bang": 69
+    },
+    "lgbm_lang_gieng": {
+     "n_pos": 125,
+     "n_nen": 13874,
+     "auroc": 0.9519212916246215,
+     "auroc_ci": [
+      0.9360169679762853,
+      0.9678256152729576
+     ],
+     "auprc_1_100": 0.4933140318987755,
+     "recall_fpr1": 0.528,
+     "precision_thuc_fpr1": 0.0038117789745737026,
+     "recall_fpr01": 0.328,
+     "precision_thuc_fpr01": 0.023217951440504,
+     "precision_at_100": 0.6101777589419224,
+     "auroc_khop_bac": 0.9370499588837017,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.9126299300458789,
+      0.9679153592974249
+     ],
+     "so_bang": 69
+    },
+    "tham_chieu_lgbm_canh_day_du": {
+     "n_pos": 125,
+     "n_nen": 13874,
+     "auroc": 0.8878835231368026,
+     "auroc_ci": [
+      0.8583611796001324,
+      0.9174058666734729
+     ],
+     "auprc_1_100": 0.25711241708099425,
+     "recall_fpr1": 0.408,
+     "precision_thuc_fpr1": 0.0029480194800502895,
+     "recall_fpr01": 0.12,
+     "precision_thuc_fpr01": 0.008621309002083482,
+     "precision_at_100": 0.3319880037009859,
+     "auroc_khop_bac": 0.8384186602225184,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.8096561334326026,
+      0.9205245522082355
+     ],
+     "so_bang": 69
+    },
+    "sage": {
+     "n_pos": 125,
+     "n_nen": 13874,
+     "auroc": 0.9742222862909039,
+     "auroc_ci": [
+      0.9631136878312784,
+      0.9853308847505294
+     ],
+     "auprc_1_100": 0.6327694666964139,
+     "recall_fpr1": 0.712,
+     "precision_thuc_fpr1": 0.005133307378408386,
+     "recall_fpr01": 0.456,
+     "precision_thuc_fpr01": 0.03198877586811645,
+     "precision_at_100": 0.7409446195393118,
+     "auroc_khop_bac": 0.9676859732271719,
+     "chua_ket_luan": false,
+     "ci_bang_auroc": [
+      0.9448901918508814,
+      0.9858201845976902
+     ],
+     "so_bang": 69
+    }
+   }
+  },
+  "30d": {
+   "so_vi": {
+    "train_phish": 1069,
+    "train_khong_nhan": 62141,
+    "val_phish": 12,
+    "val_khong_nhan": 597,
+    "daas_val": 2
+   },
+   "mo_hinh": {
+    "chi_bac": {
+     "n_pos": 12,
+     "n_nen": 597,
+     "auroc": 0.8335427135678392,
+     "auroc_ci": [
+      0.7051738551871014,
+      0.9619115719485769
+     ],
+     "auprc_1_100": 0.09609736871605308,
+     "recall_fpr1": 0.08333333333333333,
+     "precision_thuc_fpr1": 0.0006035440104292405,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.04456221542136299,
+     "auroc_khop_bac": 0.3272569592337034,
+     "chua_ket_luan": true,
+     "ci_bang_auroc": [
+      0.6790263819095478,
+      0.9534011201842546
+     ],
+     "so_bang": 10
+    },
+    "lgbm": {
+     "n_pos": 12,
+     "n_nen": 597,
+     "auroc": 0.8724176437744277,
+     "auroc_ci": [
+      0.776843393445444,
+      0.9679918941034114
+     ],
+     "auprc_1_100": 0.530981535940873,
+     "recall_fpr1": 0.5833333333333334,
+     "precision_thuc_fpr1": 0.004209564129702685,
+     "recall_fpr01": 0.4166666666666667,
+     "precision_thuc_fpr01": 0.029310385255703796,
+     "precision_at_100": 0.03465777622969174,
+     "auroc_khop_bac": 0.687634759727783,
+     "chua_ket_luan": true,
+     "ci_bang_auroc": [
+      0.748823283082077,
+      0.962325516471245
+     ],
+     "so_bang": 10
+    },
+    "lgbm_lang_gieng": {
+     "n_pos": 12,
+     "n_nen": 597,
+     "auroc": 0.946817420435511,
+     "auroc_ci": [
+      0.8873212940578752,
+      1.0
+     ],
+     "auprc_1_100": 0.6460907287269257,
+     "recall_fpr1": 0.6666666666666666,
+     "precision_thuc_fpr1": 0.004808039041277015,
+     "recall_fpr01": 0.5833333333333334,
+     "precision_thuc_fpr01": 0.04055901916703363,
+     "precision_at_100": 0.04926962119336469,
+     "auroc_khop_bac": 0.9089057368127137,
+     "chua_ket_luan": true,
+     "ci_bang_auroc": [
+      0.8756574539363483,
+      0.9953364707133551
+     ],
+     "so_bang": 10
+    },
+    "tham_chieu_lgbm_canh_day_du": {
+     "n_pos": 12,
+     "n_nen": 597,
+     "auroc": 0.8340312674483529,
+     "auroc_ci": [
+      0.6899074696174168,
+      0.978155065279289
+     ],
+     "auprc_1_100": 0.5298459549544525,
+     "recall_fpr1": 0.5833333333333334,
+     "precision_thuc_fpr1": 0.004209564129702685,
+     "recall_fpr01": 0.5,
+     "precision_thuc_fpr01": 0.034967480243373664,
+     "precision_at_100": 0.03941374529609823,
+     "auroc_khop_bac": 0.6419290872779245,
+     "chua_ket_luan": true,
+     "ci_bang_auroc": [
+      0.6693027638190954,
+      0.9654127117066815
+     ],
+     "so_bang": 10
+    },
+    "sage": {
+     "n_pos": 12,
+     "n_nen": 597,
+     "auroc": 0.9422110552763819,
+     "auroc_ci": [
+      0.8779692363560336,
+      1.0
+     ],
+     "auprc_1_100": 0.7274957991863265,
+     "recall_fpr1": 0.75,
+     "precision_thuc_fpr1": 0.005405795012253135,
+     "recall_fpr01": 0.6666666666666666,
+     "precision_thuc_fpr01": 0.04608613498628938,
+     "precision_at_100": 0.04926962119336469,
+     "auroc_khop_bac": 0.9092796092796093,
+     "chua_ket_luan": true,
+     "ci_bang_auroc": [
+      0.8680883584589615,
+      0.9994974874371859
+     ],
+     "so_bang": 10
+    }
+   }
+  }
+ },
+ "tap_chung": {
+  "val_phish": 12,
+  "val_khong_nhan": 597,
+  "auroc": {
+   "1h": {
+    "chi_bac": 0.4753629257398102,
+    "lgbm": 0.7703796761585706,
+    "lgbm_lang_gieng": 0.911641541038526,
+    "tham_chieu_lgbm_canh_day_du": 0.736460078168621,
+    "sage": 0.9306253489670575
+   },
+   "1d": {
+    "chi_bac": 0.6574539363484088,
+    "lgbm": 0.7806393076493578,
+    "lgbm_lang_gieng": 0.9325795644891123,
+    "tham_chieu_lgbm_canh_day_du": 0.6993299832495813,
+    "sage": 0.9501675041876047
+   },
+   "7d": {
+    "chi_bac": 0.82356225572306,
+    "lgbm": 0.8713009491903966,
+    "lgbm_lang_gieng": 0.9430485762144053,
+    "tham_chieu_lgbm_canh_day_du": 0.8090452261306532,
+    "sage": 0.9544946957007259
+   },
+   "30d": {
+    "chi_bac": 0.8335427135678392,
+    "lgbm": 0.8724176437744277,
+    "lgbm_lang_gieng": 0.946817420435511,
+    "tham_chieu_lgbm_canh_day_du": 0.8340312674483529,
+    "sage": 0.9422110552763819
+   }
+  }
+ },
+ "G2": {
+  "phep_do": "AUROC val: mô hình tốt nhất trừ chỉ-bậc; CI 95% bootstrap theo băng, ghép cặp, 1.000 lần",
+  "mo_hinh_tot_nhat_1d": "sage",
+  "chenh_1d": {
+   "chenh_auroc": 0.39204089051854163,
+   "ci_bang": [
+    0.34920447930610615,
+    0.4850205535593109
+   ]
+  },
+  "mo_hinh_tot_nhat_7d": "sage",
+  "chenh_7d": {
+   "chenh_auroc": 0.2304226610926915,
+   "ci_bang": [
+    0.16803205728849022,
+    0.3785201643694191
+   ]
+  },
+  "tat_ca": {
+   "1d": {
+    "lgbm": {
+     "chenh_auroc": 0.29455054000601855,
+     "ci_bang": [
+      0.2509345509398726,
+      0.3964324614875721
+     ]
+    },
+    "lgbm_lang_gieng": {
+     "chenh_auroc": 0.3614879779301132,
+     "ci_bang": [
+      0.31578837911583507,
+      0.46075326569098524
+     ]
+    },
+    "sage": {
+     "chenh_auroc": 0.39204089051854163,
+     "ci_bang": [
+      0.34920447930610615,
+      0.4850205535593109
+     ]
+    }
+   },
+   "7d": {
+    "lgbm": {
+     "chenh_auroc": 0.16308461871125834,
+     "ci_bang": [
+      0.11324502883219842,
+      0.28628598945638617
+     ]
+    },
+    "lgbm_lang_gieng": {
+     "chenh_auroc": 0.20812166642640906,
+     "ci_bang": [
+      0.14992940085617934,
+      0.3486302959761234
+     ]
+    },
+    "sage": {
+     "chenh_auroc": 0.2304226610926915,
+     "ci_bang": [
+      0.16803205728849022,
+      0.3785201643694191
+     ]
+    }
+   }
+  },
+  "nhanh": "di_tiep",
+  "nguong": "đi tiếp: cận dưới > 0,05 ở mốc 1 ngày; thu hẹp: chỉ đạt ở mốc 7 ngày; dừng: không đạt cả ở 7 ngày",
+  "ghi_chu": "Mô hình tốt nhất chọn theo AUROC val, rồi đo trên cùng tập val (định nghĩa của cổng)."
+ },
+ "phan_tich_sau_khong_chung_ha_tang": {
+  "ghi_chu": "Mô tả sau khi thấy kết quả; không thuộc ngưỡng G2. infra_shared_with_train tính trên cả năm (09q).",
+  "moc": {
+   "1h": {
+    "n_phish": 44,
+    "chua_ket_luan": true,
+    "auroc": {
+     "chi_bac": 0.44851566822343736,
+     "lgbm": 0.7884908213668012,
+     "lgbm_lang_gieng": 0.8750797491888012,
+     "tham_chieu_lgbm_canh_day_du": 0.7124368859935504,
+     "sage": 0.8873368256832261
+    },
+    "chenh_sage_tru_bac": {
+     "gia_tri": 0.4388211574597888,
+     "ci_bang": [
+      0.35302207370320327,
+      0.5279400674413852
+     ]
+    }
+   },
+   "1d": {
+    "n_phish": 44,
+    "chua_ket_luan": true,
+    "auroc": {
+     "chi_bac": 0.545616929144006,
+     "lgbm": 0.8446271618939608,
+     "lgbm_lang_gieng": 0.9051840348480553,
+     "tham_chieu_lgbm_canh_day_du": 0.7625473619094261,
+     "sage": 0.9529241951697297
+    },
+    "chenh_sage_tru_bac": {
+     "gia_tri": 0.40730726602572376,
+     "ci_bang": [
+      0.31654364061654267,
+      0.4977613326911515
+     ]
+    }
+   },
+   "7d": {
+    "n_phish": 32,
+    "chua_ket_luan": true,
+    "auroc": {
+     "chi_bac": 0.5821838510883668,
+     "lgbm": 0.913472367377829,
+     "lgbm_lang_gieng": 0.9280533732160876,
+     "tham_chieu_lgbm_canh_day_du": 0.8646490287588295,
+     "sage": 0.9478498450338764
+    },
+    "chenh_sage_tru_bac": {
+     "gia_tri": 0.3656659939455096,
+     "ci_bang": [
+      0.25516120549374094,
+      0.4897325933400606
+     ]
+    }
+   }
+  }
+ },
+ "DaaS_truoc_chia_tien": {
+  "mo_hinh": "sage",
+  "so_DaaS_val_co_giao_dich_chia_tien": 132,
+  "phat_hien_truoc_giao_dich_dau": 30,
+  "ti_le": 0.22727272727272727,
+  "som_hon_trung_vi_ngay": 3.8765972222222222,
+  "ghi_chu": "Chỉ xét các mốc h có t0 + h <= t*(val); ví phát hiện ở mốc đầu tiên vượt ngưỡng."
+ }
+}

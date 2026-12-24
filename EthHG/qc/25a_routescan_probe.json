@@ -1,0 +1,26 @@
+{
+ "ngay_chay_utc": "2026-12-22 05:49",
+ "so_dia_chi_thu": 100,
+ "dia_chi_lay_du_4_api": 100,
+ "so_lan_goi_api": 400,
+ "so_lan_thu_lai": 0,
+ "so_lan_goi_that_bai_han": 0,
+ "tong_thoi_gian_s": 808.7,
+ "giay_moi_dia_chi": 8.09,
+ "uoc_thoi_gian_toan_bo_gio": 13.8,
+ "so_dia_chi_toan_bo": 6143,
+ "nam_hoat_dong_dau_tien_trong_mau": {
+  "2020": 1,
+  "2022": 1,
+  "2023": 36,
+  "2024": 60,
+  "2025": 2
+ },
+ "doi_chieu_EthHG_first_seen_global": {
+  "n": 11,
+  "trung_toi_phut": 11,
+  "routescan_som_hon": 0,
+  "routescan_muon_hon": 0
+ },
+ "ghi_chu": "Mẫu 100 địa chỉ, không đại diện để ước số EOA mới năm 2024 cho G3; chỉ để đánh giá API. Thời gian gồm 0,3 giây nghỉ sau mỗi lần gọi."
+}

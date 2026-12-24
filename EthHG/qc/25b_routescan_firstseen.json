@@ -1,0 +1,144 @@
+{
+ "ngay_tom_tat_utc": "2026-12-24 04:21",
+ "so_dia_chi": 6143,
+ "da_lay_du": 6143,
+ "loi": 0,
+ "chua_lam": 0,
+ "nam_xuat_hien_dau": {
+  "2019": 1,
+  "2020": 6,
+  "2021": 26,
+  "2022": 66,
+  "2023": 2038,
+  "2024": 3644,
+  "2025": 361,
+  "khong_co_giao_dich": 1
+ },
+ "loai_giao_dich_cho_ngay_dau": {
+  "txlistinternal": 1850,
+  "tokentx": 3119,
+  "tokennfttx": 284,
+  "txlist": 900,
+  "token1155tx": 35
+ },
+ "moi_2024": {
+  "tong": 3644,
+  "theo_ma": {
+   "rong": 3514,
+   "eip7702": 129,
+   "contract": 1
+  },
+  "eoa_theo_vai_tro": {
+   "operator": 31,
+   "affiliate": 3612
+  }
+ },
+ "L1": {
+  "so_node_S": 17,
+  "vai_tro_node_S": {
+   "contract": 8,
+   "operator": 9
+  },
+  "pha_B_xong": true,
+  "ghi_chu": "S = node contract/operator DaaS có cạnh sạch với phish train (1.769) trước t*(train). Ví bị loại nếu có giao dịch 2024 (Routescan, 5 loại) với một node S trước cuối cửa sổ. Routescan gồm cả token rác."
+ },
+ "eoa_moi_theo_thang_2024": {
+  "2024-01": 422,
+  "2024-02": 352,
+  "2024-03": 451,
+  "2024-04": 335,
+  "2024-05": 330,
+  "2024-06": 323,
+  "2024-07": 261,
+  "2024-08": 209,
+  "2024-09": 227,
+  "2024-10": 252,
+  "2024-11": 231,
+  "2024-12": 250
+ },
+ "cua_so_3_thang": [
+  {
+   "cua_so": "2024-01..2024-03",
+   "truoc_L1": 1225,
+   "sau_L1": 1174,
+   "sau_L1_affiliate": 1161
+  },
+  {
+   "cua_so": "2024-02..2024-04",
+   "truoc_L1": 1138,
+   "sau_L1": 1094,
+   "sau_L1_affiliate": 1089
+  },
+  {
+   "cua_so": "2024-03..2024-05",
+   "truoc_L1": 1116,
+   "sau_L1": 1081,
+   "sau_L1_affiliate": 1075
+  },
+  {
+   "cua_so": "2024-04..2024-06",
+   "truoc_L1": 988,
+   "sau_L1": 975,
+   "sau_L1_affiliate": 973
+  },
+  {
+   "cua_so": "2024-05..2024-07",
+   "truoc_L1": 914,
+   "sau_L1": 910,
+   "sau_L1_affiliate": 907
+  },
+  {
+   "cua_so": "2024-06..2024-08",
+   "truoc_L1": 793,
+   "sau_L1": 792,
+   "sau_L1_affiliate": 790
+  },
+  {
+   "cua_so": "2024-07..2024-09",
+   "truoc_L1": 697,
+   "sau_L1": 697,
+   "sau_L1_affiliate": 692
+  },
+  {
+   "cua_so": "2024-08..2024-10",
+   "truoc_L1": 688,
+   "sau_L1": 688,
+   "sau_L1_affiliate": 681
+  },
+  {
+   "cua_so": "2024-09..2024-11",
+   "truoc_L1": 710,
+   "sau_L1": 710,
+   "sau_L1_affiliate": 702
+  },
+  {
+   "cua_so": "2024-10..2024-12",
+   "truoc_L1": 733,
+   "sau_L1": 733,
+   "sau_L1_affiliate": 722
+  }
+ ],
+ "cua_so_chon": {
+  "cua_so": "2024-01..2024-03",
+  "truoc_L1": 1225,
+  "sau_L1": 1174,
+  "sau_L1_affiliate": 1161,
+  "quy_tac": "RUNBOOK_paper 7.1: nhiều EOA DaaS mới nhất (trước L1), bằng nhau lấy cửa sổ muộn hơn"
+ },
+ "G3_tham_khao": {
+  "truoc_L1": "di_tiep",
+  "sau_L1": "di_tiep",
+  "ghi_chu": "Ngưỡng 300/150 chưa được mentor duyệt (câu 15). Chưa chốt dùng số trước hay sau L1 để quyết G3."
+ },
+ "doi_chieu_EthHG_first_seen_global": {
+  "n": 1108,
+  "trung_toi_phut": 1101,
+  "routescan_som_hon": 4,
+  "routescan_muon_hon": 3
+ },
+ "api": {
+  "so_lan_goi_lan_chay_nay": 23,
+  "thu_lai": 0,
+  "that_bai": 0
+ }
+}

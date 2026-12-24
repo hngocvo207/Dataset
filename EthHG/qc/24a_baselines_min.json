@@ -1,0 +1,338 @@
+{
+ "huong_chon_tren_train": {
+  "deg": "giữ",
+  "age": "đảo"
+ },
+ "seed_chua_co_canh_toi_t_star": {
+  "train": {
+   "phish": 42,
+   "khong_nhan": 14664
+  },
+  "val": {
+   "phish": 0,
+   "khong_nhan": 1
+  },
+  "test": {
+   "phish": 0,
+   "khong_nhan": 5
+  },
+  "test_late": {
+   "phish": 0,
+   "khong_nhan": 0
+  }
+ },
+ "ket_qua": {
+  "train": {
+   "tat_ca": {
+    "chi_bac": {
+     "n_pos": 1795,
+     "n_nen": 127293,
+     "auroc": 0.7925769571558714,
+     "auroc_ci": [
+      0.7796253150586109,
+      0.8055285992531319
+     ],
+     "auprc_1_100": 0.0982501258387557,
+     "recall_fpr1": 0.2211699164345404,
+     "precision_thuc_fpr1": 0.0016002318522320919,
+     "recall_fpr01": 0.03175487465181059,
+     "precision_thuc_fpr01": 0.002295961062111587,
+     "precision_at_100": 0.2408442488637427,
+     "auroc_khop_bac": 0.5227726926589331,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.7925769571558714
+    },
+    "chi_tuoi": {
+     "n_pos": 1795,
+     "n_nen": 127293,
+     "auroc": 0.5507909164974094,
+     "auroc_ci": [
+      0.5388922980285142,
+      0.5626895349663046
+     ],
+     "auprc_1_100": 0.010812040533779065,
+     "recall_fpr1": 0.008356545961002786,
+     "precision_thuc_fpr1": 6.055540203639743e-05,
+     "recall_fpr01": 0.0011142061281337048,
+     "precision_thuc_fpr01": 8.073890632288578e-05,
+     "precision_at_100": 0.0,
+     "auroc_khop_bac": 0.6119095668080431,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.4492090835025906
+    }
+   },
+   "scamsniffer": {
+    "chi_bac": {
+     "n_pos": 1763,
+     "n_nen": 127293,
+     "auroc": 0.8010863869168099,
+     "auroc_ci": [
+      0.7883730457712028,
+      0.813799728062417
+     ],
+     "auprc_1_100": 0.10118553418083119,
+     "recall_fpr1": 0.2251843448667045,
+     "precision_thuc_fpr1": 0.0016292301452555116,
+     "recall_fpr01": 0.03233125354509359,
+     "precision_thuc_fpr01": 0.002337537360100952,
+     "precision_at_100": 0.24414848013416107,
+     "auroc_khop_bac": 0.5243690029117548,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.8010863869168099
+    },
+    "chi_tuoi": {
+     "n_pos": 1763,
+     "n_nen": 127293,
+     "auroc": 0.5600094264459939,
+     "auroc_ci": [
+      0.5483335880326716,
+      0.5716852648593163
+     ],
+     "auprc_1_100": 0.01101638545748581,
+     "recall_fpr1": 0.008508224617129892,
+     "precision_thuc_fpr1": 6.16544680561419e-05,
+     "recall_fpr01": 0.0011344299489506524,
+     "precision_thuc_fpr01": 8.220426798805095e-05,
+     "precision_at_100": 0.0,
+     "auroc_khop_bac": 0.6220629513373791,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.43999057355400606
+    }
+   }
+  },
+  "val": {
+   "tat_ca": {
+    "chi_bac": {
+     "n_pos": 169,
+     "n_nen": 18272,
+     "auroc": 0.7904826086280687,
+     "auroc_ci": [
+      0.7481501539069985,
+      0.832815063349139
+     ],
+     "auprc_1_100": 0.11229289846379063,
+     "recall_fpr1": 0.21893491124260356,
+     "precision_thuc_fpr1": 0.0015840865236621854,
+     "recall_fpr01": 0.029585798816568046,
+     "precision_thuc_fpr01": 0.00213946669941477,
+     "precision_at_100": 0.22545936570163436,
+     "auroc_khop_bac": 0.5119516653476625,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.7904826086280687
+    },
+    "chi_tuoi": {
+     "n_pos": 169,
+     "n_nen": 18272,
+     "auroc": 0.4892302964279422,
+     "auroc_ci": [
+      0.4429743919127313,
+      0.5354862009431531
+     ],
+     "auprc_1_100": 0.010023265838305385,
+     "recall_fpr1": 0.005917159763313609,
+     "precision_thuc_fpr1": 4.2879237915880363e-05,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.010803064021398013,
+     "auroc_khop_bac": 0.5409312081213162,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.5107697035720578
+    }
+   },
+   "scamsniffer": {
+    "chi_bac": {
+     "n_pos": 169,
+     "n_nen": 18272,
+     "auroc": 0.7904826086280687,
+     "auroc_ci": [
+      0.7481501539069985,
+      0.832815063349139
+     ],
+     "auprc_1_100": 0.11229289846379063,
+     "recall_fpr1": 0.21893491124260356,
+     "precision_thuc_fpr1": 0.0015840865236621854,
+     "recall_fpr01": 0.029585798816568046,
+     "precision_thuc_fpr01": 0.00213946669941477,
+     "precision_at_100": 0.22545936570163436,
+     "auroc_khop_bac": 0.5119516653476625,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.7904826086280687
+    },
+    "chi_tuoi": {
+     "n_pos": 169,
+     "n_nen": 18272,
+     "auroc": 0.4892302964279422,
+     "auroc_ci": [
+      0.4429743919127313,
+      0.5354862009431531
+     ],
+     "auprc_1_100": 0.010023265838305385,
+     "recall_fpr1": 0.005917159763313609,
+     "precision_thuc_fpr1": 4.2879237915880363e-05,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.010803064021398013,
+     "auroc_khop_bac": 0.5409312081213162,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.5107697035720578
+    }
+   }
+  },
+  "test": {
+   "tat_ca": {
+    "chi_bac": {
+     "n_pos": 359,
+     "n_nen": 36524,
+     "auroc": 0.7184789243780333,
+     "auroc_ci": [
+      0.6884512885364686,
+      0.7485065602195979
+     ],
+     "auprc_1_100": 0.07299165552142982,
+     "recall_fpr1": 0.1894150417827298,
+     "precision_thuc_fpr1": 0.0013707905893613347,
+     "recall_fpr01": 0.03064066852367688,
+     "precision_thuc_fpr01": 0.00221557951201257,
+     "precision_at_100": 0.1926662254126761,
+     "auroc_khop_bac": 0.5402065076815551,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.7184789243780333
+    },
+    "chi_tuoi": {
+     "n_pos": 359,
+     "n_nen": 36524,
+     "auroc": 0.5514419640582802,
+     "auroc_ci": [
+      0.5231723804890128,
+      0.5797115476275475
+     ],
+     "auprc_1_100": 0.010790393502905268,
+     "recall_fpr1": 0.0,
+     "precision_thuc_fpr1": 0.0,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.0,
+     "auroc_khop_bac": 0.5690172274513434,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.44855803594171983
+    }
+   },
+   "scamsniffer": {
+    "chi_bac": {
+     "n_pos": 359,
+     "n_nen": 36524,
+     "auroc": 0.7184789243780333,
+     "auroc_ci": [
+      0.6884512885364686,
+      0.7485065602195979
+     ],
+     "auprc_1_100": 0.07299165552142982,
+     "recall_fpr1": 0.1894150417827298,
+     "precision_thuc_fpr1": 0.0013707905893613347,
+     "recall_fpr01": 0.03064066852367688,
+     "precision_thuc_fpr01": 0.00221557951201257,
+     "precision_at_100": 0.1926662254126761,
+     "auroc_khop_bac": 0.5402065076815551,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.7184789243780333
+    },
+    "chi_tuoi": {
+     "n_pos": 359,
+     "n_nen": 36524,
+     "auroc": 0.5514419640582802,
+     "auroc_ci": [
+      0.5231723804890128,
+      0.5797115476275475
+     ],
+     "auprc_1_100": 0.010790393502905268,
+     "recall_fpr1": 0.0,
+     "precision_thuc_fpr1": 0.0,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.0,
+     "auroc_khop_bac": 0.5690172274513434,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.44855803594171983
+    }
+   }
+  },
+  "test_late": {
+   "tat_ca": {
+    "chi_bac": {
+     "n_pos": 201,
+     "n_nen": 70109,
+     "auroc": 0.8336013594751428,
+     "auroc_ci": [
+      0.800693468675371,
+      0.8665092502749147
+     ],
+     "auprc_1_100": 0.12856703433531022,
+     "recall_fpr1": 0.263681592039801,
+     "precision_thuc_fpr1": 0.001907230165615951,
+     "recall_fpr01": 0.05970149253731343,
+     "precision_thuc_fpr01": 0.004307870587259688,
+     "precision_at_100": 0.34236420726734684,
+     "auroc_khop_bac": 0.5125767171009391,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.8336013594751428
+    },
+    "chi_tuoi": {
+     "n_pos": 201,
+     "n_nen": 70109,
+     "auroc": 0.22609775581150857,
+     "auroc_ci": [
+      0.20372929315577998,
+      0.24846621846723715
+     ],
+     "auprc_1_100": 0.005903258680375071,
+     "recall_fpr1": 0.0,
+     "precision_thuc_fpr1": 0.0,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.0,
+     "auroc_khop_bac": 0.2521776061865878,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.7739022441884916
+    }
+   },
+   "scamsniffer": {
+    "chi_bac": {
+     "n_pos": 200,
+     "n_nen": 70109,
+     "auroc": 0.8373114008187252,
+     "auroc_ci": [
+      0.8050562234973313,
+      0.8695665781401192
+     ],
+     "auprc_1_100": 0.1296624141516104,
+     "recall_fpr1": 0.265,
+     "precision_thuc_fpr1": 0.0019167480380456404,
+     "recall_fpr01": 0.06,
+     "precision_thuc_fpr01": 0.004329316689515838,
+     "precision_at_100": 0.3434880382540702,
+     "auroc_khop_bac": 0.514246531746878,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.8373114008187252
+    },
+    "chi_tuoi": {
+     "n_pos": 200,
+     "n_nen": 70109,
+     "auroc": 0.2267960247614429,
+     "auroc_ci": [
+      0.2043582491879599,
+      0.2492338003349259
+     ],
+     "auprc_1_100": 0.005908392510260449,
+     "recall_fpr1": 0.0,
+     "precision_thuc_fpr1": 0.0,
+     "recall_fpr01": 0.0,
+     "precision_thuc_fpr01": 0.0,
+     "precision_at_100": 0.0,
+     "auroc_khop_bac": 0.2530465260433123,
+     "chua_ket_luan": false,
+     "auroc_dau_goc": 0.773203975238557
+    }
+   }
+  }
+ }
+}

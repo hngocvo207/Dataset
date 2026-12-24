@@ -1,0 +1,183 @@
+{
+ "tai_lieu": "Đăng ký trước cho cổng G1 và các lựa chọn liên quan (RUNBOOK_paper.md Mục 3 và 4, bước P0.5). Bản CHỐT, commit trước khi chấm G1. Nguồn mỗi mục: 'USER 22/12' (phản hồi lần 1), 'USER 22/12b' (trả lời 6 mục prereg), 'RUNBOOK_paper', hoặc 'Claude' (chi tiết thực thi do Claude điền, USER có thể phản đối trước khi chấm).",
+ "trang_thai": "CHOT — chưa chấm G1 tại thời điểm commit; mọi số trong file này là số ví, không có số đo hiệu năng nào",
+ "ngay": "2026-12-22",
+ "nguong": {
+  "G1": {
+   "phep_do": "GraphSAGE, phish DaaS ở mức L2, nền U2 cùng mức L2, recall ở FPR 1%",
+   "di_tiep": ">= 0.30",
+   "thu_hep": "0.10 - 0.30",
+   "dung": "< 0.10: bỏ câu 'tìm phisher bị bỏ sót'",
+   "nguon": "RUNBOOK_paper Mục 3; ĐX v2 §5"
+  },
+  "G2": {
+   "phep_do": "mô hình tốt nhất trừ chỉ-bậc ở mốc 1 ngày, AUROC, val",
+   "di_tiep": "cận dưới 95% > 0.05",
+   "thu_hep": "chỉ đạt ở mốc 7 ngày",
+   "dung": "không đạt cả ở 7 ngày",
+   "nguon": "RUNBOOK_paper Mục 3"
+  },
+  "G3": {
+   "phep_do": "số EOA DaaS mới trong cửa sổ 2024",
+   "di_tiep": ">= 300",
+   "thu_hep": "150 - 299",
+   "dung": "< 150",
+   "nguon": "RUNBOOK_paper Mục 3; ĐX v2 ghi cần mentor duyệt (300 hay 500)"
+  },
+  "G4": {
+   "phep_do": "tỉ lệ phish được USER xác nhận trong các ca có kết luận",
+   "di_tiep": ">= 0.80",
+   "thu_hep": "0.65 - 0.80",
+   "dung": "< 0.65",
+   "nguon": "RUNBOOK_paper Mục 3"
+  },
+  "nho_hon_50_phish": "ghi 'chưa kết luận', không ghi đạt hay không đạt"
+ },
+ "doi_tuong_cham": {
+  "khoang_thoi_gian": "như scripts/21_cross_source.py: khoảng 'test' = first_seen trong (t*(train), t*(test)], t*(train) = 2023-05-30 14:24:11 UTC, t*(test) = 2023-08-31 23:59:59 UTC",
+  "phish_train": "seed ScamSniffer ở khoảng train của 21 (grp SS, win train: 1.769 ví)",
+  "DaaS": {
+   "gia_tri": "affiliate EOA ngoài seed, chưa có nhãn khác; operator báo riêng; contract bị loại vì không phải EOA",
+   "nguon": "USER 22/12b (câu 5 theo đề xuất)"
+  },
+  "ScamSniffer": {
+   "gia_tri": "seed ScamSniffer khoảng test (528 ví), nền U1",
+   "nguon": "RUNBOOK_paper P1"
+  },
+  "nen": {
+   "U1": "seed không nhãn, bỏ 12 ví có trong DaaS",
+   "U2": "60.000 EOA ngoài seed rút ngẫu nhiên mỗi khoảng, không nhãn, không thuộc DaaS",
+   "nguon": "21_cross_source.py"
+  },
+  "quy_tac_che": "như 21: chỉ giữ cạnh tới nb khi nb là seed khác, hoặc nb kề ít nhất một seed khác",
+  "quan_the_cham": {
+   "gia_tri": "ví có ít nhất 1 cạnh sạch (graph/v1/main/edges_clean) với ts <= t*(test), không tính quy tắc che; áp như nhau cho phish và nền. Ví trong quần thể có bậc 0 sau che vẫn giữ, dùng điểm có sẵn của nó.",
+   "so_vi_bi_bo_khoang_test": {
+    "SS": 0,
+    "DA": 1,
+    "U1": 98,
+    "U2": 508
+   },
+   "so_vi_bac_0_sau_che_van_giu": {
+    "SS": 30,
+    "DA": 3,
+    "U1": 6817,
+    "U2": 429
+   },
+   "khac_voi_21": "script 21 bỏ mọi ví có bậc 0 sau che (deg_mask = 0) ở cả phish và nền",
+   "doi_chieu": "bản giữ cả phish không có cạnh nào, gán điểm thấp hơn mọi ví nền (tính là bỏ sót)",
+   "nguon": "USER 22/12b (mục 3); số đếm Claude tính ngày 22/12 trên scores.parquet và edges_clean",
+   "vi_khong_co_diem_GraphSAGE": {
+    "gia_tri": "ví trong quần thể có bậc 0 sau che không có điểm GraphSAGE (script 21 không chấm); gán điểm GraphSAGE (sage_SS và sage_DA) thấp hơn mọi điểm có thật, cả phish lẫn nền hòa nhau ở mức đó. Mọi mô hình chấm trên cùng quần thể; phish không điểm tính là bỏ sót",
+    "so_vi_o_L2": {
+     "DaaS": 3,
+     "SS": 30,
+     "U1": 6817,
+     "U2": 429
+    },
+    "nguon": "USER 22/12c (chọn A); quyết định trước khi tính bất kỳ số đo hiệu năng nào trên tập đã lọc"
+   }
+  },
+  "vi_ngoai_nhan_nhom_hub": {
+   "gia_tri": "11 ví ngoài nhãn của nhóm hub giữ là KHÔNG NHÃN khi chấm G1 (3 ví nằm trong nền U2 khoảng test), và đưa vào mẫu soát nhãn ở P4 (RUNBOOK_paper Mục 8, 4.2)",
+   "nguon": "USER 22/12b"
+  },
+  "nan_nhan_DaaS": {
+   "gia_tri": "báo riêng FPR trên nạn nhân DaaS, vì bộ lọc kề ở L1 loại phần lớn nạn nhân khỏi nhóm nền",
+   "nguon": "USER 22/12b (mục 1)",
+   "dinh_nghia": "ví loại eoa, không thuộc danh sách DaaS, là đầu gửi (src) của ít nhất một cạnh sạch trong một giao dịch chia tiền DaaS có ts <= t*(test); lấy những ví đang ở nền U1 hoặc U2 khoảng test",
+   "phep_do": "tỉ lệ nạn nhân có sage_SS vượt ngưỡng FPR 1% của nền U2 mức L2 (cùng ngưỡng dùng cho G1); tính trên mọi nạn nhân, không lọc L1/L2; ghi thêm số nạn nhân còn lại ở L1 và L2",
+   "so_luong": {
+    "U1": 12,
+    "U2": 43,
+    "tong": 55,
+    "bi_L1_theo_ke_loai": 30
+   },
+   "nguon_dinh_nghia": "Claude"
+  }
+ },
+ "muc_tach_ha_tang": {
+  "ten_nhom_con_lai": "chưa chung hạ tầng tại thời điểm train",
+  "quy_tac_moc_thoi_gian": {
+   "gia_tri": "phía phish train chỉ dùng cạnh/liên kết có ts <= t*(train); phía ví đang chấm chỉ dùng cạnh/liên kết có ts <= t* của khoảng chấm",
+   "nguon": "USER 22/12 (mục 3)",
+   "ghi_chu": "Quyết định này được đưa ra SAU KHI đã xem số ví còn lại ở các phương án (15, 157, 331 theo cách tính giao dịch chia tiền)."
+  },
+  "L0": "mọi ví",
+  "L1": {
+   "gia_tri": "b_ke_cung_node_DaaS: bỏ ví cùng kề với một phish train một node thuộc danh sách contract hoặc operator DaaS. Phía phish train: cạnh sạch ts <= t*(train); phía ví đang chấm: cạnh sạch ts <= t*(test)",
+   "so_node_DaaS_chung_voi_phish_train": 17,
+   "doi_chieu": "a_giao_dich_chia_tien (cùng giao dịch chia tiền với contract/operator mà phish train cũng tham gia; scripts/22a_daas_relations.py), chỉ chạm được ví DaaS nên không áp được cho nền",
+   "so_DaaS_con_lai_tren_375": {
+    "theo_ke_moc_t_star": 293,
+    "theo_giao_dich_moc_t_star": 331
+   },
+   "nguon": "USER 22/12b (mục 1)"
+  },
+  "L2": {
+   "gia_tri": "bỏ thêm (cộng dồn sau L1) ví kề trực tiếp một phish train, hoặc chung với phish train một láng giềng thỏa: loại node thuộc danh sách dưới, và có <= 5.000 láng giềng khác nhau tính trên cạnh sạch có ts <= t*(test)",
+   "loai_node": [
+    "eoa",
+    "contract_other"
+   ],
+   "nguon": "RUNBOOK_paper 5.1; USER 22/12b (mục 2)",
+   "doi_chieu": "thêm nft (DaaS còn 95 thay vì 105)"
+  },
+  "bao_kem": [
+   "cả năm (không cắt thời gian)",
+   "cả năm, chỉ tính operator",
+   "theo mốc t* (bản chính)"
+  ]
+ },
+ "bang": {
+  "dinh_nghia": "nối hai phish khi chung ít nhất 2 láng giềng thỏa điều kiện L2; lấy thành phần liên thông",
+  "nguon": "RUNBOOK_paper 5.3; ĐX v2 §6.4",
+  "phish_le": "mỗi phish không nối với ai là một băng riêng (USER 22/12, mục 4)",
+  "tap_phish_dung_bang": {
+   "gia_tri": "toàn bộ phish (train và đang chấm)",
+   "nguon": "USER 22/12b (mục 4)"
+  },
+  "bootstrap": "1.000 lần; lấy mẫu lại phish theo băng, nền theo từng ví; hàm group_bootstrap trong scripts/eval_lib.py",
+  "bootstrap_them_cho_DaaS": {
+   "gia_tri": "bootstrap theo operator chính: mỗi affiliate gán cho operator có nhiều giao dịch chia tiền chung nhất (hòa: liên kết sớm hơn); affiliate không có operator là một nhóm riêng mỗi ví",
+   "du_lieu_gan": "graph/v1/xsource/daas_relations.parquet, mọi giao dịch chia tiền có trong đồ thị (cả năm), vì chỉ dùng để gom nhóm khi bootstrap, không dùng để lọc (Claude)",
+   "bao_them": "số affiliate mỗi nhóm ở mức L2; nếu nhóm lớn nhất chiếm hơn 50% số affiliate ở L2 thì báo thêm recall khi bỏ nhóm đó",
+   "nguon": "USER 22/12b (mục 5)"
+  }
+ },
+ "mo_hinh_G1": {
+  "gia_tri": "cấu hình viết tay của scripts/21_cross_source.py, không chỉnh: LightGBM lr 0.03, 31 lá, 300 vòng; GraphSAGE 2 bước, 15/8 láng giềng, ẩn 64, 15 epoch; 5 seed",
+  "ly_do": "so được với kết quả 16/12",
+  "nguon": "USER 22/12 (mục 5)",
+  "ghi_chu": "Val vẫn dùng để chọn cấu hình ở P2b (câu 10)"
+ },
+ "nhom_107_vi": {
+  "dinh_nghia": "ví kề cả 0xb613db4e13ed468dfcf88d269a0af3d7a4df1ef5 và 0x7dbffd0aaff69c5967fa04dcdce5553fbcc11ec3, cạnh sạch, t_e <= t*",
+  "nguon": "USER 22/12 (mục 6)",
+  "moc_t_star": {
+   "gia_tri": "t*(test) cho mọi ví",
+   "nguon": "USER 22/12b (mục 6)"
+  },
+  "ghi_chu": "Không tái tạo được con số 107: SQL của RUNBOOK_paper 5.2 cho 87.",
+  "ten_goi": "nhóm hub"
+ },
+ "phan_cong": {
+  "metric": "scripts/eval_lib.py (công thức như hàm measure của 21, đã kiểm khớp)"
+ },
+ "thu_tu_quyet_dinh": "L1, L2, quy tắc mốc thời gian và quần thể chấm được chọn SAU KHI đã xem số ví còn lại ở các phương án, nhưng TRƯỚC KHI xem recall hay bất kỳ số đo hiệu năng nào trên các tập đã lọc.",
+ "G1_phep_cham": {
+  "gia_tri": "GraphSAGE học từ ScamSniffer (cột sage_SS trong graph/v1/xsource/scores.parquet, tức 'SS->DA|U2' của script 21; không train lại), chấm phish DaaS ở mức L2 với nền U2 cùng mức L2. Quyết định G1 dùng ƯỚC LƯỢNG ĐIỂM của recall ở FPR 1% so với ngưỡng (ĐX v2 §5, RQ2/H2); khoảng tin cậy 95% báo kèm, không dùng để quyết định. GraphSAGE học trên nhãn DaaS (sage_DA) chỉ báo làm tham chiếu.",
+  "nguon": "USER 22/12b",
+  "sua_loi": "22/12, trước khi tính bất kỳ số đo nào trên tập đã lọc: bản 5e86c1e ghi nhầm cột sage_DA (mô hình học trên nhãn DaaS). RQ2 của ĐX v2 hỏi mô hình học từ ScamSniffer, nên cột đúng là sage_SS."
+ },
+ "cac_cau_khac": {
+  "cau_5": "chỉ affiliate EOA ngoài seed; operator báo riêng (USER 22/12b, theo đề xuất)",
+  "cau_8": "G2: mỗi mốc quan sát (1 giờ, 1 ngày, 7 ngày, 30 ngày) train một mô hình chỉ thấy X đầu tiên của mỗi ví train; mô hình train trên cạnh đầy đủ báo kèm (USER 22/12b, theo đề xuất)",
+  "cau_10": "P2b: tìm ngẫu nhiên 20 cấu hình trong khoảng ghi ở TONG_HOP_Nhom3_2026-12-22.md câu 10, seed cố định, chọn theo AUPRC trên val, rồi đóng băng. CHỜ MENTOR DUYỆT khoảng tham số",
+  "cau_11": "mô hình thời gian: TGAT (USER 22/12b, theo đề xuất)",
+  "cau_12": "F1 chỉ ở bảng phụ; ngưỡng chọn để F1 trên val lớn nhất, áp nguyên cho test, ghi rõ tỉ lệ 1:100 (USER 22/12b, theo đề xuất)",
+  "cau_14": "ổ ngoài chỉ chứa dữ liệu 2024, KHÔNG dùng làm bản sao lưu (USER 22/12b)",
+  "cau_15": "G3: giữ 300 / 150–299 / < 150, đếm trước và sau L1. CHỜ MENTOR DUYỆT",
+  "cau_17": "ví train chưa có cạnh trước t*(train) bị bỏ khỏi tập huấn luyện; tập chấm theo quần_the_cham ở trên (USER 22/12b)"
+ }
+}
